@@ -8,7 +8,9 @@
   <meta name="theme-color" content="#14304f">
   <link rel="icon" href="EddieLogo.png" type="image/png">
   <title>Eddie Zhang - Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Nunito:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&family=Sono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
 <!-- Google tag (gtag.js) -->
 <script
@@ -26,176 +28,215 @@
   gtag('js', new Date());
   gtag('config', 'G-THP57V1G5C');
 </script>
-
-
+<script src="assets/js/site.js" defer></script>
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<header>
-  <div class="header-flex">
-    <nav>
-      <a href="#" onclick="showPage('home'); return false;">Home</a>
-      <div class="dropdown">
-        <a href="#" class="dropbtn" onclick="showPage('research'); return false;">Research</a>
-        <div class="dropdown-content">
-          <a href="#" onclick="showPage('research'); document.getElementById('SPIRo').scrollIntoView({behavior:'smooth'}); return false;">SPIRo</a>
-          <a href="#" onclick="showPage('research'); document.getElementById('AICopilot').scrollIntoView({behavior:'smooth'}); return false;">AI Copilot</a>
-          <a href="#" onclick="showPage('research'); document.getElementById('AlgalBlooms').scrollIntoView({behavior:'smooth'}); return false;">Algal Blooms</a>
-        </div>
-      </div>
-      <div class="dropdown">
-        <a href="#" class="dropbtn" onclick="showPage('projects'); return false;">Projects</a>
-        <div class="dropdown-content">
-          <a href="#" onclick="showPage('projects'); document.getElementById('FullHouse').scrollIntoView({behavior:'smooth'}); return false;">FullHouse</a>
-          <a href="#" onclick="showPage('projects'); document.getElementById('VideoRetrieval').scrollIntoView({behavior:'smooth'}); return false;">Hierarchical Video Retrieval System</a>
-          <a href="#" onclick="showPage('projects'); document.getElementById('RunwayRadar').scrollIntoView({behavior:'smooth'}); return false;">Runway Radar</a>
-        </div>
-      </div>
-      <div class="dropdown">
-        <a href="#" class="dropbtn" onclick="showPage('entrepreneurship'); return false;">Entrepreneurship</a>
-        <div class="dropdown-content">
-          <a href="#" onclick="showPage('entrepreneurship'); document.getElementById('EnviroAI').scrollIntoView({behavior:'smooth'}); return false;">Enviro-AI</a>
-        </div>
-      </div>
-      <div class="dropdown">
-        <a href="#" class="dropbtn" onclick="showPage('stem-projects'); return false;">Activities & Awards</a>
-        <div class="dropdown-content">
-          <a href="#" onclick="showPage('stem-projects'); document.getElementById('FRC').scrollIntoView({behavior:'smooth'}); return false;">FIRST Robotics Competition</a>
-          <a href="#" onclick="showPage('stem-projects'); document.getElementById('FTC').scrollIntoView({behavior:'smooth'}); return false;">FIRST Tech Challenge</a>
-          <a href="#" onclick="showPage('stem-projects'); document.getElementById('awards').scrollIntoView({behavior:'smooth'}); return false;">Awards</a>
-        </div>
-      </div>
-      <!-- <a href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a> -->
-    </nav>
-    <div class="header-logo-name">
-      <h1>Eddie Zhang</h1>
-      <img src="EddieLogo.png" alt="Logo" style="height: 40px; margin-left: 10px;">
-    </div>
-  </div>
-</header> 
+<header class="site-header">
+  <a class="brand" href="#home">
+    <h1>Eddie Zhang</h1>
+    <img src="EddieLogo.png" alt="">
+  </a>
+  <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+    <span class="menu-icon" aria-hidden="true"></span>
+  </button>
+  <nav id="site-nav" aria-label="Main">
+    <ul class="nav-list">
+      <li><a class="nav-link" href="#home" data-page-link="home">Home</a></li>
+      <li class="dropdown">
+        <a class="nav-link" href="#research" data-page-link="research">Research</a>
+        <ul class="dropdown-content">
+          <li><a href="#SPIRo">SPIRo</a></li>
+          <li><a href="#AICopilot">AI Copilot</a></li>
+          <li><a href="#AlgalBlooms">Algal Blooms</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a class="nav-link" href="#projects" data-page-link="projects">Projects</a>
+        <ul class="dropdown-content">
+          <li><a href="#FullHouse">FullHouse</a></li>
+          <li><a href="#VideoRetrieval">Hierarchical Video Retrieval System</a></li>
+          <li><a href="#RunwayRadar">Runway Radar</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a class="nav-link" href="#entrepreneurship" data-page-link="entrepreneurship">Entrepreneurship</a>
+        <ul class="dropdown-content">
+          <li><a href="#EnviroAI">Enviro-AI</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a class="nav-link" href="#activities" data-page-link="activities">Activities</a>
+        <ul class="dropdown-content">
+          <li><a href="#FRC">FIRST Robotics Competition</a></li>
+          <li><a href="#FTC">FIRST Tech Challenge</a></li>
+        </ul>
+      </li>
+      <li><a class="nav-link" href="#awards" data-page-link="awards">Awards</a></li>
+    </ul>
+  </nav>
+</header>
 
-<div id="page-home">
+<main id="main">
+
+<div class="page" id="home" data-page data-title="">
   <section id="about">
-    <h2>About Me</h2>
-    <div class="about-wrapper">
-      <div class="about-container">
-        <img src="EddieProfilePhoto4.png" alt="Eddie Zhang" class="about-photo">
-        <p>
-          Hi, I'm Eddie! I study CS @ Caltech. I am a tinkerer, researcher, and community-builder passionate about computer vision and robotics
-          that enable reliable operation in dynamic, real-world environments. Thanks for stopping by!
-        </p>
-      </div>
+    <img src="EddieProfilePhoto4.png" alt="Eddie Zhang" class="about-photo">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>Hi, I'm Eddie! I study CS @ Caltech. I am a tinkerer, researcher, and community-builder passionate about computer vision and robotics that enable reliable operation in dynamic, real-world environments. Thanks for stopping by!</p>
     </div>
   </section>
-  
-  <section id="research">
-    <!-- ... projects content unchanged ... -->
-    <h2>Research Projects</h2>
-    <!--
-    <p style="text-align:center; font-size:1.3rem; margin-bottom:1rem;">
-      <a href="https://youtu.be/T7zwqyhp-2E" target="_blank" rel="noopener noreferrer" style="color:#cf9e15; font-weight:600;">
-        Click to Watch an Introduction to My Projects
+
+  <section aria-labelledby="featured-heading">
+    <h2 id="featured-heading">Featured Projects</h2>
+    <div class="feature-grid">
+      <a class="feature-card" href="#SPIRo">
+        <img src="SPIRoMain.jpg" alt="" loading="lazy" decoding="async">
+        <span class="feature-text">
+          <span class="feature-title">SPIRo</span>
+          <span class="feature-desc">Soft Pneumatic Inspection Robot for Environmental Protection.</span>
+        </span>
       </a>
-    </p>
-    -->
+      <a class="feature-card" href="#AICopilot">
+        <img src="PurdueLab1.jpg" alt="" loading="lazy" decoding="async">
+        <span class="feature-text">
+          <span class="feature-title">AI Copilot for Trauma Surgery</span>
+        </span>
+      </a>
+      <a class="feature-card" href="#FullHouse">
+        <img src="assets/images/fullhouse/overview.png" alt="" loading="lazy" decoding="async">
+        <span class="feature-text">
+          <span class="feature-title">FullHouse</span>
+          <span class="feature-desc">An operations platform for a restaurant, run by an AI agent that proposes and a manager who decides</span>
+        </span>
+      </a>
+      <a class="feature-card" href="#VideoRetrieval">
+        <img src="assets/images/moments/coarse-to-fine.svg" alt="" class="contain" loading="lazy" decoding="async">
+        <span class="feature-text">
+          <span class="feature-title">Hierarchical Video Retrieval System</span>
+          <span class="feature-desc">Natural-language video retrieval that runs entirely on your own machine</span>
+        </span>
+      </a>
+      <a class="feature-card" href="#RunwayRadar">
+        <img src="assets/images/runwayradar/landing.png" alt="" loading="lazy" decoding="async">
+        <span class="feature-text">
+          <span class="feature-title">Runway Radar</span>
+          <span class="feature-desc">A weekly AI analyst that tells a startup what its competitors changed and what each change does to its runway</span>
+        </span>
+      </a>
+      <a class="feature-card" href="#EnviroAI">
+        <img src="SPIRo Conrad 2.jpg" alt="" loading="lazy" decoding="async">
+        <span class="feature-text">
+          <span class="feature-title">Enviro-AI</span>
+          <span class="feature-desc">Turning SPIRo’s soft robotics innovation into real-world environmental solutions.</span>
+        </span>
+      </a>
+    </div>
+  </section>
+</div>
+
+<div class="page" id="research" data-page data-title="Research" hidden>
+  <section aria-labelledby="research-heading">
+    <h2 id="research-heading">Research Projects</h2>
     <div class="project" id="SPIRo">
       <h3>SPIRo (Soft Pipe Inspection Robot)</h3>
-      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
+      <p class="project-summary">Soft Pneumatic Inspection Robot for Environmental Protection.</p>
       <div class="media-gallery">
-        <!-- <button class="gallery-btn prev-btn" onclick="changeMedia(this, -1)">&#10094;</button> -->
-        <div class="media-container">
+        <button type="button" class="gallery-btn prev-btn" aria-label="Scroll SPIRo (Soft Pipe Inspection Robot) photos left">&#10094;</button>
+        <div class="media-container" tabindex="0" aria-label="SPIRo (Soft Pipe Inspection Robot) photos and videos, 19 items">
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="SPIRoRotate.gif" alt="SPIRo animation" class="media-item" loading="lazy" />
+              <img src="SPIRoRotate.gif" alt="SPIRo animation" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SPIRo rotation animation.</p>
             </div>
             <div class="media-wrapper">
-              <video src="SPIRoDemo.mov" controls class="media-item"></video>
+              <video class="media-item" src="SPIRoDemo.mov" controls playsinline preload="metadata"></video>
               <p class="media-caption">SPIRo crawling demonstration video. <a href="https://www.youtube.com/watch?v=Btl4Zmm5sTo" target="_blank" rel="noopener noreferrer">Video Link</a></p>
             </div>
             <div class="media-wrapper">
-              <img src="Progression.png" alt="SPIRo second" class="media-item" loading="lazy" />
+              <img src="Progression.png" alt="SPIRo second" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SPIRo Progression</p>
             </div>
             <div class="media-wrapper">
-              <img src="SPIRoMain.jpg" alt="SPIRo main" class="media-item active" loading="lazy" />
+              <img src="SPIRoMain.jpg" alt="SPIRo main" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SPIRo crawling on a horizontal pipe</p>
             </div>
             <div class="media-wrapper">
-            <img src="SPIRoCircuit.jpg" alt="SPIRo circuit" class="media-item active" loading="lazy" />
+            <img src="SPIRoCircuit.jpg" alt="SPIRo circuit" class="media-item" loading="lazy" decoding="async" draggable="false" />
             <p class="media-caption">SPIRo control circuit</p>
           </div>
           </div>
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="SPIRo Conrad 1.jpg" alt="SPIRo main" class="media-item active" loading="lazy" />
+              <img src="SPIRo Conrad 1.jpg" alt="SPIRo main" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SPIRo at Conrad Challenge event.</p>
             </div>
             <div class="media-wrapper">
-              <img src="METEC 6.png" alt="SPIRo main" class="media-item active" loading="lazy" />
+              <img src="METEC 6.png" alt="SPIRo main" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Working with METEC Staff</p>
             </div>
             <div class="media-wrapper">
-              <img src="SPIRoField.jpg" alt="SPIRo second" class="media-item" loading="lazy" />
+              <img src="SPIRoField.jpg" alt="SPIRo second" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SPIRo in field testing at METEC</p>
             </div>
             <div class="media-wrapper">
-              <img src="SPIRoMETECEddie.jpg" alt="SPIRo main" class="media-item active" loading="lazy" />
+              <img src="SPIRoMETECEddie.jpg" alt="SPIRo main" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Testing at METEC</p>
             </div>
             <div class="media-wrapper">
-              <img src="SPIRoMETEC1.jpg" alt="SPIRo main" class="media-item active" loading="lazy" />
+              <img src="SPIRoMETEC1.jpg" alt="SPIRo main" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Getting SPIRo sensors calibrated before testing</p>
             </div>
             <div class="media-wrapper">
-              <img src="HomeLab.png" alt="SPIRo main" class="media-item active" loading="lazy" />
+              <img src="HomeLab.png" alt="SPIRo main" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">At-Home Testing of SPIRo</p>
             </div>
           </div>
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="SIRoPoster.png" alt="SPIRo second" class="media-item" loading="lazy" />
+              <img src="SIRoPoster.png" alt="SPIRo second" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SPIRo Research Poster (<a href="Poster.pdf" target="_blank" rel="noopener noreferrer">View Enlarged PDF</a>)</p>
             </div>
             <div class="media-wrapper">
-              <img src="Patent.png" alt="SPIRo main" class="media-item active" loading="lazy" />
+              <img src="Patent.png" alt="SPIRo main" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Patent, To-Be Published Soon</p>
             </div>
             <div class="media-wrapper">
-              <img src="SPIRoArch1.png" alt="SPIRo JSHS 1" class="media-item" loading="lazy" />
+              <img src="SPIRoArch1.png" alt="SPIRo JSHS 1" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SPIRo Gas Leak Detection ML Model</p>
             </div>
             <div class="media-wrapper">
-              <img src="SPIRoJSHS02.jpg" alt="SPIRo JSHS 2" class="media-item active" loading="lazy" />
+              <img src="SPIRoJSHS02.jpg" alt="SPIRo JSHS 2" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Oral Presentation at JSHS</p>
             </div>
             <div class="media-wrapper">
-              <img src="ICMIPresentation.jpg" alt="Presentation at ICMI" class="media-item" loading="lazy" />
+              <img src="ICMIPresentation.jpg" alt="Presentation at ICMI" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Presentation at ICMI</p>
             </div>
             <div class="media-wrapper">
-              <img src="ICMIProf.jpg" alt="ICMI Prof" class="media-item" loading="lazy" />
+              <img src="ICMIProf.jpg" alt="ICMI Prof" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">At ICMI with Professor Ahmed Abdelgawad</p>
             </div>
             <div class="media-wrapper">
-              <img src="ICMIBestPaper.jpg" alt="Best Paper Award" class="media-item" loading="lazy" />
+              <img src="ICMIBestPaper.jpg" alt="Best Paper Award" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">ICMI 3rd Best Paper Award</p>
             </div>
             <div class="media-wrapper">
-              <img src="Robosoft 1.png" alt="SPIRo animation" class="media-item" loading="lazy" />
+              <img src="Robosoft 1.png" alt="SPIRo animation" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Presentation at Robosoft '25</p>
             </div>
           </div>
         </div>
 
-        <!-- <button class="gallery-btn next-btn" onclick="changeMedia(this, 1)">&#10095;</button> -->
-      
+
+        <button type="button" class="gallery-btn next-btn" aria-label="Scroll SPIRo (Soft Pipe Inspection Robot) photos right">&#10095;</button>
       </div>
       <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
-      <p class="tagline" style="text-align:center;">Soft Pneumatic Inspection Robot for Environmental Protection.</p>
-      <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
-      <div class="project-details" style="display: block;">
+      <button type="button" class="expand-button" aria-expanded="true" aria-controls="SPIRo-details">Show Less</button>
+      <div class="project-details" id="SPIRo-details">
 
         <p><a href="https://docs.google.com/document/d/1x99WdCraGylYzHjDFH_PxK4I8xHr_iNGWqHIq0X5nao/edit?usp=sharing" target="_blank" rel="noopener noreferrer">SPIRo Engineering Notebook</a></p>
         <p><a href="https://github.com/EddieZ18326/ModifiedDFC" target="_blank" rel="noopener noreferrer">SPIRo Project Github</a></p>
@@ -303,56 +344,55 @@
         </ul>
       </div>
     </div>
-   
+
     <div class="project" id="AICopilot">
       <h3>AI Copilot for Trauma Surgery</h3>
-      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
+      <p class="project-summary">AI Copilot for Trauma Surgery</p>
       <div class="media-gallery">
-        <!-- <button class="gallery-btn prev-btn" onclick="changeMedia(this, -1)">&#10094;</button> -->
-        <div class="media-container">
+        <button type="button" class="gallery-btn prev-btn" aria-label="Scroll AI Copilot for Trauma Surgery photos left">&#10094;</button>
+        <div class="media-container" tabindex="0" aria-label="AI Copilot for Trauma Surgery photos and videos, 8 items">
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="CopilotPoster.jpg" alt="Copilot Poster" class="media-item" loading="lazy" />
+              <img src="CopilotPoster.jpg" alt="Copilot Poster" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Copilot Research Poster (<a href="CopilotPoster.pdf" target="_blank" rel="noopener noreferrer">View Enlarged PDF</a>)</p>
             </div>
             <div class="media-wrapper">
-              <img src="PurdueLab1.jpg" alt="Manikin" class="media-item active" loading="lazy" />
+              <img src="PurdueLab1.jpg" alt="Manikin" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">With Mainikin in CARE Lab at Purdue</p>
             </div>
             <div class="media-wrapper">
-              <img src="PurdueLab2.jpg" alt="ABB Robot" class="media-item" loading="lazy" />
+              <img src="PurdueLab2.jpg" alt="ABB Robot" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">With ABB medical Robot in CARE</p>
             </div>
             <div class="media-wrapper">
-              <img src="PurdueLab3.jpg" alt="Working on ABB Robot" class="media-item" loading="lazy" />
+              <img src="PurdueLab3.jpg" alt="Working on ABB Robot" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Working on the ABB Robot</p>
             </div>
           </div>
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="ACIVS_Poster_ID_69.jpg" alt="ACIVS Poster" class="media-item" loading="lazy" />
+              <img src="ACIVS_Poster_ID_69.jpg" alt="ACIVS Poster" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">ACIVS2025 Conference Poster (<a href="ACIVS_Poster_ID_69.pdf" target="_blank" rel="noopener noreferrer">View Enlarged PDF</a>)</p>
             </div>
             <div class="media-wrapper">
-              <img src="PurdueACIVS1.jpg" alt="ACIVS Presentation" class="media-item" loading="lazy" />
+              <img src="PurdueACIVS1.jpg" alt="ACIVS Presentation" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Presentation at ACIVS2025 in Tokyo</p>
             </div>
             <div class="media-wrapper">
-              <img src="PurdueACIVS2.jpg" alt="With Prof" class="media-item" loading="lazy" />
+              <img src="PurdueACIVS2.jpg" alt="With Prof" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">With Professor Patrice Delmas</p>
             </div>
             <div class="media-wrapper">
-              <img src="PurdueACIVS3.jpg" alt="ACIVS" class="media-item" loading="lazy" />
+              <img src="PurdueACIVS3.jpg" alt="ACIVS" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Engaging Discussions with Researchers at ACIVS2025</p>
             </div>
           </div>
         </div>
-        <!-- <button class="gallery-btn next-btn" onclick="changeMedia(this, 1)">&#10095;</button> -->
+        <button type="button" class="gallery-btn next-btn" aria-label="Scroll AI Copilot for Trauma Surgery photos right">&#10095;</button>
       </div>
       <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
-      <p class="tagline" style="text-align:center; white-space: nowrap;">AI Copilot for Trauma Surgery</p>
-      <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
-      <div class="project-details" style="display: block;">
+      <button type="button" class="expand-button" aria-expanded="true" aria-controls="AICopilot-details">Show Less</button>
+      <div class="project-details" id="AICopilot-details">
         <p>Access to life-saving humanitarian care in natural and man-made emergency conditions is challenging due to limited equipment and medical expertise. AI copilots are transforming surgery by providing real-time assistance, enhancing precision, and improving patient outcomes. I proposed a memory-augmented vision-language model (VLM) for surgical action recognition and anticipation to assist medical decision-making.</p>
         <p>The proposed architecture consists of two modules: the vision module and the language module. The vision module is based on the MViTv2 transformer, and its outputs are fed into the language module. Because medical actions are often consecutive, with one action consistently performed after another, the language module is augmented with memory of previous actions through concatenating all past actions recognized or anticipated by the vision module. The language module, based on the FlanT5 Large Language Model (LLM) architecture, makes the final prediction on the recognized or anticipated action.</p>
         <p>The Trauma THOMPSON dataset is employed for model training and validation. The format of the annotation is two words: a verb followed by a noun - for example, <take, swab> with “take being the verb and swab being the “noun”. The train-test split is 80-20.</p>
@@ -371,37 +411,37 @@
         </ul>
       </div>
     </div>
+
     <div class="project" id="AlgalBlooms">
       <h3>Algal Blooms</h3>
-      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
+      <p class="project-summary">Algal Blooms research at SSTP</p>
       <div class="media-gallery">
-        <!-- <button class="gallery-btn prev-btn" onclick="changeMedia(this, -1)">&#10094;</button> -->
-        <div class="media-container">
+        <button type="button" class="gallery-btn prev-btn" aria-label="Scroll Algal Blooms photos left">&#10094;</button>
+        <div class="media-container" tabindex="0" aria-label="Algal Blooms photos and videos, 4 items">
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="SSTPPoster.jpg" alt="SSTP Poster" class="media-item" loading="lazy" />
+              <img src="SSTPPoster.jpg" alt="SSTP Poster" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SSTP Poster (<a href="SSTPPoster.pdf" target="_blank" rel="noopener noreferrer">View Enlarged PDF</a>)</p>
             </div>
             <div class="media-wrapper">
-              <img src="SSTP1.jpg" alt="Turtle1" class="media-item active" loading="lazy" />
+              <img src="SSTP1.jpg" alt="Turtle1" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Poster Presetation.</p>
             </div>
             <div class="media-wrapper">
-              <img src="SSTP2.jpg" alt="turtle2" class="media-item" loading="lazy" />
+              <img src="SSTP2.jpg" alt="turtle2" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">With Professor</p>
             </div>
             <div class="media-wrapper">
-              <img src="SSTP4.jpg" alt="SSTP4" class="media-item" loading="lazy" />
+              <img src="SSTP4.jpg" alt="SSTP4" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SSTP</p>
             </div>
           </div>
         </div>
-        <!-- <button class="gallery-btn next-btn" onclick="changeMedia(this, 1)">&#10095;</button> -->
+        <button type="button" class="gallery-btn next-btn" aria-label="Scroll Algal Blooms photos right">&#10095;</button>
       </div>
       <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
-      <p class="tagline" style="text-align:center;">Algal Blooms research at SSTP</p>
-      <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
-      <div class="project-details" style="display: block;">
+      <button type="button" class="expand-button" aria-expanded="true" aria-controls="AlgalBlooms-details">Show Less</button>
+      <div class="project-details" id="AlgalBlooms-details">
         <p>Harmful algal blooms (HABs), driven by environmental pollution, pose significant threats to water quality, public health, 
           and aquatic ecosystems. This study enhances the prediction of HABs in Lake Erie, part of the Great Lakes system, 
           by utilizing ensemble machine learning (ML) models coupled with explainable artificial intelligence (XAI) for interpretability. 
@@ -426,55 +466,55 @@
         </ul>
       </div>
     </div>
-
   </section>
 </div>
 
-<!-- Projects Page -->
-<div id="page-projects" style="display:none">
-  <section id="projects-section">
-    <h2>Projects</h2>
+<div class="page" id="projects" data-page data-title="Projects" hidden>
+  <section aria-labelledby="projects-heading">
+    <h2 id="projects-heading">Projects</h2>
     <div class="project" id="FullHouse">
-      <h3><a href="https://github.com/eddierzhang/FullHouse-Built" target="_blank" rel="noopener noreferrer">FullHouse</a></h3>
-      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
+      <h3><a href="https://fullhouse-demo.onrender.com" target="_blank" rel="noopener noreferrer">FullHouse</a></h3>
+      <p class="project-summary">An operations platform for a restaurant, run by an AI agent that proposes and a manager who decides</p>
+      <p class="project-links"><a href="https://fullhouse-demo.onrender.com" target="_blank" rel="noopener noreferrer">Live demo: fullhouse-demo.onrender.com</a></p>
       <div class="media-gallery">
-        <div class="media-container">
+        <button type="button" class="gallery-btn prev-btn" aria-label="Scroll FullHouse photos left">&#10094;</button>
+        <div class="media-container" tabindex="0" aria-label="FullHouse photos and videos, 7 items">
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="assets/images/fullhouse/demo.gif" alt="FullHouse demo" class="media-item" loading="lazy" />
+              <img src="assets/images/fullhouse/demo.gif" alt="FullHouse demo" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Asking the agent a question, watching it work live, and approving what it found</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/fullhouse/overview.png" alt="FullHouse overview" class="media-item" loading="lazy" />
+              <img src="assets/images/fullhouse/overview.png" alt="FullHouse overview" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Overview</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/fullhouse/runs.png" alt="FullHouse agent run" class="media-item" loading="lazy" />
+              <img src="assets/images/fullhouse/runs.png" alt="FullHouse agent run" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">The agent's run, streamed live</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/fullhouse/approvals.png" alt="FullHouse approvals" class="media-item" loading="lazy" />
+              <img src="assets/images/fullhouse/approvals.png" alt="FullHouse approvals" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Approvals</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/fullhouse/menu.png" alt="FullHouse menu" class="media-item" loading="lazy" />
+              <img src="assets/images/fullhouse/menu.png" alt="FullHouse menu" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Menu costed from recipes</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/fullhouse/profit.png" alt="FullHouse profit" class="media-item" loading="lazy" />
+              <img src="assets/images/fullhouse/profit.png" alt="FullHouse profit" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Profit and forecast</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/fullhouse/inventory.png" alt="FullHouse inventory" class="media-item" loading="lazy" />
+              <img src="assets/images/fullhouse/inventory.png" alt="FullHouse inventory" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Inventory and days of cover</p>
             </div>
           </div>
         </div>
+        <button type="button" class="gallery-btn next-btn" aria-label="Scroll FullHouse photos right">&#10095;</button>
       </div>
       <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
-      <p class="tagline">An operations platform for a restaurant, run by an AI agent that proposes and a manager who decides</p>
-      <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
-      <div class="project-details" style="display: block;">
+      <button type="button" class="expand-button" aria-expanded="true" aria-controls="FullHouse-details">Show Less</button>
+      <div class="project-details" id="FullHouse-details">
         <h4>Overview</h4>
         <p>FullHouse puts a single AI agent, the Assistant Manager, across every part of a restaurant: inventory, suppliers, staff, the menu and profit. It reads the restaurant's real data and proposes changes, such as reordering stock, filling a shift or running a promotion. Nothing takes effect until a person approves it, every change is recorded with who made it and why, and anything can be undone.</p>
         <p>The project started as a hackathon entry (<a href="https://github.com/eddierzhang/FullHouse" target="_blank" rel="noopener noreferrer">original version</a>) and was rebuilt into a full application with a FastAPI and SQLAlchemy backend and a React and TypeScript frontend.</p>
@@ -494,15 +534,16 @@
         <h4>Links</h4>
         <ul>
           <li><a href="https://github.com/eddierzhang/FullHouse-Built" target="_blank" rel="noopener noreferrer">Source code on GitHub</a>, including a one-command Docker demo that needs no API key</li>
+          <li><a href="https://fullhouse-demo.onrender.com" target="_blank" rel="noopener noreferrer">Live demo</a></li>
         </ul>
       </div>
     </div>
 
     <div class="project" id="VideoRetrieval">
       <h3><a href="https://github.com/eddierzhang/video_retrieval" target="_blank" rel="noopener noreferrer">Hierarchical Video Retrieval System</a></h3>
-      <p class="tagline">Natural-language video retrieval that runs entirely on your own machine</p>
-      <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
-      <div class="project-details" style="display: block;">
+      <p class="project-summary">Natural-language video retrieval that runs entirely on your own machine</p>
+      <button type="button" class="expand-button" aria-expanded="true" aria-controls="VideoRetrieval-details">Show Less</button>
+      <div class="project-details" id="VideoRetrieval-details">
         <h4>Overview</h4>
         <p>The system answers plain-English questions about a video with timestamped clips: "when does someone get out of the car?", "who says 'thank you'?", "read the license plate". Every model runs locally, covering query planning, embeddings, transcription, scene descriptions, verification and OCR, so there is no API key, no account, and no video ever leaves the computer.</p>
         <p>The pipeline is coarse-to-fine. A video is indexed once into overlapping chunks at three time scales, and each query then narrows broad regions down to precise timestamps instead of processing every frame.</p>
@@ -531,42 +572,44 @@
     </div>
 
     <div class="project" id="RunwayRadar">
-      <h3><a href="https://github.com/eddierzhang/VercelHack" target="_blank" rel="noopener noreferrer">Runway Radar</a></h3>
-      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
+      <h3><a href="https://vercelhack-nine.vercel.app/welcome" target="_blank" rel="noopener noreferrer">Runway Radar</a></h3>
+      <p class="project-summary">A weekly AI analyst that tells a startup what its competitors changed and what each change does to its runway</p>
+      <p class="project-links"><a href="https://vercelhack-nine.vercel.app/welcome" target="_blank" rel="noopener noreferrer">Live demo: vercelhack-nine.vercel.app/welcome</a></p>
       <div class="media-gallery">
-        <div class="media-container">
+        <button type="button" class="gallery-btn prev-btn" aria-label="Scroll Runway Radar photos left">&#10094;</button>
+        <div class="media-container" tabindex="0" aria-label="Runway Radar photos and videos, 6 items">
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="assets/images/runwayradar/landing.png" alt="Runway Radar landing page" class="media-item" loading="lazy" />
+              <img src="assets/images/runwayradar/landing.png" alt="Runway Radar landing page" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">The landing page, with a worked example from sample data</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/runwayradar/brief.png" alt="Runway Radar weekly brief" class="media-item" loading="lazy" />
+              <img src="assets/images/runwayradar/brief.png" alt="Runway Radar weekly brief" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">A weekly brief: the runway, what changed, and each change traced step by step</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/runwayradar/responses.png" alt="Possible responses and likely next moves" class="media-item" loading="lazy" />
+              <img src="assets/images/runwayradar/responses.png" alt="Possible responses and likely next moves" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Three possible responses side by side, and the competitor's likely next move</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/runwayradar/assumptions.png" alt="Assumption sliders in the brief" class="media-item" loading="lazy" />
+              <img src="assets/images/runwayradar/assumptions.png" alt="Assumption sliders in the brief" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Every assumption has a reason, a range and a slider</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/runwayradar/chains.png" alt="Cause-and-effect rules on the Watchlist" class="media-item" loading="lazy" />
+              <img src="assets/images/runwayradar/chains.png" alt="Cause-and-effect rules on the Watchlist" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">The cause-and-effect rules behind each figure</p>
             </div>
             <div class="media-wrapper">
-              <img src="assets/images/runwayradar/start.png" alt="Form asking about the visitor's business" class="media-item" loading="lazy" />
+              <img src="assets/images/runwayradar/start.png" alt="Form asking about the visitor's business" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">The live demo starts from the visitor's own business and numbers</p>
             </div>
           </div>
         </div>
+        <button type="button" class="gallery-btn next-btn" aria-label="Scroll Runway Radar photos right">&#10095;</button>
       </div>
       <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
-      <p class="tagline">A weekly AI analyst that tells a startup what its competitors changed and what each change does to its runway</p>
-      <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
-      <div class="project-details" style="display: block;">
+      <button type="button" class="expand-button" aria-expanded="true" aria-controls="RunwayRadar-details">Show Less</button>
+      <div class="project-details" id="RunwayRadar-details">
         <h4>Overview</h4>
         <p>Every Monday, Runway Radar checks each competitor's pricing page, changelog and news, compares them with last week's copies, and decides which changes matter. Each one is then traced through a chain of cause and effect, from the competitor's move to the startup's likely response, its growth and margin, and finally its runway in months, with the reasoning shown step by step.</p>
         <p>The result is published as an interactive brief. Every assumption behind a figure is editable, so moving a slider or asking a what-if question recalculates the runway in the browser. A visitor can describe their own business and enter their own figures, and the agent then chooses real competitors to watch from that description.</p>
@@ -595,130 +638,128 @@
   </section>
 </div>
 
-<!-- Entrepreneurship Page -->
-<div id="page-entrepreneurship" style="display:none">
-  <section id="entrepreneurship-section">
-    <h2>Entrepreneurship</h2>
+<div class="page" id="entrepreneurship" data-page data-title="Entrepreneurship" hidden>
+  <section aria-labelledby="entrepreneurship-heading">
+    <h2 id="entrepreneurship-heading">Entrepreneurship</h2>
     <div class="project" id="EnviroAI">
       <h3><a href="https://www.enviro-ai.tech/" target="_blank" rel="noopener noreferrer">Enviro-AI</a> (SPIRo)</h3>
-      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
+      <p class="project-summary">Turning SPIRo’s soft robotics innovation into real-world environmental solutions.</p>
       <div class="media-gallery">
-        <!-- <button class="gallery-btn prev-btn" onclick="changeMedia(this, -1)">&#10094;</button> -->
-        <div class="media-container">
-          
+        <button type="button" class="gallery-btn prev-btn" aria-label="Scroll Enviro-AI (SPIRo) photos left">&#10094;</button>
+        <div class="media-container" tabindex="0" aria-label="Enviro-AI (SPIRo) photos and videos, 24 items">
+
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="SPIRo Conrad 2.jpg" alt="Conrad 2" class="media-item" loading="lazy" />
+              <img src="SPIRo Conrad 2.jpg" alt="Conrad 2" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SPIRo, Won Pete Conrad Scholar Award (Energy Cat.)</p>
             </div>
             <div class="media-wrapper">
-              <img src="SPIRo Conrad 1.jpg" alt="Conrad 1" class="media-item" loading="lazy" />
+              <img src="SPIRo Conrad 1.jpg" alt="Conrad 1" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">SPIRo at Conrad Challenge event</p>
             </div>
             <div class="media-wrapper">
-              <img src="Equinor Pitch.png" alt="Equinor" class="media-item" loading="lazy" />
+              <img src="Equinor Pitch.png" alt="Equinor" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Pitching to Equinor Ventures Team</p>
             </div>
             <div class="media-wrapper">
-              <img src="MIT1.png" alt="MIT" class="media-item" loading="lazy" />
+              <img src="MIT1.png" alt="MIT" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">On the Winning Prize Trip to MIT</p>
             </div>
             <div class="media-wrapper">
-              <img src="MIT2.png" alt="MIT" class="media-item" loading="lazy" />
+              <img src="MIT2.png" alt="MIT" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Invited to MIT's Aero Facility</p>
             </div>
             <div class="media-wrapper">
-              <img src="Conrad9.png" alt="Conrad 9" class="media-item" loading="lazy" />
+              <img src="Conrad9.png" alt="Conrad 9" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Pitching at the Conrad Challenge Finals</p>
             </div>
             <div class="media-wrapper">
-              <img src="Conrad10.png" alt="Conrad 10" class="media-item" loading="lazy" />
+              <img src="Conrad10.png" alt="Conrad 10" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Space Center Houston</p>
             </div>
-            
+
           </div>
-          
+
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="MIT4.png" alt="MIT" class="media-item" loading="lazy" />
+              <img src="MIT4.png" alt="MIT" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Presenting to MIT Professors</p>
             </div>
             <div class="media-wrapper">
-              <img src="Diamond1.png" alt="MIT" class="media-item" loading="lazy" />
+              <img src="Diamond1.png" alt="MIT" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Pitching at the Diamond Challenge Finals</p>
             </div>
             <div class="media-wrapper">
-              <img src="Diamond3.png" alt="MIT" class="media-item" loading="lazy" />
+              <img src="Diamond3.png" alt="MIT" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Diamond Challenge Limitless Summit</p>
             </div>
             <div class="media-wrapper">
-              <img src="Diamond2.png" alt="MIT" class="media-item" loading="lazy" />
+              <img src="Diamond2.png" alt="MIT" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Pitching at the Diamond Challenge Summit</p>
             </div>
             <div class="media-wrapper">
-              <img src="Conrad 70.png" alt="Conrad 8" class="media-item" loading="lazy" />
+              <img src="Conrad 70.png" alt="Conrad 8" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Invited to MIT with Ms. Conrad</p>
             </div>
             <div class="media-wrapper">
-              <img src="MIT3.png" alt="MIT" class="media-item" loading="lazy" />
+              <img src="MIT3.png" alt="MIT" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">With Ms. Conrad on the Trip</p>
             </div>
             <div class="media-wrapper">
-              <img src="Conrad5.png" alt="Conrad 5" class="media-item" loading="lazy" />
+              <img src="Conrad5.png" alt="Conrad 5" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Conrad Challenge Expo</p>
             </div>
             <div class="media-wrapper">
-              <img src="Conrad8.png" alt="Conrad 8" class="media-item" loading="lazy" />
+              <img src="Conrad8.png" alt="Conrad 8" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Conrad Challenge Interview</p>
             </div>
           </div>
-          
+
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="conrad67.png" alt="Equinor" class="media-item" loading="lazy" />
+              <img src="conrad67.png" alt="Equinor" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Pitch Day with Ms. Nancy Conrad</p>
             </div>
             <div class="media-wrapper">
-              <img src="DiamondAw.png" alt="MIT" class="media-item" loading="lazy" />
+              <img src="DiamondAw.png" alt="MIT" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Diamond Challenge Award</p>
             </div>
             <div class="media-wrapper">
-              <img src="ConradEddie.jpg" alt="MIT" class="media-item" loading="lazy" />
+              <img src="ConradEddie.jpg" alt="MIT" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Conrad Challenge Award</p>
             </div>
             <div class="media-wrapper">
-              <img src="Patent.png" alt="Patent" class="media-item" loading="lazy" />
+              <img src="Patent.png" alt="Patent" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Patent, To-Be Published Jan. 2026</p>
             </div>
             <div class="media-wrapper">
-              <img src="INC.png" alt="INC" class="media-item" loading="lazy" />
+              <img src="INC.png" alt="INC" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Incorporation</p>
             </div>
             <div class="media-wrapper">
-              <img src="Conrad1.png" alt="Conrad 1" class="media-item" loading="lazy" />
+              <img src="Conrad1.png" alt="Conrad 1" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Conrad Challenge Video Interview</p>
             </div>
             <div class="media-wrapper">
-              <img src="Conrad3.png" alt="Conrad 3" class="media-item" loading="lazy" />
+              <img src="Conrad3.png" alt="Conrad 3" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Conrad Challenge Expo</p>
             </div>
             <div class="media-wrapper">
-              <img src="Conrad4.png" alt="Conrad 4" class="media-item" loading="lazy" />
+              <img src="Conrad4.png" alt="Conrad 4" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Conrad Challenge Photoshoot</p>
             </div>
             <div class="media-wrapper">
-              <img src="Conrad68.png" alt="Conrad 4" class="media-item" loading="lazy" />
+              <img src="Conrad68.png" alt="Conrad 4" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Conrad Challenge Photoshoot</p>
             </div>
 
           </div>
         </div>
-        <!-- <button class="gallery-btn next-btn" onclick="changeMedia(this, 1)">&#10095;</button> -->
+        <button type="button" class="gallery-btn next-btn" aria-label="Scroll Enviro-AI (SPIRo) photos right">&#10095;</button>
       </div>
       <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
-      <p class="tagline" style="text-align:center; font-style:italic; color:#333;">Turning SPIRo’s soft robotics innovation into real-world environmental solutions.</p>
-      <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
-      <div class="project-details" style="display: block;">
+      <button type="button" class="expand-button" aria-expanded="true" aria-controls="EnviroAI-details">Show Less</button>
+      <div class="project-details" id="EnviroAI-details">
         <p>Enviro-AI is the startup I co-founded to commercialize SPIRo, translating our lab-based soft robotic sensing platform into deployable solutions for environmental monitoring. While SPIRo demonstrated the technical potential of adaptive soft robots with integrated AI for gas leak detection and environmental sensing, Enviro-AI focuses on building a viable business around this innovation.</p>
         <p>Through Enviro-AI, I led prototype development, technical refinement, and strategic business efforts. We validated the concept through multiple high-impact pitches and competitions, presenting SPIRo to the MIT Media Lab, the 1517 Fund (securing $1,000 in early angel funding), Equinor Ventures, the Conrad Challenge, and the Diamond Challenge. These engagements helped shape our product roadmap, attract early support, and refine our market strategy for environmental applications.</p>
         <p>Our mission is to bring accessible, actionable environmental intelligence to communities, turning cutting-edge soft robotic technology into practical tools for real-world impact.</p>
@@ -734,145 +775,145 @@
         </ul>
       </div>
     </div>
-    
   </section>
 </div>
 
-<!-- STEM Projects Page -->
-<div id="page-stem-projects" style="display:none">
-  <section id="stem-projects-section">
-    <h2>Activities</h2>
-        <div class="project" id="FRC">
-          <h3>FIRST Robotics Competition (FRC) Robots</h3>
-          <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
-          <div class="media-gallery">
-            <div class="media-container">
-              <div class="media-row">
-                <div class="media-wrapper">
-                  <img src="FRC1.png" alt="FRC Team" class="media-item active" loading="lazy" />
-                  <p class="media-caption">FRC Team at competition.</p>
-                </div>
-                <div class="media-wrapper">
-                  <img src="FRC2.png" alt="FRC Robot" class="media-item active" loading="lazy" />
-                  <p class="media-caption">FRC robot in action.</p>
-                </div>
-                <div class="media-wrapper">
-                  <img src="FRC3.png" alt="FRC3" class="media-item active" loading="lazy" />
-                  <p class="media-caption">FRC3</p>
-                </div>
-                <div class="media-wrapper">
-                  <img src="FRC4.png" alt="FRC4" class="media-item active" loading="lazy" />
-                  <p class="media-caption">FRC4</p>
-                </div>
-                <div class="media-wrapper">
-                  <img src="FRC5.JPG" alt="FRC5" class="media-item active" loading="lazy" />
-                  <p class="media-caption">FRC5</p>
-                </div>
-                <div class="media-wrapper">
-                  <img src="FRC6.png" alt="FRC6" class="media-item active" loading="lazy" />
-                  <p class="media-caption">FRC6</p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <p class="tagline" style="text-align:center;">FRC Robots at Harker</p>
-          <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
-          <div class="project-details" style="display: block;">
-            <p>
-              I was the software lead on Harker’s FIRST Robotics Competition (FRC) team from 2022 to 2024. 
-              These robots are built around a specific set of rules and regulations, and they accomplish different 
-              robot game missions from shooting and scoring game pieces to climbing at the end of a match.
-            </p>
-            <p>
-              In the 2023 season, our robot featured an angled elevator that extended forwards to reach three different 
-              scoring positions as well as a game piece collecting station. To control this elevator, I implemented 
-              PID motion control using the motor encoders of the robot, tuning this feedback controller to achieve smooth, 
-              accurate, and consistent extension distances. The robot also featured a swerve drivetrain, 
-              which I programmed using PIDs, gyroscopes, and feedforward motion controllers. 
-              Finally, I also developed a pitch alignment algorithm that helped the robot balance on a 
-              moving platform at the end of each match.      
-            </p>
-            <p>
-              In the 2024 season, I continued to develop upon the swerve drivetrain, as well as implemented an adjustable 
-              shooter to shoot rings in two different scoring positions. The robot featured a ground intake, 
-              and the shooter was controlled with Limelight cameras that helped to align the robot with the target and 
-              calculate the velocity and angle at which a game piece would need to be shot in order to score through 
-              neural network keypoint detection algorithms. 
-            </p>
-            <h4>Awards</h4>
-            <ul>
-              <li>2023 Central Valley Regional Judges Award</li>
-              <li>2023 Sacramento Regional Impact Award</li>
-              <li>2023 FRC World Championship Qualifying Team</li>
-              <li>2024 Sacramento Regional Finalist Alliance</li>
-              <li>2024 Sacramento Regional Gracious Professionalism Award</li>
-              <li>2024 Monterey Bay Regional Judges Award</li>
-            </ul>
-          </div>
-        </div>
-    <div class="project" id="FTC">
-      <h3>FIRST Tech Challenge (FTC) Robots</h3>
-      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
+<div class="page" id="activities" data-page data-title="Activities" hidden>
+  <section aria-labelledby="activities-heading">
+    <h2 id="activities-heading">Activities</h2>
+    <div class="project" id="FRC">
+      <h3>FIRST Robotics Competition (FRC) Robots</h3>
+      <p class="project-summary">FRC Robots at Harker</p>
       <div class="media-gallery">
-        <!-- <button class="gallery-btn prev-btn" onclick="changeMedia(this, -1)">&#10094;</button> -->
-        <div class="media-container">
+        <button type="button" class="gallery-btn prev-btn" aria-label="Scroll FIRST Robotics Competition (FRC) Robots photos left">&#10094;</button>
+        <div class="media-container" tabindex="0" aria-label="FIRST Robotics Competition (FRC) Robots photos and videos, 6 items">
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="FTC1.jpg" alt="IntoTheDeep" class="media-item active" loading="lazy" />
+              <img src="FRC1.png" alt="FRC Team" class="media-item" loading="lazy" decoding="async" draggable="false" />
+              <p class="media-caption">FRC Team at competition.</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="FRC2.png" alt="FRC Robot" class="media-item" loading="lazy" decoding="async" draggable="false" />
+              <p class="media-caption">FRC robot in action.</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="FRC3.png" alt="FRC3" class="media-item" loading="lazy" decoding="async" draggable="false" />
+              <p class="media-caption">FRC3</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="FRC4.png" alt="FRC4" class="media-item" loading="lazy" decoding="async" draggable="false" />
+              <p class="media-caption">FRC4</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="FRC5.JPG" alt="FRC5" class="media-item" loading="lazy" decoding="async" draggable="false" />
+              <p class="media-caption">FRC5</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="FRC6.png" alt="FRC6" class="media-item" loading="lazy" decoding="async" draggable="false" />
+              <p class="media-caption">FRC6</p>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="gallery-btn next-btn" aria-label="Scroll FIRST Robotics Competition (FRC) Robots photos right">&#10095;</button>
+      </div>
+      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
+      <button type="button" class="expand-button" aria-expanded="true" aria-controls="FRC-details">Show Less</button>
+      <div class="project-details" id="FRC-details">
+        <p>
+          I was the software lead on Harker’s FIRST Robotics Competition (FRC) team from 2022 to 2024. 
+          These robots are built around a specific set of rules and regulations, and they accomplish different 
+          robot game missions from shooting and scoring game pieces to climbing at the end of a match.
+        </p>
+        <p>
+          In the 2023 season, our robot featured an angled elevator that extended forwards to reach three different 
+          scoring positions as well as a game piece collecting station. To control this elevator, I implemented 
+          PID motion control using the motor encoders of the robot, tuning this feedback controller to achieve smooth, 
+          accurate, and consistent extension distances. The robot also featured a swerve drivetrain, 
+          which I programmed using PIDs, gyroscopes, and feedforward motion controllers. 
+          Finally, I also developed a pitch alignment algorithm that helped the robot balance on a 
+          moving platform at the end of each match.      
+        </p>
+        <p>
+          In the 2024 season, I continued to develop upon the swerve drivetrain, as well as implemented an adjustable 
+          shooter to shoot rings in two different scoring positions. The robot featured a ground intake, 
+          and the shooter was controlled with Limelight cameras that helped to align the robot with the target and 
+          calculate the velocity and angle at which a game piece would need to be shot in order to score through 
+          neural network keypoint detection algorithms. 
+        </p>
+        <h4>Awards</h4>
+        <ul>
+          <li>2023 Central Valley Regional Judges Award</li>
+          <li>2023 Sacramento Regional Impact Award</li>
+          <li>2023 FRC World Championship Qualifying Team</li>
+          <li>2024 Sacramento Regional Finalist Alliance</li>
+          <li>2024 Sacramento Regional Gracious Professionalism Award</li>
+          <li>2024 Monterey Bay Regional Judges Award</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="project" id="FTC">
+      <h3>FIRST Tech Challenge (FTC) Robots</h3>
+      <p class="project-summary">FTC Robots designed from 2020 to 2023</p>
+      <div class="media-gallery">
+        <button type="button" class="gallery-btn prev-btn" aria-label="Scroll FIRST Tech Challenge (FTC) Robots photos left">&#10094;</button>
+        <div class="media-container" tabindex="0" aria-label="FIRST Tech Challenge (FTC) Robots photos and videos, 11 items">
+          <div class="media-row">
+            <div class="media-wrapper">
+              <img src="FTC1.jpg" alt="IntoTheDeep" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">FTC robot: Into the Deep season.</p>
             </div>
             <div class="media-wrapper">
-              <img src="FTC2.jpg" alt="IntoTheDeep" class="media-item active" loading="lazy" />
+              <img src="FTC2.jpg" alt="IntoTheDeep" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">FTC robot: Into the Deep season.</p>
             </div>
             <div class="media-wrapper">
-              <img src="FTC3.jpg" alt="IntoTheDeep" class="media-item active" loading="lazy" />
+              <img src="FTC3.jpg" alt="IntoTheDeep" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">FTC robot: Into the Deep season.</p>
             </div>
             <div class="media-wrapper">
-              <img src="FTC Team 1.png" alt="IntoTheDeep" class="media-item active" loading="lazy" />
+              <img src="FTC Team 1.png" alt="IntoTheDeep" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">PowerPlay team</p>
             </div>
           </div>
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="Team 3.png" alt="PPP" class="media-item active" loading="lazy" />
+              <img src="Team 3.png" alt="PPP" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Tournament Winning Alliance</p>
             </div>
             <div class="media-wrapper">
-              <img src="IntoTheDeep.png" alt="PPP" class="media-item active" loading="lazy" />
+              <img src="IntoTheDeep.png" alt="PPP" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Power Play robot CAD model.</p>
             </div>
             <div class="media-wrapper">
-              <img src="Team 5.png" alt="PPP" class="media-item active" loading="lazy" />
+              <img src="Team 5.png" alt="PPP" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">League Champions</p>
             </div>
           </div>
           <div class="media-row">
             <div class="media-wrapper">
-              <img src="Freight Frenzy Robot.png" alt="Frenzy" class="media-item active" loading="lazy" />
+              <img src="Freight Frenzy Robot.png" alt="Frenzy" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Freight Frenzy robot build.</p>
             </div>
             <div class="media-wrapper">
-              <img src="FTC Team 2.png" alt="Frenzy" class="media-item active" loading="lazy" />
+              <img src="FTC Team 2.png" alt="Frenzy" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Freight Frenzy Team</p>
             </div>
             <div class="media-wrapper">
-              <img src="Power Play Robot.png" alt="PPP" class="media-item active" loading="lazy" />
+              <img src="Power Play Robot.png" alt="PPP" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Power Play robot.</p>
             </div>
             <div class="media-wrapper">
-              <img src="Team 6.png" alt="PPP" class="media-item active" loading="lazy" />
+              <img src="Team 6.png" alt="PPP" class="media-item" loading="lazy" decoding="async" draggable="false" />
               <p class="media-caption">Match Preparation</p>
             </div>
           </div>
         </div>
-        <!-- <button class="gallery-btn next-btn" onclick="changeMedia(this, 1)">&#10095;</button> -->
+        <button type="button" class="gallery-btn next-btn" aria-label="Scroll FIRST Tech Challenge (FTC) Robots photos right">&#10095;</button>
       </div>
       <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
-      <p class="tagline" style="text-align:center;">FTC Robots designed from 2020 to 2023</p>
-      <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
-      <div class="project-details" style="display: block;">
+      <button type="button" class="expand-button" aria-expanded="true" aria-controls="FTC-details">Show Less</button>
+      <div class="project-details" id="FTC-details">
         <p>
            I led the design and software code of two FIRST Tech Challenge Robots from 2020 to 2023 (Freight Frenzy and Power Play). Both are built 
            around specific sets of rules, and they feature different approaches to manipulating game pieces to complete certain tasks, such as placing 
@@ -906,340 +947,80 @@
       </ul>
       </div>
     </div>
-    
-    <section id="awards">
-      <h2>Awards</h2>
-      <div class="awards-grid">
-        <div class="award-category" style="grid-area: research;">
-          <h3>Research</h3>
-          <ul>
-            <li>Junior Science and Humanities Symposium, National Oral Presenter, 2024</li>
-            <li>Best Paper Award, 3rd Place, IEEE 3rd International Conference on Machine Intelligence, 2024</li>
-            <li>Synopsys Championship Second Place, Physical Science, 2025</li>
-            <li>Sigma Xi Student Research Compeition Grand Prize, 2025</li>
-            <li>Synopsys Championship 2nd Place, Electrical Engineering, 2024</li>
-          </ul>
-        </div>
-        <div class="award-category" style="grid-area: business;">
-          <h3>Entrepreneurship</h3>
-          <ul>
-            <li>Pete Conrad Scholar, Energy & Environment Category, Conrad Challenge, 2025</li>
-            <li>Diamond Challenge Finalist, 2025</li>
-            <li>1517 Fund Medici Grant of $1k</li>
-            <li>Conrad Challenge Innovator Team (2025)</li>
-          </ul>
-        </div>
-        <div class="award-category" style="grid-area: olympiads;">
-          <h3>Olympiads & Competitions</h3>
-          <ul>
-            <li>4x AIME Qualifier (2021-2024), 2x w/ Distinction (2023)</li>
-            <li>USACO Gold (2025)</li>
-            <li>FRC Worlds Qualifier 2023, Impact Award</li>
-            <li>FTC NorCal Regional Finalist, Control Award 2nd Place, Inspire Award 2nd</li>
-            <li>Technology Student Association, Tests of Engineering Aptitude, Math, and Science Nationals Qualifying Team, 2023 & 2025 </li>
-            <li>Scholastic Art and Writing Honorable Mention, 2022 & 2024</li>
-            <li>AP Scholar w/ Distinction (2024, 2025)</li> 
-          </ul>
-        </div>
-        <div class="award-category" style="grid-area: volunteering;">
-          <h3>Volunteering / Misc.</h3>
-          <ul>
-            <li>President's Volunteer Service Award Gold, 2024</li>
-            <li>President's Volunteer Service Award Bronze, 2023</li>
-            <li>Section Runner Up, Varsity Tennis, 2025</li>
-            <li>All-League 3rd Team, Top 20 Player, 2024</li>
-            <li>Section Semi-finalist, League Runner Up, 2024 </li>
-            <li>Bay Area Tennis Classic, Runner Up, 2025</li>
-          </ul>
-        </div>
-      </div>
-    </section>
   </section>
 </div>
 
-
-
-<script>
-  // Update gallery navigation button states - now does nothing (arrows always enabled)
-  function updateGalleryButtons(gallery) {
-    // No disabling or graying out; arrows always active.
-  }
-
-  function changeMedia(button, direction) {
-    const gallery = button.parentElement;
-    const isTwoRow = !!gallery.querySelector('.media-container');
-    let container, mediaItems;
-
-    if (isTwoRow) {
-      container = gallery.querySelector('.media-container');
-      // .media-wrapper items in both rows (carousel is all items in both rows, in order)
-      mediaItems = Array.from(container.querySelectorAll('.media-row .media-wrapper'));
-    } else {
-      container = gallery.querySelector('.media-items');
-      mediaItems = Array.from(container.querySelectorAll('.media-wrapper'));
-    }
-    // Fallback to .media-item if .media-wrapper missing
-    if (mediaItems.length === 0) {
-      if (isTwoRow) {
-        mediaItems = Array.from(container.querySelectorAll('.media-row .media-item'));
-      } else {
-        mediaItems = Array.from(container.querySelectorAll('.media-item'));
-      }
-    }
-
-    // Number of items visible per row (estimate by fitting in gallery width)
-    const galleryWidth = gallery.getBoundingClientRect().width;
-    const itemWidth = mediaItems[0].getBoundingClientRect().width + parseFloat(getComputedStyle(mediaItems[0]).marginRight || 0);
-    const visibleCount = Math.max(1, Math.floor(galleryWidth / itemWidth));
-    const totalItems = mediaItems.length;
-
-    // Track current index on gallery element
-    if (typeof gallery.currentIndex !== 'number') gallery.currentIndex = 0;
-    // Advance index (loop infinitely)
-    gallery.currentIndex += direction;
-    if (gallery.currentIndex < 0) gallery.currentIndex = totalItems - visibleCount;
-    if (gallery.currentIndex > totalItems - visibleCount) gallery.currentIndex = 0;
-
-    let offset = gallery.currentIndex * itemWidth;
-    // Set transform for each row (for two-row), or container (for one-row)
-    if (isTwoRow) {
-      const rows = gallery.querySelectorAll('.media-row');
-      rows.forEach(row => {
-        row.style.transform = `translateX(${-offset}px)`;
-      });
-    } else {
-      container.style.transform = `translateX(${-offset}px)`;
-    }
-  }
-
-  // Initialize gallery button states on page load (no longer needed, but function is a no-op)
-  window.addEventListener('DOMContentLoaded', () => {
-    const galleries = document.querySelectorAll('.media-gallery');
-    galleries.forEach(gallery => updateGalleryButtons(gallery));
-  });
-</script>
-
-</script>
-
-
-  <div id="lightbox" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); justify-content:center; align-items:center; z-index:9999; flex-direction:column;">
-    <span id="lightbox-close" style="position:absolute; top:20px; right:30px; color:white; font-size:2rem; cursor:pointer;">&times;</span>
-    <img id="lightbox-img" src="" alt="" style="max-width:90%; max-height:80%; border-radius:10px; margin-bottom:1rem; object-fit:contain;">
-    <video id="lightbox-video" controls style="max-width:90%; max-height:80%; border-radius:10px; margin-bottom:1rem; display:none;"></video>
-    <p id="lightbox-caption" style="color:white; font-size:1rem; max-width:80%; text-align:center;"></p>
-  </div>
-
-  <script>
-    document.querySelectorAll('.media-item').forEach(item => {
-      item.addEventListener('click', () => {
-        const lightbox = document.getElementById('lightbox');
-        const img = document.getElementById('lightbox-img');
-        const video = document.getElementById('lightbox-video');
-        const caption = document.getElementById('lightbox-caption');
-        const capText = item.parentElement.querySelector('.media-caption')?.innerText || '';
-
-        if (item.tagName.toLowerCase() === 'video') {
-          video.src = item.src;
-          video.style.display = 'block';
-          img.style.display = 'none';
-        } else {
-          img.src = item.src;
-          img.style.display = 'block';
-          video.style.display = 'none';
-        }
-        caption.textContent = capText;
-        lightbox.style.display = 'flex';
-      });
-    });
-
-    document.getElementById('lightbox-close').addEventListener('click', () => {
-      const lightbox = document.getElementById('lightbox');
-      const video = document.getElementById('lightbox-video');
-      video.pause();
-      lightbox.style.display = 'none';
-    });
-
-    document.getElementById('lightbox').addEventListener('click', (e) => {
-      if (e.target.id === 'lightbox') {
-        const video = document.getElementById('lightbox-video');
-        video.pause();
-        e.currentTarget.style.display = 'none';
-      }
-    });
-  </script>
-
-  <script>
-  function toggleExtraImages(button) {
-    const extraContainer = button.previousElementSibling;
-    if (extraContainer.style.display === "none" || extraContainer.style.display === "") {
-      extraContainer.style.display = "grid";
-      button.textContent = "Show Less Images";
-    } else {
-      extraContainer.style.display = "none";
-      button.textContent = "Show More Images";
-    }
-  }
-  </script>
-
-  <script>
-  let hoveredGallery = null;
-
-  // Track which gallery is being hovered
-  document.querySelectorAll('.media-gallery').forEach(gallery => {
-    gallery.addEventListener('mouseenter', () => {
-      hoveredGallery = gallery.querySelector('.media-container');
-    });
-    gallery.addEventListener('mouseleave', () => {
-      hoveredGallery = null;
-    });
-  });
-
-  // Listen for left/right arrow key presses
-  document.addEventListener('keydown', (e) => {
-    if (!hoveredGallery) return;
-    const scrollAmount = 100; // pixels per key press
-    if (e.key === 'ArrowRight') {
-      hoveredGallery.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-      e.preventDefault();
-    } else if (e.key === 'ArrowLeft') {
-      hoveredGallery.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
-      e.preventDefault();
-    }
-  });
-  </script>
-
-
-  <!-- Image Modal -->
-<div id="imageModal" class="image-modal">
-  <span class="close-modal">&times;</span>
-  <img class="modal-content" id="modalImage">
+<div class="page" id="awards" data-page data-title="Awards" hidden>
+  <section aria-labelledby="awards-heading">
+    <h2 id="awards-heading">Awards</h2>
+    <div class="awards-grid">
+      <div class="award-category">
+        <h3>Research</h3>
+        <ul>
+          <li>Junior Science and Humanities Symposium, National Oral Presenter, 2024</li>
+          <li>Best Paper Award, 3rd Place, IEEE 3rd International Conference on Machine Intelligence, 2024</li>
+          <li>Synopsys Championship Second Place, Physical Science, 2025</li>
+          <li>Sigma Xi Student Research Compeition Grand Prize, 2025</li>
+          <li>Synopsys Championship 2nd Place, Electrical Engineering, 2024</li>
+        </ul>
+      </div>
+      <div class="award-category">
+        <h3>Entrepreneurship</h3>
+        <ul>
+          <li>Pete Conrad Scholar, Energy & Environment Category, Conrad Challenge, 2025</li>
+          <li>Diamond Challenge Finalist, 2025</li>
+          <li>1517 Fund Medici Grant of $1k</li>
+          <li>Conrad Challenge Innovator Team (2025)</li>
+        </ul>
+      </div>
+      <div class="award-category">
+        <h3>Olympiads & Competitions</h3>
+        <ul>
+          <li>4x AIME Qualifier (2021-2024), 2x w/ Distinction (2023)</li>
+          <li>USACO Gold (2025)</li>
+          <li>FRC Worlds Qualifier 2023, Impact Award</li>
+          <li>FTC NorCal Regional Finalist, Control Award 2nd Place, Inspire Award 2nd</li>
+          <li>Technology Student Association, Tests of Engineering Aptitude, Math, and Science Nationals Qualifying Team, 2023 & 2025 </li>
+          <li>Scholastic Art and Writing Honorable Mention, 2022 & 2024</li>
+          <li>AP Scholar w/ Distinction (2024, 2025)</li> 
+        </ul>
+      </div>
+      <div class="award-category">
+        <h3>Volunteering / Misc.</h3>
+        <ul>
+          <li>President's Volunteer Service Award Gold, 2024</li>
+          <li>President's Volunteer Service Award Bronze, 2023</li>
+          <li>Section Runner Up, Varsity Tennis, 2025</li>
+          <li>All-League 3rd Team, Top 20 Player, 2024</li>
+          <li>Section Semi-finalist, League Runner Up, 2024 </li>
+          <li>Bay Area Tennis Classic, Runner Up, 2025</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 </div>
 
-<script>
-  const modal = document.getElementById('imageModal');
-  const modalImg = document.getElementById('modalImage');
-  const closeBtn = document.querySelector('.close-modal');
-  let currentGallery = [];
-  let currentIndex = 0;
+</main>
 
-  // Open modal when image clicked
-  document.querySelectorAll('.media-item').forEach(item => {
-    if (item.tagName.toLowerCase() === 'img') {
-      item.addEventListener('click', e => {
-        const gallery = Array.from(e.target.closest('.media-container')
-          .querySelectorAll('.media-item'))
-          .filter(el => el.tagName.toLowerCase() === 'img');
-        currentGallery = gallery;
-        currentIndex = gallery.indexOf(e.target);
+<footer class="site-footer">
+  <p>&copy; 2026 Eddie Zhang</p>
+  <ul>
+    <li><a href="#home">Back to top</a></li>
+  </ul>
+</footer>
 
-        modal.style.display = 'block';
-        modalImg.src = e.target.src;
-      });
-    }
-  });
-
-  // Close modal on X or background click
-  closeBtn.onclick = () => { modal.style.display = 'none'; };
-  modal.onclick = e => { if (e.target === modal) modal.style.display = 'none'; };
-
-  // Keyboard controls
-  document.addEventListener('keydown', e => {
-    if (modal.style.display === 'block') {
-      if (e.key === 'Escape') modal.style.display = 'none';
-      else if (e.key === 'ArrowRight') showNextImage();
-      else if (e.key === 'ArrowLeft') showPrevImage();
-    }
-  });
-
-  function showNextImage() {
-    if (currentGallery.length === 0) return;
-    currentIndex = (currentIndex + 1) % currentGallery.length;
-    modalImg.src = currentGallery[currentIndex].src;
-  }
-
-  function showPrevImage() {
-    if (currentGallery.length === 0) return;
-    currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
-    modalImg.src = currentGallery[currentIndex].src;
-  }
-</script>
+<dialog id="viewer" class="viewer" aria-label="Photo viewer">
+  <div class="vw-top">
+    <p class="vw-count" aria-live="polite"></p>
+    <button type="button" class="vw-close" aria-label="Close viewer">&times;</button>
+  </div>
+  <div class="vw-stage">
+    <button type="button" class="vw-nav vw-prev" aria-label="Previous photo">&#10094;</button>
+    <div class="vw-media"></div>
+    <button type="button" class="vw-nav vw-next" aria-label="Next photo">&#10095;</button>
+  </div>
+  <p class="vw-caption"></p>
+</dialog>
 
 </body>
-<script>
-  window.addEventListener('DOMContentLoaded', () => {
-    const animatedElements = document.querySelectorAll('section, .project, .award-category, #publications');
-    animatedElements.forEach(el => {
-      el.style.opacity = '1';
-      el.style.transform = 'translateY(0)';
-    });
-  });
-</script>
-</html>
-<script>
-function showPage(page) {
-  const pages = {
-    home: document.getElementById('page-home'),
-    projects: document.getElementById('page-projects'),
-    entrepreneurship: document.getElementById('page-entrepreneurship'),
-    'stem-projects': document.getElementById('page-stem-projects')
-  };
-  // 'research' lives on the home page; anything unknown falls back to home
-  const target = pages[page] ? page : 'home';
-  for (const name in pages) {
-    if (pages[name]) pages[name].style.display = name === target ? 'block' : 'none';
-  }
-
-  if (page === 'research') {
-    document.getElementById('research').scrollIntoView({ behavior: 'smooth' });
-  } else {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-}
-</script>
-<script>
-  function toggleDetails(button) {
-    const details = button.nextElementSibling;
-    if (details.style.display === "none") {
-      details.style.display = "block";
-      button.textContent = "Show Less";
-    } else {
-      details.style.display = "none";
-      button.textContent = "Learn More";
-    }
-  }
-</script>
-
-<script>
-  const modal = document.getElementById('imageModal');
-  // const modalImg = document.getElementById('modalImg');
-  const closeModalBtn = document.getElementById('closeModal');
-
-  // Open modal when any image is clicked
-  document.querySelectorAll('.media-item').forEach(img => {
-    img.addEventListener('click', () => {
-      modal.style.display = 'block';
-      modalImg.src = img.src;
-    });
-  });
-
-  // Close modal
-  function closeModal() {
-    modal.style.display = 'none';
-    modalImg.src = '';
-  }
-
-  // X button
-  closeModalBtn.addEventListener('click', closeModal);
-
-  // Escape key
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeModal();
-  });
-
-  // Click outside image
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) closeModal();
-  });
-</script>
-
 </html>
