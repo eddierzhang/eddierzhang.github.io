@@ -487,6 +487,10 @@ h2 + .project { border-top: 0; padding-top: 0; }
   position: relative;
   margin: 0;
 }
+/* App screenshots need to be large enough to read */
+.media-gallery-large { --item-h: clamp(220px, 40vw, 460px); }
+.media-gallery-large .media-item { max-width: min(88vw, 760px); }
+
 .media-container {
   display: grid;
   gap: 0.6rem;
