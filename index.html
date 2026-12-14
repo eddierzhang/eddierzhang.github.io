@@ -50,6 +50,7 @@
         <div class="dropdown-content">
           <a href="#" onclick="showPage('projects'); document.getElementById('FullHouse').scrollIntoView({behavior:'smooth'}); return false;">FullHouse</a>
           <a href="#" onclick="showPage('projects'); document.getElementById('Moments').scrollIntoView({behavior:'smooth'}); return false;">Moments</a>
+          <a href="#" onclick="showPage('projects'); document.getElementById('RunwayRadar').scrollIntoView({behavior:'smooth'}); return false;">Runway Radar</a>
         </div>
       </div>
       <div class="dropdown">
@@ -599,6 +600,35 @@
         <h4>Links</h4>
         <ul>
           <li><a href="https://github.com/eddierzhang/video_retrieval" target="_blank" rel="noopener noreferrer">Source code on GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="project" id="RunwayRadar">
+      <h3><a href="https://github.com/eddierzhang/VercelHack" target="_blank" rel="noopener noreferrer">Runway Radar</a></h3>
+      <p class="tagline">A weekly AI analyst that tells a startup what its competitors changed and what each change does to its runway</p>
+      <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
+      <div class="project-details" style="display: block;">
+        <h4>Overview</h4>
+        <p>Every Monday, Runway Radar checks each competitor's pricing page, changelog and news, compares them with last week's copies, and decides which changes matter. Each one is then traced through a chain of cause and effect, from the competitor's move to the startup's likely response, its growth and margin, and finally its runway in months, with the reasoning shown step by step.</p>
+        <p>The result is published as an interactive brief. Every assumption behind a figure is editable, so moving a slider or asking a what-if question recalculates the runway in the browser.</p>
+        <h4>The brief</h4>
+        <figure class="project-figure">
+          <a href="assets/images/runwayradar/brief.png" target="_blank" rel="noopener noreferrer"><img src="assets/images/runwayradar/brief.png" alt="A Runway Radar weekly brief showing a competitor's price cut and its effect on runway" loading="lazy" /></a>
+          <figcaption>Figure 1. A weekly brief built from sample data. A fictional competitor's price cut is followed through five steps to a runway that is 1.2 months shorter, and three possible responses are compared side by side.</figcaption>
+        </figure>
+        <h4>How it works</h4>
+        <ul>
+          <li><strong>A scheduled agent.</strong> The agent is built with Vercel's eve framework. A weekly schedule opens a thread on a Vercel Board, where the run starts and reports back, and a run can also be started on demand.</li>
+          <li><strong>One sandbox per competitor.</strong> Each competitor's pages are fetched and cleaned in a separate Vercel Sandbox. The runway calculation and the brief are built in sandboxes of their own with no internet access.</li>
+          <li><strong>Figures from an engine.</strong> The model, called through Vercel AI Gateway, judges which changes are material. The runway figures come from a deterministic month-by-month engine driven by cause-and-effect rules, and each assumption carries a reason and a range.</li>
+          <li><strong>One engine, two languages.</strong> The engine exists in Python for the sandbox and in TypeScript for the browser, and the tests hold the two to the same results on 29 fixture cases.</li>
+          <li><strong>A web app around each run.</strong> A Next.js site shows a run as a five-step timeline, the interactive brief, a history of past briefs and the watchlist of competitors, with snapshots and briefs kept in Vercel Blob.</li>
+        </ul>
+        <h4>Links</h4>
+        <ul>
+          <li><a href="https://github.com/eddierzhang/VercelHack" target="_blank" rel="noopener noreferrer">Source code on GitHub</a></li>
+          <li><a href="https://vercelhack-nine.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>, which uses a fictional startup and competitor</li>
         </ul>
       </div>
     </div>
