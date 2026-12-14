@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" width="1100" height="380" role="img" aria-label="Moments retrieval pipeline" font-family="'Open Sans','Segoe UI',Helvetica,Arial,sans-serif">
-<title>Moments retrieval pipeline</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" width="1100" height="380" role="img" aria-label="Video retrieval pipeline" font-family="'Open Sans','Segoe UI',Helvetica,Arial,sans-serif">
+<title>Video retrieval pipeline</title>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6b7b"/></marker></defs>
 <rect width="1100" height="380" fill="#ffffff"/>
 <text x="22" y="30" text-anchor="start" font-size="12" font-weight="700" fill="#0b7a70" letter-spacing="1.2">INDEX ONCE PER VIDEO</text>

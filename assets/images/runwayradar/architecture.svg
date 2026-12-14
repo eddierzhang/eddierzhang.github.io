@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420" role="img" aria-label="Runway Radar architecture" font-family="'Open Sans','Segoe UI',Helvetica,Arial,sans-serif">
+<title>Runway Radar architecture</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6b7b"/></marker></defs>
+<rect width="1100" height="420" fill="#ffffff"/>
+<rect x="40" y="30" width="390" height="54" rx="9" fill="#ffffff" stroke="#c9d5e1" stroke-width="1.5"/>
+<text x="235.0" y="54.0" text-anchor="middle" font-size="14" font-weight="600" fill="#1b2733">Weekly schedule</text>
+<text x="235.0" y="71.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5b6b7b">Monday 07:00 PT, opens a thread on Vercel Board</text>
+<rect x="670" y="30" width="390" height="54" rx="9" fill="#14304f" stroke="#14304f" stroke-width="1.5"/>
+<text x="865.0" y="54.0" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">Web app</text>
+<text x="865.0" y="71.0" text-anchor="middle" font-size="11" font-weight="400" fill="#ffffff">Next.js · run timeline, interactive brief, what-ifs</text>
+<rect x="20" y="130" width="1060" height="100" rx="12" fill="#f3f6f9" stroke="#c9d5e1" stroke-dasharray="5 4"/>
+<text x="34" y="150" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b7a70" letter-spacing="1.2">EVE AGENT</text>
+<rect x="20" y="270" width="1060" height="130" rx="12" fill="#f3f6f9" stroke="#c9d5e1" stroke-dasharray="5 4"/>
+<text x="34" y="290" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b7a70" letter-spacing="1.2">VERCEL</text>
+<rect x="40" y="160" width="180" height="50" rx="9" fill="#ffffff" stroke="#c9d5e1" stroke-width="1.5"/>
+<text x="130.0" y="189.6" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">Snapshot competitors</text>
+<rect x="250" y="160" width="180" height="50" rx="9" fill="#ffffff" stroke="#c9d5e1" stroke-width="1.5"/>
+<text x="340.0" y="189.6" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">Judge what changed</text>
+<rect x="460" y="160" width="180" height="50" rx="9" fill="#ffffff" stroke="#c9d5e1" stroke-width="1.5"/>
+<text x="550.0" y="189.6" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">Run chains</text>
+<rect x="670" y="160" width="180" height="50" rx="9" fill="#ffffff" stroke="#c9d5e1" stroke-width="1.5"/>
+<text x="760.0" y="189.6" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">Build brief</text>
+<rect x="880" y="160" width="180" height="50" rx="9" fill="#ffffff" stroke="#c9d5e1" stroke-width="1.5"/>
+<text x="970.0" y="189.6" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">Publish brief</text>
+<rect x="40" y="305" width="180" height="64" rx="9" fill="#e4f6f3" stroke="#0d9488" stroke-width="1.5"/>
+<text x="130.0" y="334.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">Sandbox per competitor</text>
+<text x="130.0" y="351.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5b6b7b">fetch pages, internet on</text>
+<rect x="250" y="305" width="180" height="64" rx="9" fill="#e4f6f3" stroke="#0d9488" stroke-width="1.5"/>
+<text x="340.0" y="334.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">AI Gateway</text>
+<text x="340.0" y="351.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5b6b7b">model calls</text>
+<rect x="460" y="305" width="180" height="64" rx="9" fill="#e4f6f3" stroke="#0d9488" stroke-width="1.5"/>
+<text x="550.0" y="334.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">Sandbox</text>
+<text x="550.0" y="351.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5b6b7b">runway engine, no internet</text>
+<rect x="670" y="305" width="180" height="64" rx="9" fill="#e4f6f3" stroke="#0d9488" stroke-width="1.5"/>
+<text x="760.0" y="334.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">Sandbox</text>
+<text x="760.0" y="351.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5b6b7b">brief builder, no internet</text>
+<rect x="880" y="305" width="180" height="64" rx="9" fill="#e4f6f3" stroke="#0d9488" stroke-width="1.5"/>
+<text x="970.0" y="334.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1b2733">Blob</text>
+<text x="970.0" y="351.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5b6b7b">snapshots, briefs, history</text>
+<path d="M235 84 L235 128" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="243" y="110" text-anchor="start" font-size="12" font-weight="400" fill="#5b6b7b">start a run</text>
+<path d="M760 84 L760 128" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="768" y="110" text-anchor="start" font-size="12" font-weight="400" fill="#5b6b7b">run now</text>
+<path d="M970 160 L970 86" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="962" y="110" text-anchor="end" font-size="12" font-weight="400" fill="#5b6b7b">brief and live events</text>
+<path d="M220 185 L248 185" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M430 185 L458 185" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M640 185 L668 185" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M850 185 L878 185" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M130.0 210 L130.0 303" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M340.0 210 L340.0 303" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M550.0 210 L550.0 303" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M760.0 210 L760.0 303" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M970.0 210 L970.0 303" fill="none" stroke="#5b6b7b" stroke-width="1.6" marker-end="url(#a)"/>
+</svg>
