@@ -500,7 +500,39 @@
     </div>
 
     <div class="project" id="VideoRetrieval">
-      <h3><a href="https://github.com/eddierzhang/video_retrieval" target="_blank" rel="noopener noreferrer">Hierarchical Video Retrieval System</a></h3>
+      <h3><a href="moments/" target="_blank" rel="noopener noreferrer">Hierarchical Video Retrieval System</a></h3>
+      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
+      <div class="media-gallery">
+        <div class="media-container">
+          <div class="media-row">
+            <div class="media-wrapper">
+              <img src="assets/images/moments/demo.jpg" alt="Visual search for &quot;a butterfly flying next to a rabbit&quot; in a ten-minute film" class="media-item" loading="lazy" />
+              <p class="media-caption">Visual search scanning a ten-minute film for "a butterfly flying next to a rabbit"</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="assets/images/moments/embedding-space.jpg" alt="Map of chunk embeddings with the closest matches joined to the query" class="media-item" loading="lazy" />
+              <p class="media-caption">158 real chunk embeddings, with the closest matches to a query</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="assets/images/moments/tiling.jpg" alt="A street scene split into four tiles with a similarity score for each" class="media-item" loading="lazy" />
+              <p class="media-caption">Tiling: a small subject scores 0.221 in its tile and 0.126 in the whole frame</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="assets/images/moments/chunking.jpg" alt="Overlapping 120, 30 and 8 second chunks over a cooking video" class="media-item" loading="lazy" />
+              <p class="media-caption">Chunks at three time scales narrowing to one 8-second window</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="assets/images/moments/results.jpg" alt="Top three visual matches for &quot;chopping a red onion&quot;" class="media-item" loading="lazy" />
+              <p class="media-caption">Visual search results, with near misses marked</p>
+            </div>
+            <div class="media-wrapper">
+              <img src="assets/images/moments/performance.jpg" alt="Bar charts of indexing and query times" class="media-item" loading="lazy" />
+              <p class="media-caption">Measured times: a 5:47 video indexed in 157 s on an RTX 4080 SUPER</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint">↔ Scroll sideways, drag the bar at the bottom, or use arrow keys to navigate galleries</div>
       <p class="tagline">Natural-language video retrieval that runs entirely on your own machine</p>
       <button class="expand-button" onclick="toggleDetails(this)">Show Less</button>
       <div class="project-details" style="display: block;">
@@ -508,13 +540,14 @@
         <p>The system answers plain-English questions about a video with timestamped clips: "when does someone get out of the car?", "who says 'thank you'?", "read the license plate". Every model runs locally, covering query planning, embeddings, transcription, scene descriptions, verification and OCR, so there is no API key, no account, and no video ever leaves the computer.</p>
         <p>The pipeline is coarse-to-fine. A video is indexed once into overlapping chunks at three time scales, and each query then narrows broad regions down to precise timestamps instead of processing every frame.</p>
         <h4>Figures</h4>
+        <p>The <a href="moments/">interactive case study</a> has working versions of these figures, where you can switch queries, drag through the evidence timeline and change the channel weights.</p>
         <figure class="project-figure">
-          <a href="assets/images/moments/pipeline.svg" target="_blank" rel="noopener noreferrer"><img src="assets/images/moments/pipeline.svg" alt="Video retrieval pipeline diagram" loading="lazy" /></a>
-          <figcaption>Figure 1. The pipeline. A video is indexed once (top); each question is then planned, retrieved, refined and verified against those indexes (bottom).</figcaption>
+          <a href="assets/images/moments/architecture.png" target="_blank" rel="noopener noreferrer"><img src="assets/images/moments/architecture.png" alt="Video retrieval system diagram" loading="lazy" /></a>
+          <figcaption>Figure 1. The system. A video is indexed once (top); each question is then planned and retrieved (middle), localized, verified and trimmed (bottom).</figcaption>
         </figure>
         <figure class="project-figure">
-          <a href="assets/images/moments/coarse-to-fine.svg" target="_blank" rel="noopener noreferrer"><img src="assets/images/moments/coarse-to-fine.svg" alt="Coarse-to-fine search illustration" loading="lazy" /></a>
-          <figcaption>Figure 2. Coarse-to-fine search on a four-minute video. Evidence from every channel is combined on one timeline, and the search follows the peak from 120-second chunks down to 8-second chunks. Illustrative, not measured data.</figcaption>
+          <a href="assets/images/moments/evidence.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/images/moments/evidence.jpg" alt="Evidence timeline for a flying squirrel query" loading="lazy" /></a>
+          <figcaption>Figure 2. Measured evidence for &quot;a flying squirrel gliding through the air&quot;. Visual and scene scores are added, evidence for confounders is subtracted, and the combined peak falls inside the marked glide at 7:20.</figcaption>
         </figure>
         <h4>How it works</h4>
         <ul>
@@ -526,8 +559,10 @@
         </ul>
         <h4>Links</h4>
         <ul>
+          <li><a href="moments/">Interactive case study</a></li>
           <li><a href="https://github.com/eddierzhang/video_retrieval" target="_blank" rel="noopener noreferrer">Source code on GitHub</a></li>
         </ul>
+        <p style="font-size: 0.85rem;">Footage: <a href="https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm" target="_blank" rel="noopener noreferrer">Big Buck Bunny</a>, © Blender Foundation, and <a href="https://commons.wikimedia.org/wiki/File:Road_traffic_on_Stritarjeva_street.webm" target="_blank" rel="noopener noreferrer">Road traffic on Stritarjeva street</a>, Sounds of Changes, both <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>; cooking demo by USDA and an interview by A.-K. D., public domain. Resized and cropped; full credits are in the case study.</p>
       </div>
     </div>
 
