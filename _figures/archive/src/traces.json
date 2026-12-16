@@ -1,0 +1,236 @@
+{
+ "demo": [
+  {
+   "name": "runway-radar",
+   "kind": "invoke_agent",
+   "start": 0.0,
+   "end": 19.319
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 0.017,
+   "end": 3.497
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 0.019,
+   "end": 1.791,
+   "tokensIn": 5500,
+   "tokensOut": 43
+  },
+  {
+   "name": "snapshot_competitors",
+   "kind": "execute_tool",
+   "start": 1.783,
+   "end": 3.493
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 3.512,
+   "end": 6.278
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 3.512,
+   "end": 6.11,
+   "tokensIn": 5780,
+   "tokensOut": 265
+  },
+  {
+   "name": "bash",
+   "kind": "execute_tool",
+   "start": 6.079,
+   "end": 6.276
+  },
+  {
+   "name": "bash",
+   "kind": "execute_tool",
+   "start": 6.088,
+   "end": 6.272
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 6.289,
+   "end": 12.123
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 6.289,
+   "end": 11.558,
+   "tokensIn": 7761,
+   "tokensOut": 624
+  },
+  {
+   "name": "run_chains",
+   "kind": "execute_tool",
+   "start": 11.511,
+   "end": 12.119
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 12.137,
+   "end": 15.11
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 12.138,
+   "end": 14.032,
+   "tokensIn": 8650,
+   "tokensOut": 112
+  },
+  {
+   "name": "build_brief",
+   "kind": "execute_tool",
+   "start": 13.994,
+   "end": 15.106
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 15.122,
+   "end": 16.743
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 15.123,
+   "end": 15.989,
+   "tokensIn": 8823,
+   "tokensOut": 35
+  },
+  {
+   "name": "publish_brief",
+   "kind": "execute_tool",
+   "start": 15.943,
+   "end": 16.74
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 16.756,
+   "end": 19.317
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 16.757,
+   "end": 19.314,
+   "tokensIn": 8885,
+   "tokensOut": 417
+  }
+ ],
+ "live": [
+  {
+   "name": "runway-radar",
+   "kind": "invoke_agent",
+   "start": 0.0,
+   "end": 66.327
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 0.005,
+   "end": 27.557
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 0.005,
+   "end": 1.992,
+   "tokensIn": 6580,
+   "tokensOut": 145
+  },
+  {
+   "name": "bash",
+   "kind": "execute_tool",
+   "start": 1.966,
+   "end": 2.028
+  },
+  {
+   "name": "snapshot_competitors",
+   "kind": "execute_tool",
+   "start": 1.979,
+   "end": 27.553
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 27.576,
+   "end": 32.837
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 27.576,
+   "end": 32.435,
+   "tokensIn": 32165,
+   "tokensOut": 576
+  },
+  {
+   "name": "web_search",
+   "kind": "execute_tool",
+   "start": 30.363,
+   "end": 30.384
+  },
+  {
+   "name": "add_competitors",
+   "kind": "execute_tool",
+   "start": 32.396,
+   "end": 32.836
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 32.847,
+   "end": 61.593
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 32.848,
+   "end": 61.541,
+   "tokensIn": 58397,
+   "tokensOut": 4664
+  },
+  {
+   "name": "web_search",
+   "kind": "execute_tool",
+   "start": 43.809,
+   "end": 43.833
+  },
+  {
+   "name": "web_search",
+   "kind": "execute_tool",
+   "start": 47.91,
+   "end": 47.933
+  },
+  {
+   "name": "run_chains",
+   "kind": "execute_tool",
+   "start": 61.451,
+   "end": 61.591
+  },
+  {
+   "name": "agent.step",
+   "kind": "agent.step",
+   "start": 61.617,
+   "end": 66.324
+  },
+  {
+   "name": "chat",
+   "kind": "chat",
+   "start": 61.618,
+   "end": 66.319,
+   "tokensIn": 25757,
+   "tokensOut": 826
+  }
+ ]
+}

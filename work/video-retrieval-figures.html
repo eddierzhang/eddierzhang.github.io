@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>How it works: Hierarchical Video Retrieval System | Eddie Zhang</title>
+  <meta name="description" content="Eight interactive figures showing how the Hierarchical Video Retrieval System finds a moment in a video.">
+  <meta name="theme-color" content="#14304f">
+  <link rel="icon" href="../EddieLogo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/video-figures.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-THP57V1G5C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-THP57V1G5C');
+  </script>
+</head>
+<body class="work">
+  <a class="skip" href="#main">Skip to content</a>
+  <main class="vr vr-page" id="main" aria-labelledby="how-title">
+    <div class="vr-wrap">
+      <header class="vr-intro">
+        <a class="back" href="video-retrieval.html">← Hierarchical Video Retrieval System</a>
+        <h1 id="how-title">How it works</h1>
+        <p>These figures follow a video from indexing to a trimmed clip. Frames, scores and timings come from real runs. Anything schematic or simulated says so.</p>
+        <noscript>
+          <p>The figures need JavaScript. These two diagrams summarize the system.</p>
+          <img src="../assets/images/moments/pipeline.svg" alt="Video retrieval pipeline diagram" loading="lazy" />
+          <img src="../assets/images/moments/coarse-to-fine.svg" alt="Coarse-to-fine search illustration" loading="lazy" />
+        </noscript>
+      </header>
+      <div class="vr-figure" id="system" role="group" aria-labelledby="system-title">
+        <header class="vr-head"><p class="vr-num">01</p><h2 id="system-title">Index once, then every question reuses four searchable views of the video</h2><p class="vr-lead">Indexing is the expensive pass. It produces visual, scene and speech indexes that a 4B planner can weight differently for each question, so a new search starts from stored vectors.</p></header>
+        <div class="arch" id="arch"></div><p class="cap">Illustrations use real data where they show it: frames, transcript lines, keyword times, score curves and a scene vector from the indexed videos. The trees, bars and brackets are schematic. The visual index is the project’s own hierarchical index with exact dot products. FAISS serves scenes and speech. Quick searches skip verification and boundary refinement. Questions about on-screen text leave the planner for a separate OCR route.</p>
+      </div>
+      <div class="vr-figure" id="space" role="group" aria-labelledby="space-title">
+        <header class="vr-head"><p class="vr-num">02</p><h2 id="space-title">A question lands near the footage that looks like it</h2><p class="vr-lead">SigLIP 2 maps text and frames to the same 768 dimensions, so retrieval is a dot product. These are the real vectors for all 158 fine chunks of <cite>Big Buck Bunny</cite>.</p></header>
+        <div class="tabs" id="stabs"></div><div class="two"><div><div class="map" id="smap"></div><p class="cap" id="scap"></p></div><div id="sside"></div></div>
+      </div>
+      <div class="vr-figure" id="chunks" role="group" aria-labelledby="chunks-title">
+        <header class="vr-head"><p class="vr-num">03</p><h2 id="chunks-title">Long windows carry context. Short windows carry the timestamp.</h2><p class="vr-lead">Every second of video belongs to several overlapping chunks at once. Drag the playhead to see which ones hold it, or step from the whole video to one clip.</p></header>
+        <div id="chunk"></div>
+      </div>
+      <div class="vr-figure" id="tiling" role="group" aria-labelledby="tiling-title">
+        <header class="vr-head"><p class="vr-num">04</p><h2 id="tiling-title">Cropping gives a small subject more of the encoder’s pixels</h2><p class="vr-lead">SigLIP 2 sees 224 × 224 pixels, whatever the source size. The index embeds each frame whole and as four tiles, then keeps the best match.</p></header>
+        <div class="tiling" id="til"><div class="src"><img id="tsrc" alt="Street scene with a cleaner in an orange vest pushing a green cart"><div class="grid2"><i style="left:50%;top:0;width:1.5px;height:100%"></i><i style="top:50%;left:0;height:1.5px;width:100%"></i></div><div class="hl" id="thl"></div><div class="box" id="tbox"></div></div><div class="tiles" id="tiles"></div><svg class="proj" id="proj" aria-hidden="true"></svg></div>
+<div class="sees"><div><img id="pw" alt="The cleaner as the encoder receives them from the whole frame, 37 by 61 pixels"><p><b>From the whole frame</b><span class="mono">37 × 61 px</span> reach the encoder</p></div><div><img id="pt" alt="The cleaner as the encoder receives them from the tile, 72 by 118 pixels"><p><b>From the bottom-left tile</b><span class="mono">72 × 118 px</span> reach the encoder</p></div><div id="tbars"></div></div>
+<p class="cap">Query: “a street cleaner in an orange vest pushing a green cart”, frame at 0:15. This is one frame, chosen because it scores highest for this query. Tiles do not win on every frame, and this is not an average improvement.</p><button class="btn" id="tplay" style="margin-top:14px">Separate the tiles again</button>
+      </div>
+      <div class="vr-figure" id="evidence" role="group" aria-labelledby="evidence-title">
+        <header class="vr-head"><p class="vr-num">05</p><h2 id="evidence-title">Four noisy rankings become one timeline of evidence</h2><p class="vr-lead">Each channel is calibrated to 0–1 and mapped to 2-second bins. The planner sets the weights, and footage that resembles a named confounder is subtracted.</p></header>
+        <div class="tabs" id="etabs"></div><div class="evtop"><div><div class="view"><div class="spr" id="espr"></div><span class="tag mono" id="etc"></span></div></div><div><div class="ctl" style="margin-bottom:12px"><span class="badge" id="ebadge"></span><button class="btn" id="ereset">Restore measured weights</button></div><div class="calc" id="ecalc"></div><div id="esl" style="margin-top:12px"></div></div></div><div class="plot" id="eplot" tabindex="0" role="slider" aria-label="Evidence timeline position" aria-valuemin="0"></div><p class="cap" id="ecap"></p>
+      </div>
+      <div class="vr-figure" id="results" role="group" aria-labelledby="results-title">
+        <header class="vr-head"><p class="vr-num">06</p><h2 id="results-title">The runner-up often looks right and is still the wrong moment</h2><p class="vr-lead">Visual-only rankings across animation, street footage, cooking, an air show and an interview. Marks were judged by eye. This page does not report end-to-end accuracy for the verified pipeline.</p></header>
+        <div class="ex"><div class="ql" id="ql" role="group" aria-label="Queries"></div><div id="exr"></div></div>
+      </div>
+      <div class="vr-figure" id="nms" role="group" aria-labelledby="nms-title">
+        <header class="vr-head"><p class="vr-num">07</p><h2 id="nms-title">Verified proposals are tightened, then de-duplicated</h2><p class="vr-lead">The order matters. When a question asks for the single best moment, the code picks one proposal before refinement, so the last overlap check has nothing left to compare.</p></header>
+        <ol class="order" id="order"></ol>
+<h3>Boundary refinement, from real model calls</h3><p class="cap" style="margin:6px 0 18px">One selected search, “chopping a red onion”. At each stage the model inspects two short windows per boundary and says whether the transition is inside.</p><div class="ctl" style="margin-bottom:14px" id="rctl"></div><div id="rplot"></div><p class="cap" id="rcap"></p>
+<h3 style="margin-top:64px">Temporal NMS, replayed on 12 accepted proposals</h3><p class="cap" style="margin:6px 0 18px">“an airplane flying past a wooded hill”, first pass of the plane. The original search returned only its best moment, so this replays the project’s rule offline on every proposal the verifier accepted there.</p><div class="ctl" style="margin-bottom:18px" id="nctl"></div><div class="two"><div id="nplot"></div><div id="nside"></div></div>
+      </div>
+      <div class="vr-figure" id="perf" role="group" aria-labelledby="perf-title">
+        <header class="vr-head"><p class="vr-num">08</p><h2 id="perf-title">Indexing runs faster than playback. Verification dominates a search.</h2><p class="vr-lead">Single measured runs on two machines, shown separately. They describe these clips and are not a statistical benchmark.</p></header>
+        <div class="half" style="margin-top:0"><div><h3>Indexing, RTX 4080 SUPER</h3><div id="pidx" style="margin-top:18px"></div></div><div><h3>Query latency, RTX 4080 SUPER</h3><div id="pq" style="margin-top:18px"></div></div></div><h3 style="margin-top:60px">One verified search, Apple M5 Pro: 179 s</h3><div id="pex"></div>
+      </div>
+      <footer class="vr-credits"><p>Video sources: <a target="_blank" rel="noopener noreferrer" href="https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm">Big Buck Bunny</a>, © Blender Foundation, <a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. <a target="_blank" rel="noopener noreferrer" href="https://commons.wikimedia.org/wiki/File:Road_traffic_on_Stritarjeva_street.webm">Road traffic on Stritarjeva street</a>, Sounds of Changes, CC BY 3.0. <a target="_blank" rel="noopener noreferrer" href="https://commons.wikimedia.org/wiki/File:Hawker_Hurricane_at_Hahnweide_Air_Show_2013.ogv">Hawker Hurricane at Hahnweide Air Show 2013</a>, LEJ.approach/dvldi, CC BY 3.0. <a target="_blank" rel="noopener noreferrer" href="https://commons.wikimedia.org/wiki/File:20160715-AMS-LSC-9001-Farmers_Market-Food_Demo-Watermelon_Salad.webm">Watermelon Salad</a>, USDA, public domain. <a target="_blank" rel="noopener noreferrer" href="https://commons.wikimedia.org/wiki/File:Ned_Cantwell_shows_his_father%27s_culm_ball_maker.webm">Ned Cantwell shows his father’s culm ball maker</a>, A.-K. D., CC0. Frames were resized and cropped.</p><p>Searches ran on an Apple M5 Pro unless marked otherwise. One end-credits scene in Big Buck Bunny was described from 6 frames instead of 20, because the local model returned invalid output at the default.</p></footer>
+    </div>
+  </main>
+  <div class="figures-end"><nav class="pager" aria-label="Back to the project">
+<a href="video-retrieval.html">← Back to the project</a>
+</nav></div>
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/video-data.js" defer></script>
+  <script src="../assets/js/video-figures.js" defer></script>
+</body>
+</html>

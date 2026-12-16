@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>SPIRo: Soft Pipe Inspection Robot | Eddie Zhang</title>
+  <meta name="description" content="A 3D-printed, inchworm-inspired soft robot that crawls along gas pipelines using pneumatic artificial muscles and magnetic feet. It detects leaks with a machine learning model that combines methane and carbon monoxide readings with thermal images of the gas plume.">
+  <meta name="theme-color" content="#14304f">
+  <link rel="icon" href="../EddieLogo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-THP57V1G5C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-THP57V1G5C');
+  </script>
+</head>
+<body class="work">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="layout">
+    <header class="rail">
+      <img class="photo" src="../assets/images/thumbs/profile.jpg" alt="Eddie Zhang" width="120" height="120">
+      <div class="name"><a href="../index.html">Eddie Zhang</a></div>
+      <p class="role">Computer science at Caltech. Computer vision and robotics for real-world environments.</p>
+      <div class="icons">
+        <a href="mailto:eddie.r.zhang@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2.5 6.5 9.5 7 9.5-7"/></svg></a>
+        <a href="https://scholar.google.com/citations?user=KhHIC74AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
+        <a href="https://www.linkedin.com/in/eddie-zhang-72201b28b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a href="https://github.com/eddierzhang" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      </div>
+      <nav class="sections" aria-label="Sections">
+        <a href="../index.html#research" aria-current="true">Research</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#awards">Awards</a>
+      </nav>
+    </header>
+<main class="content" id="main">
+<a class="back" href="../index.html#research">← Research</a>
+<div class="project-head">
+<h1>SPIRo: Soft Pipe Inspection Robot</h1>
+<p class="summary">A 3D-printed, inchworm-inspired soft robot that crawls along gas pipelines using pneumatic artificial muscles and magnetic feet. It detects leaks with a machine learning model that combines methane and carbon monoxide readings with thermal images of the gas plume.</p>
+<div class="profiles"><a class="button" href="https://docs.google.com/document/d/1x99WdCraGylYzHjDFH_PxK4I8xHr_iNGWqHIq0X5nao/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Engineering notebook</a>
+<a class="button" href="https://github.com/eddierzhang/ModifiedDFC" target="_blank" rel="noopener noreferrer">Code</a>
+<a class="button" href="https://www.youtube.com/watch?v=Btl4Zmm5sTo" target="_blank" rel="noopener noreferrer">Video</a>
+<a class="button" href="../Poster.pdf" target="_blank" rel="noopener noreferrer">Poster (PDF)</a></div>
+</div>
+<dl class="facts">
+<div><dt>Published in</dt><dd>Frontiers in Environmental Science, RoboSoft 2025, ICMI 2024, CCDC 2024</dd></div>
+<div><dt>Patent</dt><dd>U.S. application 19/274,609, filed July 2025</dd></div>
+<div><dt>Built with</dt><dd>Evan Zhang</dd></div>
+</dl>
+<div class="gallery lead-figures">
+<figure><a class="photo-link" href="../SPIRoMain.jpg"><img src="../assets/images/thumbs/spiromain.jpg" alt="SPIRo crawling on a horizontal pipe" loading="lazy"></a><figcaption>SPIRo crawling on a horizontal pipe</figcaption></figure>
+<figure><a class="photo-link" href="../SPIRoField.jpg"><img src="../assets/images/thumbs/spirofield.jpg" alt="SPIRo in field testing at METEC" loading="lazy"></a><figcaption>SPIRo in field testing at METEC</figcaption></figure>
+<figure><video src="../SPIRoDemo.mp4" poster="../assets/images/thumbs/spiro-demo-video.jpg" controls preload="none" aria-label="SPIRo crawling along a pipe"></video><figcaption>SPIRo crawling demonstration video. <a href="https://www.youtube.com/watch?v=Btl4Zmm5sTo" target="_blank" rel="noopener noreferrer">Video Link</a></figcaption></figure>
+<figure><a class="photo-link" href="../Progression.png"><img class="whole" src="../assets/images/thumbs/progression.jpg" alt="SPIRo Progression" loading="lazy"></a><figcaption>SPIRo Progression</figcaption></figure>
+</div>
+<details class="more"><summary>View 15 more photos</summary>
+<div class="gallery">
+<figure><a class="photo-link" href="../SPIRoRotate.gif"><img src="../assets/images/thumbs/spirorotate.jpg" alt="SPIRo rotation animation" loading="lazy"></a><figcaption>SPIRo rotation animation</figcaption></figure>
+<figure><a class="photo-link" href="../SPIRoCircuit.jpg"><img src="../assets/images/thumbs/spirocircuit.jpg" alt="SPIRo control circuit" loading="lazy"></a><figcaption>SPIRo control circuit</figcaption></figure>
+<figure><a class="photo-link" href="../SPIRo%20Conrad%201.jpg"><img src="../assets/images/thumbs/spiro-conrad-1.jpg" alt="SPIRo at Conrad Challenge event" loading="lazy"></a><figcaption>SPIRo at Conrad Challenge event</figcaption></figure>
+<figure><a class="photo-link" href="../METEC%206.png"><img src="../assets/images/thumbs/metec-6.jpg" alt="Working with METEC Staff" loading="lazy"></a><figcaption>Working with METEC Staff</figcaption></figure>
+<figure><a class="photo-link" href="../SPIRoMETECEddie.jpg"><img src="../assets/images/thumbs/spirometeceddie.jpg" alt="Testing at METEC" loading="lazy"></a><figcaption>Testing at METEC</figcaption></figure>
+<figure><a class="photo-link" href="../SPIRoMETEC1.jpg"><img src="../assets/images/thumbs/spirometec1.jpg" alt="Getting SPIRo sensors calibrated before testing" loading="lazy"></a><figcaption>Getting SPIRo sensors calibrated before testing</figcaption></figure>
+<figure><a class="photo-link" href="../HomeLab.png"><img src="../assets/images/thumbs/homelab.jpg" alt="At-Home Testing of SPIRo" loading="lazy"></a><figcaption>At-Home Testing of SPIRo</figcaption></figure>
+<figure><a class="photo-link" href="../SIRoPoster.png"><img class="whole" src="../assets/images/thumbs/siroposter.jpg" alt="SPIRo Research Poster" loading="lazy"></a><figcaption>SPIRo Research Poster (<a href="../Poster.pdf" target="_blank" rel="noopener noreferrer">View Enlarged PDF</a>)</figcaption></figure>
+<figure><a class="photo-link" href="../Patent.png"><img class="whole" src="../assets/images/thumbs/patent.jpg" alt="USPTO filing receipt for the patent application" loading="lazy"></a><figcaption>USPTO filing receipt for the patent application</figcaption></figure>
+<figure><a class="photo-link" href="../SPIRoArch1.png"><img class="whole" src="../assets/images/thumbs/spiroarch1.jpg" alt="SPIRo Gas Leak Detection ML Model" loading="lazy"></a><figcaption>SPIRo Gas Leak Detection ML Model</figcaption></figure>
+<figure><a class="photo-link" href="../SPIRoJSHS02.jpg"><img src="../assets/images/thumbs/spirojshs02.jpg" alt="Oral Presentation at JSHS" loading="lazy"></a><figcaption>Oral Presentation at JSHS</figcaption></figure>
+<figure><a class="photo-link" href="../ICMIPresentation.jpg"><img src="../assets/images/thumbs/icmipresentation.jpg" alt="Presentation at ICMI" loading="lazy"></a><figcaption>Presentation at ICMI</figcaption></figure>
+<figure><a class="photo-link" href="../ICMIProf.jpg"><img src="../assets/images/thumbs/icmiprof.jpg" alt="At ICMI with Professor Ahmed Abdelgawad" loading="lazy"></a><figcaption>At ICMI with Professor Ahmed Abdelgawad</figcaption></figure>
+<figure><a class="photo-link" href="../ICMIBestPaper.jpg"><img src="../assets/images/thumbs/icmibestpaper.jpg" alt="Third-place Best Paper Award at ICMI" loading="lazy"></a><figcaption>Third-place Best Paper Award at ICMI</figcaption></figure>
+<figure><a class="photo-link" href="../Robosoft%201.png"><img src="../assets/images/thumbs/robosoft-1.jpg" alt="Presentation at Robosoft &#x27;25" loading="lazy"></a><figcaption>Presentation at Robosoft '25</figcaption></figure>
+</div></details>
+<div class="writeup">
+<h2>Overview</h2>
+
+        <p>SPIRo, short for soft pipe inspection robot, was born from my personal experience with 
+          a gas leak explosion. Further investigating the dangers of faulty gas pipelines online, 
+          I discovered, in the US, half a million undetected leaks release 7.1 million tons of 
+          methane annually. However, existing leak detection methods remain costly, inefficient, 
+          and difficult to deploy at scale due to the harsh environments pipelines are found in. 
+          Together with my brother Evan, I developed SPIRo, using emerging soft robot technology, 
+          allowing it to adaptively navigate pipelines while using its sensors and an ML framework to 
+          scan for leaks.</p>
+        <p>SPIRo is fully 3D printed, and we custom-designed the robot from scratch in CAD, 
+          from its magnetic grippers to its flexible scissor linkage. To enable faster movement, 
+          SPIRo is equipped with McKibben artificial muscles that pneumatically inflate and deflate to 
+          push the robot’s scissor linkage. It follows an inch-worm inspired movement. 
+          SPIRo’s magnetic feet also alternate adhering and lifting away from the pipe, 
+          allowing the expanded scissor linkage to shift forward. A similar thing happens for 
+          vertical locomotion. </p>
+        <p>I developed a custom circuit using MOSFETs that regulates the opening and closing of 
+          the pneumatic valves that control the flow of air to and from each of SPIRo’s actuators, 
+          modeling its movement. The first iteration of SPIRo was equipped with two gas composition 
+          sensors for methane and carbon monoxide, where the data was processed by a simple artificial 
+          neural network to determine the presence of a leak. However, during outside at-home tests, 
+          I discovered that wind would blow the gas plume away from the sensors, leading to false 
+          negatives. Thus, I equipped SPIRo with a thermal camera as well, allowing it to “see” the 
+          rising gas plumes. These thermal images were processed with CNNs, while the gas sensors were 
+          processed with ANNs, before their predictions were finally fused. </p>
+        <p>After at home tests, I conducted rigorous real-field testing at the Methane Emissions 
+          Technology Evaluation Center collecting over 20,000 data points. One shortcoming that 
+          I noticed from these field tests was that the ML architecture I currently had implemented 
+          was too large and inefficient. Thus, using these learnings, I sought to develop a new, 
+          more efficient architecture through reducing model size. That led me to looking deeper into 
+          the CNNs that I was currently using. Since CNNs are pre-trained and developed on larger 
+          datasets such as ImageNet, I was curious to see if these full architectures were actually 
+          the best for detecting gas leaks from thermal images, or if only using a subsection of the 
+          layers was sufficient, which would save computation time. In fact, removing layers would help 
+          to prevent overfitting and improve accuracy too! I dissected each of the CNNs that I 
+          was using and analyzed the features extracted by each layer. I was fascinated by how different 
+          CNNs and their inner layers reacted to an infrared image of a gas leak, with some placing 
+          more emphasis on the color contrasts between the warmer (leak) regions and the cooler 
+          (no leak) regions, while others highlighted the boundary between the two regions. 
+          I decided to take a diverse set of the represented features from different CNNs to improve 
+          robustness, and this new architecture achieved an accuracy of 95% on field data.  
+          It is also one of the highlights of my journal paper!</p>
+        <p>SPIRo has gained the attention of entrepreneurs through winning the Conrad Challenge, 
+          and we are currently expanding our startup Enviro-AI to distribute SPIRo around the world, 
+          reaching out to venture capitalists from MIT, Equinor, and the 1517 Fund. I hope SPIRo 
+          will be on every pipeline around the world in the coming years. </p>
+
+        <p>I have co-founded a start-up, Enviro-AI, to bring this product to market. 
+        </p>
+
+        <h2>Recognition</h2>
+        <ul>
+          <li><strong><a href="https://spacecenter.org/conrad-scholars-at-the-2025-conrad-challenge/" target="_blank" rel="noopener noreferrer">Conrad Challenge</a></strong> – Pete Conrad Scholar, 2025, 
+            <a href="https://youtu.be/G7OaLVJINos" target="_blank" rel="noopener noreferrer">(Presentation)</a>
+          </li>
+          <li><strong><a href="https://diamondchallenge.org/finalists/" target="_blank" rel="noopener noreferrer">Diamond Challenge</a> Finalists (2025)</strong></li>
+          <li><strong><a href="https://jshs.org/wp-content/uploads/2024/05/62nd-NJSHS-Abstract-Book.pdf" target="_blank" rel="noopener noreferrer">National Junior Science and Humanities Symposium</a></strong> – Oral Presentation (2024)</li>
+          <li><strong>Medici Grant</strong> – $1000 from 1517 Fund (2025)</li>
+          <li><strong><a href="https://www.sigmaxi.org/news/article/2025/04/15/winners-announced-for-2025-sigma-xi-student-research-showcase" target="_blank" rel="noopener noreferrer">Sigma Xi Honorific Research Society</a></strong> – Research Showcase First Place, $500 Prize (2025)</li>
+          <li><strong><a href="https://jshs.org/wp-content/uploads/2024/05/62nd-NJSHS-Abstract-Book.pdf" target="_blank" rel="noopener noreferrer">JSHS Northern California</a></strong> – 2nd Place, $1500 (2024)</li>
+          <li><strong>Synopsys Science Fair</strong> – 2nd Award, Physical Sciences (2024, 2025)</li>
+          <li><strong>Synopsys Science Fair</strong> – IEEE Special Award (2024)</li>
+        </ul>
+        <h2>Publications</h2>
+        <ul>
+          <li>
+            <strong>Eddie Zhang</strong> and Evan Zhang (2025) 
+            "<a href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2025.1569621/full" target="_blank" rel="noopener noreferrer">
+              Gas pipeline leakage detection based on multiple multimodal deep feature selections and optimized deep forest classifier
+            </a>." 
+            Frontiers in Environmental Science, 13:1569621. 
+            doi: <a href="https://doi.org/10.3389/fenvs.2025.1569621" target="_blank" rel="noopener noreferrer">10.3389/fenvs.2025.1569621</a>.<div class="paper-links"><a class="button" href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2025.1569621/full" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+          <li>
+            <strong>Eddie Zhang</strong> and Evan Zhang, 
+            "<a href="https://ieeexplore.ieee.org/abstract/document/10585716" target="_blank" rel="noopener noreferrer">
+              Development of A Multimodal Deep Feature Fusion with Ensemble Learning Architecture for Real-Time Gas Leak Detection
+            </a>," 
+            2024 IEEE 3rd International Conference on Computing and Machine Intelligence (ICMI), Mt Pleasant, MI, USA, 2024, pp. 1-6, 
+            doi: <a href="https://doi.org/10.1109/ICMI60790.2024.10585716" target="_blank" rel="noopener noreferrer">10.1109/ICMI60790.2024.10585716</a>.
+            (<a href="https://docs.google.com/presentation/d/1_KfaM6-ugVSldSBNru1gA3N591IqWTrmo03MowQ4adg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a>), (Best Paper Award, 3rd place)<div class="paper-links"><a class="button" href="https://ieeexplore.ieee.org/abstract/document/10585716" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+          <li>
+            Evan Zhang and <strong>Eddie Zhang</strong>, 
+            "<a href="https://ieeexplore.ieee.org/abstract/document/11020922" target="_blank" rel="noopener noreferrer">
+              Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection
+            </a>," 
+            2025 IEEE 8th International Conference on Soft Robotics (RoboSoft), Lausanne, Switzerland, 2025, pp. 1-6, 
+            doi: <a href="https://doi.org/10.1109/RoboSoft63089.2025.11020922" target="_blank" rel="noopener noreferrer">10.1109/RoboSoft63089.2025.11020922</a>.
+            (<a href="https://docs.google.com/presentation/d/1-sF1N4rO-7iCKxS-nM50NiEAu8bXiT3p/edit?usp=sharing&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Slides</a>, 
+            <a href="https://youtu.be/hdthXFKD-o8" target="_blank" rel="noopener noreferrer">Full-form 8-minute Talk</a>)<div class="paper-links"><a class="button" href="https://ieeexplore.ieee.org/abstract/document/11020922" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+          <li>
+            Evan Zhang and <strong>Eddie Zhang</strong>, 
+            "<a href="https://ieeexplore.ieee.org/abstract/document/10587655" target="_blank" rel="noopener noreferrer">
+              SPIRo: An AI Based Origami Inspired Soft Robot with Multidimensional Locomotion and Multimodal Data Analysis for Infrastructure Assessments
+            </a>," 
+            2024 36th Chinese Control and Decision Conference (CCDC), Xi'an, China, 2024, pp. 3056-3061, 
+            doi: <a href="https://doi.org/10.1109/CCDC62350.2024.10587655" target="_blank" rel="noopener noreferrer">10.1109/CCDC62350.2024.10587655</a>.
+            (<a href="https://docs.google.com/presentation/d/1cLq0BMWZ9x4hjpzt3K-KKAxXx3ZzsX22-PQVRJxfpGc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Slides</a>)<div class="paper-links"><a class="button" href="https://ieeexplore.ieee.org/abstract/document/10587655" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+          <li>Patent application: U.S. non-provisional application 19/274,609, filed July 20, 2025.</li>
+        </ul>
+</div>
+<nav class="pager" aria-label="More work">
+<a href="ai-copilot.html">AI Copilot for Trauma Surgery: Recognizing and Predicting Surgical Actions with Vision-Language Models →</a>
+</nav>
+</main>
+  </div>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

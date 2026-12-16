@@ -1,0 +1,68 @@
+{
+ "profile": {
+  "name": "Notewell",
+  "description": "AI meeting-notes tool (fictional demo startup)",
+  "sample": true,
+  "mrr": 120000,
+  "monthlyGrowth": 0.1,
+  "monthlyChurn": 0.02,
+  "grossMargin": 0.62,
+  "inferenceShare": 0.28,
+  "netBurn": 310000,
+  "opexGrowth": 0.02,
+  "cash": 4200000
+ },
+ "chain": {
+  "trigger": "price_cut",
+  "name": "Competitor cuts price",
+  "params": [
+   {
+    "name": "cut",
+    "why": "Size of the competitor's cut, as a fraction (0.3 = 30%)",
+    "example": 0.3
+   }
+  ],
+  "assumptions": [
+   {
+    "name": "matchShare",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "decision": true,
+    "why": "We match half the cut on new deals to stay in the running."
+   },
+   {
+    "name": "growthPerTenPctCut",
+    "default": 0.01,
+    "min": 0.005,
+    "max": 0.02,
+    "why": "Each 10% cut costs us about 1 point of monthly growth."
+   }
+  ],
+  "derive": [
+   {
+    "name": "newDealPriceChange",
+    "value": "-cut * matchShare"
+   },
+   {
+    "name": "growthHit",
+    "value": "-growthPerTenPctCut * cut / 0.1"
+   }
+  ],
+  "effects": [
+   {
+    "type": "newDealPrice",
+    "value": "newDealPriceChange"
+   },
+   {
+    "type": "growth",
+    "value": "growthHit"
+   }
+  ],
+  "steps": [
+   "Competitor cuts price {cut:pct}",
+   "We match {matchShare:pct} of it on new deals \u2192 price per new seat {newDealPriceChange:+pct}",
+   "Monthly growth {growthBefore:pct} \u2192 {growthAfter:pct}"
+  ]
+ }
+}

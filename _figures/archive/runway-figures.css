@@ -1,0 +1,125 @@
+/* Figures on the Runway Radar page. The drawings are built from _figures/; colours follow styles.css. */
+.rf {
+  --ink: #14263a; --head: var(--site-ink, #14263a); --paper: #fff; --shade: #e9eef3; --pick: #e8f0f5;
+  --teal: #0b7a70; --teal-wash: #e4f2f0; --amber: #a8620a; --amber-wash: #fbf1e1; --red: #b3261e; --red-wash: #fbeae8;
+  --mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+  margin: 22px 0 8px;
+}
+.rf svg { display: block; max-width: 100%; height: auto; font-family: var(--font); }
+.rf .rf-m, .rf code, .rf pre, .rf output { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.rf figcaption { font-size: .9rem; line-height: 1.5; color: var(--muted); margin-top: 14px; max-width: 74ch; }
+.rf figcaption code { font-size: .84rem; color: var(--text); }
+.rf button { font: 500 .85rem var(--font); color: var(--ink); cursor: pointer; }
+.rf-button { padding: 6px 13px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
+.rf-button:hover { border-color: var(--teal); color: var(--teal); }
+.rf-narrow { display: none; }
+
+/* 1. System */
+.rf-system { overflow: visible; width: 100%; }
+.rf-layer { cursor: pointer; transition: opacity .2s; outline: none; }
+.rf-layer[data-dim] { opacity: .22; }
+.rf-layer[data-selected] .rf-plate, .rf-layer:focus-visible .rf-plate { stroke-opacity: 1; stroke-width: 2; }
+.rf-link { transition: opacity .2s; }
+.rf-link[data-state="off"] { opacity: .08; }
+.rf-link-line { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 3 3; stroke-opacity: .6; }
+.rf-link[data-state="on"] .rf-link-line { stroke-dasharray: none; stroke-opacity: 1; stroke-width: 1.5; }
+.rf-pulse { stroke: var(--ink); stroke-width: 5.5; stroke-linecap: round; stroke-dasharray: .01 99.99; stroke-dashoffset: 0; animation: rf-travel 3.6s linear infinite; }
+.rf-pulse-back { animation-direction: reverse; animation-delay: -1.8s; }
+@keyframes rf-travel { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -100; } }
+.rf-readout { min-height: 3.2em; margin: 10px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: .9375rem; line-height: 1.55; color: var(--ink); }
+.rf-keys { list-style: none; margin: 12px 0 0; padding: 0; font-size: .9rem; }
+.rf-keys li { margin: 0 0 6px; padding: 0; }
+
+/* 2. Trace */
+.rf-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-bottom: 16px; }
+.rf-seg { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.rf-seg button { border: 0; background: var(--paper); padding: 7px 13px; }
+.rf-seg button + button { border-left: 1px solid var(--line); }
+.rf-seg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.rf-stats { display: flex; gap: 24px; margin: 0 auto 0 0; }
+.rf-stats div { display: flex; align-items: baseline; gap: 7px; }
+.rf-stats dt { font-size: .85rem; color: var(--muted); }
+.rf-stats dt, .rf-stats dd { white-space: nowrap; }
+.rf-stats dd { margin: 0; font: 500 .95rem var(--mono); color: var(--ink); }
+.rf-stats .rf-amber { color: var(--amber); }
+.rf-span { cursor: pointer; outline: none; }
+.rf-span:focus-visible > rect:first-child { stroke: var(--teal); stroke-width: 1.5; }
+.rf-inspect { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 24px; min-height: 124px; padding-top: 14px; border-top: 1px solid var(--ink); font-size: .9rem; line-height: 1.5; }
+.rf-inspect p { margin: 0 0 4px; }
+.rf-inspect-name { color: var(--ink); }
+.rf-inspect-name span { color: var(--muted); margin-left: 6px; font-size: .85rem; }
+.rf-inspect pre { margin: 0; align-self: start; padding: 11px 13px; background: var(--ink); color: #e8eef4; border-radius: 4px; font-size: .76rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.rf-inspect pre i { font-style: normal; color: #8fa3b6; }
+
+/* 3. Boxes */
+.rf-scenes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.rf-scene { width: 100%; }
+.rf-box { transition: opacity .5s; }
+.rf-box[data-gone] { opacity: .16; }
+.rf-drop { opacity: 0; transform: translateY(-16px); transition: opacity .3s, transform .45s cubic-bezier(.2, .8, .3, 1); }
+.rf-drop[data-on] { opacity: 1; transform: none; }
+.rf-page { opacity: 0; transform: translateY(-120px); transition: opacity .35s, transform .7s cubic-bezier(.2, .8, .3, 1); }
+.rf-page[data-on] { opacity: 1; transform: none; }
+.rf-seal { opacity: 0; transition: opacity .4s; }
+.rf-seal[data-on] { opacity: 1; }
+.rf-io { opacity: .3; transition: opacity .3s; }
+.rf-io[data-on] { opacity: 1; }
+.rf-io[data-on] path:first-child { stroke-width: 2.4; }
+.rf-flow { animation: rf-march .7s linear infinite; }
+@keyframes rf-march { to { stroke-dashoffset: -14; } }
+.rf .rf-code { list-style: none; margin: 10px 0 12px; padding: 0; border-top: 1px solid var(--ink); }
+.rf .rf-code li { margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
+.rf-code button { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px; width: 100%; padding: 8px 10px; border: 0; background: none; text-align: left; align-items: baseline; }
+.rf-code code { font-size: .78rem; font-weight: 400; line-height: 1.5; color: var(--muted); overflow-wrap: anywhere; }
+.rf-code button:hover { background: var(--tint); }
+.rf-code [aria-current] { background: var(--pick); box-shadow: inset 3px 0 var(--teal); }
+.rf-code [aria-current]:hover { background: var(--pick); }
+.rf-code [aria-current] code { color: var(--ink); }
+
+/* 4. Pipeline and engine */
+.rf-thread { stroke: var(--amber); stroke-width: 1.6; stroke-dasharray: 5 3; animation: rf-march2 1.1s linear infinite; }
+@keyframes rf-march2 { to { stroke-dashoffset: -16; } }
+.rf-border { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 28px; padding: 10px 0 10px 16px; border-block: 1px solid var(--ink); font-size: .875rem; color: var(--ink); box-shadow: inset 2px 0 var(--teal); }
+.rf-border p { display: flex; align-items: center; gap: 9px; margin: 0; }
+.rf-border svg { flex: none; }
+.rf-engine { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 30px; }
+.rf-engine > :last-child { padding-top: 18px; }
+.rf-sums { align-self: start; padding: 18px 0 2px 16px; box-shadow: inset 2px 0 var(--teal); }
+.rf-sums-head { margin: 0 0 8px; font: 400 .8rem var(--mono); color: var(--muted); }
+.rf-sums-head b { color: var(--ink); font-weight: 500; margin-left: 8px; }
+.rf .rf-sums ol { list-style: none; margin: 0; padding: 0; }
+.rf .rf-sums li { margin: 0; padding: 8px 0; }
+.rf-sums code, .rf-sums span { display: block; font-family: var(--mono); font-size: .76rem; line-height: 1.55; }
+.rf-sums code { color: var(--muted); }
+.rf-sums span { color: var(--ink); font-weight: 500; }
+.rf-sums li[data-on] span { color: var(--red); }
+.rf-sums li[data-off] { opacity: .45; }
+.rf-col { transition: clip-path .35s cubic-bezier(.2, .7, .3, 1), opacity .2s; }
+.rf-end { transition: transform .45s .2s cubic-bezier(.2, .7, .3, 1), opacity .3s; }
+.rf-controls { display: grid; grid-template-columns: 1fr 1fr auto; gap: 16px 32px; align-items: end; padding-top: 14px; border-top: 1px solid var(--line); }
+.rf-controls label { font-size: .9rem; color: var(--ink); }
+.rf-controls output { float: right; font-size: .88rem; font-weight: 500; }
+.rf-controls input { display: block; width: 100%; margin: 10px 0 4px; accent-color: var(--teal); }
+.rf-controls p { margin: 0; min-width: 190px; font-size: .9rem; line-height: 1.3; }
+.rf-controls strong { font: 500 2.1rem/1 var(--mono); letter-spacing: -.04em; color: var(--ink); }
+.rf-controls p span { display: block; color: var(--red); margin-top: 4px; }
+.rf-note { margin: 12px 0 0; font-size: .875rem; }
+.rf-note button { border: 0; background: none; padding: 0; color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 900px) {
+  .rf-engine { grid-template-columns: 1fr; }
+  .rf-controls { grid-template-columns: 1fr 1fr; }
+  .rf-controls p { grid-column: 1 / -1; }
+}
+@media (max-width: 700px) {
+  .rf-wide { display: none; }
+  .rf-narrow { display: block; }
+  .rf-scenes, .rf-inspect, .rf-controls { grid-template-columns: 1fr; }
+  .rf-inspect { min-height: 260px; align-content: start; gap: 12px; }
+  .rf-code button { grid-template-columns: 1fr; gap: 2px; }
+  .rf-stats { flex-wrap: wrap; gap: 4px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rf *, .rf *::before { animation: none !important; transition: none !important; }
+  .rf-pulse { display: none; }
+}

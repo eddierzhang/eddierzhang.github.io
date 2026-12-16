@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>AI Copilot for Trauma Surgery: Recognizing and Predicting Surgical Actions with Vision-Language Models | Eddie Zhang</title>
+  <meta name="description" content="A vision-language model that watches first-person video of emergency procedures, recognizes the action being performed and predicts the next one. It pairs a video transformer with a language model that remembers earlier steps, and is designed to support care where equipment and expertise are limited.">
+  <meta name="theme-color" content="#14304f">
+  <link rel="icon" href="../EddieLogo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-THP57V1G5C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-THP57V1G5C');
+  </script>
+</head>
+<body class="work">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="layout">
+    <header class="rail">
+      <img class="photo" src="../assets/images/thumbs/profile.jpg" alt="Eddie Zhang" width="120" height="120">
+      <div class="name"><a href="../index.html">Eddie Zhang</a></div>
+      <p class="role">Computer science at Caltech. Computer vision and robotics for real-world environments.</p>
+      <div class="icons">
+        <a href="mailto:eddie.r.zhang@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2.5 6.5 9.5 7 9.5-7"/></svg></a>
+        <a href="https://scholar.google.com/citations?user=KhHIC74AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
+        <a href="https://www.linkedin.com/in/eddie-zhang-72201b28b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a href="https://github.com/eddierzhang" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      </div>
+      <nav class="sections" aria-label="Sections">
+        <a href="../index.html#research" aria-current="true">Research</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#awards">Awards</a>
+      </nav>
+    </header>
+<main class="content" id="main">
+<a class="back" href="../index.html#research">← Research</a>
+<div class="project-head">
+<h1>AI Copilot for Trauma Surgery: Recognizing and Predicting Surgical Actions with Vision-Language Models</h1>
+<p class="summary">A vision-language model that watches first-person video of emergency procedures, recognizes the action being performed and predicts the next one. It pairs a video transformer with a language model that remembers earlier steps, and is designed to support care where equipment and expertise are limited.</p>
+<div class="profiles"><a class="button" href="https://www.nature.com/articles/s41597-025-06365-y" target="_blank" rel="noopener noreferrer">Paper</a>
+<a class="button" href="https://engineering.purdue.edu/IE/news/2025/ai-acivs-zhang-wachs" target="_blank" rel="noopener noreferrer">Purdue news</a>
+<a class="button" href="../CopilotPoster.pdf" target="_blank" rel="noopener noreferrer">Poster (PDF)</a></div>
+</div>
+<dl class="facts">
+<div><dt>Lab</dt><dd>CARE Lab, Purdue University</dd></div>
+<div><dt>Published in</dt><dd>Nature Scientific Data, ACIVS 2025, BMVC 2025</dd></div>
+</dl>
+<div class="gallery lead-figures">
+<figure><a class="photo-link" href="../PurdueACIVS1.jpg"><img src="../assets/images/thumbs/purdueacivs1.jpg" alt="Presentation at ACIVS2025 in Tokyo" loading="lazy"></a><figcaption>Presentation at ACIVS2025 in Tokyo</figcaption></figure>
+<figure><a class="photo-link" href="../PurdueLab2.jpg"><img src="../assets/images/thumbs/purduelab2.jpg" alt="With an ABB medical robot in the CARE Lab" loading="lazy"></a><figcaption>With an ABB medical robot in the CARE Lab</figcaption></figure>
+<figure><a class="photo-link" href="../CopilotPoster.jpg"><img class="whole" src="../assets/images/thumbs/copilotposter.jpg" alt="Copilot Research Poster" loading="lazy"></a><figcaption>Copilot Research Poster (<a href="../CopilotPoster.pdf" target="_blank" rel="noopener noreferrer">View Enlarged PDF</a>)</figcaption></figure>
+<figure><a class="photo-link" href="../PurdueLab1.jpg"><img src="../assets/images/thumbs/purduelab1.jpg" alt="With a manikin in the CARE Lab at Purdue" loading="lazy"></a><figcaption>With a manikin in the CARE Lab at Purdue</figcaption></figure>
+</div>
+<details class="more"><summary>View 4 more photos</summary>
+<div class="gallery">
+<figure><a class="photo-link" href="../PurdueLab3.jpg"><img src="../assets/images/thumbs/purduelab3.jpg" alt="Working on the ABB Robot" loading="lazy"></a><figcaption>Working on the ABB Robot</figcaption></figure>
+<figure><a class="photo-link" href="../ACIVS_Poster_ID_69.jpg"><img class="whole" src="../assets/images/thumbs/acivs-poster-id-69.jpg" alt="ACIVS2025 Conference Poster" loading="lazy"></a><figcaption>ACIVS2025 Conference Poster (<a href="../ACIVS_Poster_ID_69.pdf" target="_blank" rel="noopener noreferrer">View Enlarged PDF</a>)</figcaption></figure>
+<figure><a class="photo-link" href="../PurdueACIVS2.jpg"><img src="../assets/images/thumbs/purdueacivs2.jpg" alt="With Professor Patrice Delmas" loading="lazy"></a><figcaption>With Professor Patrice Delmas</figcaption></figure>
+<figure><a class="photo-link" href="../PurdueACIVS3.jpg"><img src="../assets/images/thumbs/purdueacivs3.jpg" alt="Engaging Discussions with Researchers at ACIVS2025" loading="lazy"></a><figcaption>Engaging Discussions with Researchers at ACIVS2025</figcaption></figure>
+</div></details>
+<div class="writeup">
+<h2>Overview</h2>
+
+        <p>Access to life-saving humanitarian care in natural and man-made emergency conditions is challenging due to limited equipment and medical expertise. AI copilots are transforming surgery by providing real-time assistance, enhancing precision, and improving patient outcomes. I proposed a memory-augmented vision-language model (VLM) for surgical action recognition and anticipation to assist medical decision-making.</p>
+        <p>The proposed architecture consists of two modules: the vision module and the language module. The vision module is based on the MViTv2 transformer, and its outputs are fed into the language module. Because medical actions are often consecutive, with one action consistently performed after another, the language module is augmented with memory of previous actions through concatenating all past actions recognized or anticipated by the vision module. The language module, based on the FlanT5 Large Language Model (LLM) architecture, makes the final prediction on the recognized or anticipated action.</p>
+        <p>The Trauma THOMPSON dataset is employed for model training and validation. The format of the annotation is two words: a verb followed by a noun - for example, &lt;take, swab&gt; with “take” being the verb and “swab” being the noun. The train-test split is 80-20.</p>
+        <p>The proposed architecture achieved a Top-1 accuracy of 69.11% on action recognition and 62.13% on anticipation, outperforming the results reported by previous literature.</p>
+        <p>My work is featured in <a href="https://engineering.purdue.edu/IE/news/2025/ai-acivs-zhang-wachs" target="_blank" rel="noopener noreferrer">Purdue IE News</a>.</p>
+        <h2>Recognition</h2>
+        <ul>
+          <li>Synopsys Science and Technology Championship - <a href="https://www.science-fair.org/database/project_awards.php?school_year=2425&all&special_order&_gl=1*1uqobqg*_ga*MTY3NzM5MjIxMS4xNzY3NTk5NDUw*_ga_ECJM45NJHR*czE3Njc1OTk0NDkkbzEkZzEkdDE3Njc1OTk1MjAkajYwJGwwJGgw" target="_blank" rel="noopener noreferrer">2nd Place</a> in Physical Sciences (2025)</li>
+        </ul>
+        <h2>Publications</h2>
+        <ul>
+          <li>Y. Zhuo, <strong>E. Zhang</strong> et al, <a href="https://www.nature.com/articles/s41597-025-06365-y" target="_blank" rel="noopener noreferrer">An Egocentric Life-Saving Interventional Procedure Dataset of Actions, Medical Questions, Maneuvers and Tools</a> in Nature Scientific Data (IF 6.9), 2025.<div class="paper-links"><a class="button" href="https://www.nature.com/articles/s41597-025-06365-y" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+          <li><strong>E. Zhang</strong>, Y. Zhuo, and J. Wachs, <a href="https://doi.org/10.1007/978-3-032-07343-3_16" target="_blank" rel="noopener noreferrer">Context-aware Vision Language Model for Action Recognition</a> in Advanced Concepts for Intelligent Vision Systems, Aug 2025.<div class="paper-links"><a class="button" href="https://doi.org/10.1007/978-3-032-07343-3_16" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+          <li>Y. Zhuo, <strong>E. Zhang</strong> et al, <a href="https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_1135/paper.pdf" target="_blank" rel="noopener noreferrer">The Trauma THOMPSON Dataset for Real-World Emergency AI</a> in 36th British Machine Vision Conference, Nov 2025. (Oral presentation).<div class="paper-links"><a class="button" href="https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_1135/paper.pdf" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+          <li>Y. Zhuo, <strong>E. Zhang</strong> et al, <a href="https://doi.org/10.1609/aaai.v40i47.41494" target="_blank" rel="noopener noreferrer">Trauma THOMPSON: A Dataset and Realistic Generative Framework for AI Copilots in Emergency Care</a> in Proceedings of the AAAI Conference on Artificial Intelligence (38th Conf on the Innovative Applications of Artificial Intelligence), 40(47), pp. 40495-40504, 2026.<div class="paper-links"><a class="button" href="https://doi.org/10.1609/aaai.v40i47.41494" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+        <li>Y. Zhuo, M. Radman, <strong>E. Zhang</strong> et al, <a href="https://doi.org/10.1093/milmed/usag065" target="_blank" rel="noopener noreferrer">An Artificial Intelligence Copilot for First Response Medicine</a> in Military Medicine, 191(Supplement 1), pp. 251-258, 2026.<div class="paper-links"><a class="button" href="https://doi.org/10.1093/milmed/usag065" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+<li>Y. Zhuo, <strong>E. Zhang</strong> et al, <a href="https://doi.org/10.59275/j.melba.2025-5ce1" target="_blank" rel="noopener noreferrer">The Trauma THOMPSON Dataset for Real-World Emergency AI</a> in Machine Learning for Biomedical Imaging, pp. 919-928, 2025.<div class="paper-links"><a class="button" href="https://doi.org/10.59275/j.melba.2025-5ce1" target="_blank" rel="noopener noreferrer" aria-label="Read the paper">Paper</a></div></li>
+<li>Y. Zhuo, <strong>E. Zhang</strong> et al, Overview of the Trauma THOMPSON Challenge at MICCAI 2025 in Trauma THOMPSON Challenge, pp. 73-91, 2025.</li>
+</ul>
+</div>
+<nav class="pager" aria-label="More work">
+<a href="spiro.html">← SPIRo: Soft Pipe Inspection Robot</a>
+<a href="algal-blooms.html">Predicting Harmful Algal Blooms in Lake Erie with Explainable Machine Learning →</a>
+</nav>
+</main>
+  </div>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
