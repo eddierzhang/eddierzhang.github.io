@@ -178,12 +178,20 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 /* Publications: each topic opens with what the work was, then one row per paper. The figure column and text column are shared. */
 .home { --fig: 32%; }
 .topic, .pub { display: grid; grid-template-columns: minmax(0, var(--fig)) minmax(0, 1fr); gap: 0 32px; }
-.topic { padding: 22px 0 24px; border-top: 1px solid var(--ink); }
-.pub + .topic { margin-top: 52px; }
+.pub-index { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.pub-index a { padding: 5px 12px; border: 1px solid var(--line); border-radius: 4px; font-size: .9063rem; color: var(--text); text-decoration: none; transition: border-color .18s, color .18s; }
+.pub-index a:hover { border-color: var(--accent); color: var(--accent); }
+.pub-index span { margin-left: .5em; color: var(--muted); }
+.pub-group { scroll-margin-top: 80px; }
+.pub-group + .pub-group { margin-top: 72px; }
+.topic { margin-inline: -20px; padding: 24px 20px; background: var(--tint); border-top: 2px solid var(--accent); }
+.sub { margin: 0; padding: 30px 0 12px; font-size: 1.0625rem; font-weight: 600; line-height: 1.4; color: var(--accent); }
 .topic h3 { font-size: 1.4375rem; line-height: 1.25; letter-spacing: -.024em; text-wrap: balance; }
 .topic .where { margin: 4px 0 0; font-size: .9375rem; color: var(--muted); }
 .topic p { max-width: 70ch; margin-bottom: 8px; font-size: .9688rem; line-height: 1.58; }
-.topic.bare { grid-template-columns: 1fr; padding-bottom: 20px; }
+.topic.bare { grid-template-columns: 1fr; }
+.topic > div > :last-child { margin-bottom: 0; }
+.topic + .pub { border-top: 0; }
 .pub { align-items: center; padding: 32px 0; border-top: 1px solid var(--line); }
 .pub:last-child { border-bottom: 1px solid var(--line); }
 .pub figure { margin: 0; }
@@ -198,7 +206,7 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 .badge.award { color: #76540c; background: #f7efd9; }
 .badge.oral { color: var(--accent-hover); background: #e0efec; }
 .badge.first { padding: 0; color: var(--muted); }
-.pub h4 { margin: 7px 0 6px; font-size: 1.25rem; font-weight: 600; line-height: 1.32; letter-spacing: -.018em; color: #14233a; text-wrap: pretty; }
+.pub :is(h4, h5) { margin: 7px 0 6px; font-size: 1.25rem; font-weight: 600; line-height: 1.32; letter-spacing: -.018em; color: #14233a; text-wrap: pretty; }
 .pub .title { color: inherit; }
 .pub .authors { font-size: .9063rem; line-height: 1.5; color: var(--muted); }
 .pub .authors b { font-weight: 600; }
@@ -321,7 +329,7 @@ details.more > summary { cursor: pointer; width: fit-content; margin: 12px 0; fo
   .row { grid-template-columns: 1fr; }
   .topic, .pub { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .pub { gap: 20px; padding: 28px 0 30px; }
-  .pub h4 { font-size: 1.1875rem; }
+  .pub :is(h4, h5) { font-size: 1.1875rem; }
   .res a { padding: 4px 0; }
   .pub .year { margin-left: 0; }
   .pub .venue > span:first-child { max-width: 100%; }

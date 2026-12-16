@@ -53,7 +53,7 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Sections further down the page ease in once. Anything already on screen is left alone.
 if (!still && 'IntersectionObserver' in window) {
-  const late = [...document.querySelectorAll('.home main > section > h2, .project, .pub, .topic, .row, .entries li')].filter(e => e.getBoundingClientRect().top > innerHeight);
+  const late = [...document.querySelectorAll('.home main > section > h2, .project, .pub, .topic, .sub, .row, .entries li')].filter(e => e.getBoundingClientRect().top > innerHeight);
   document.documentElement.classList.add('motion');
   const seen = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } }), { rootMargin: '0px 0px -4% 0px' });
   late.forEach(e => { e.classList.add('late'); seen.observe(e); });
