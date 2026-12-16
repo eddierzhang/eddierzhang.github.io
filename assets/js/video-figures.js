@@ -1,6 +1,6 @@
 // Draws the demo in work/video-retrieval.html and the figures in work/video-retrieval-figures.html. Plain JavaScript, no build step. Data: video-data.js.
 (() => {
-const $=i=>document.getElementById(i),D=window.VIDEO_FIGURES,FRAMES='../assets/images/moments/frames/',U=new Proxy({},{get:(_,k)=>FRAMES+k+'.webp'});
+const $=i=>document.getElementById(i),D=window.VIDEO_FIGURES,FRAMES='../assets/images/video-retrieval/frames/',U=new Proxy({},{get:(_,k)=>FRAMES+k+'.webp'});
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches,Q=D.queries,V=D.videos,VN={bunny:'Big Buck Bunny',street:'Street clip',salad:'Cooking demo',plane:'Air show',craft:'Interview'};
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),mm=t=>{t=Math.max(0,t);return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')},mt=t=>Math.floor(t/60)+':'+(t%60).toFixed(1).padStart(4,'0'),f3=x=>(x<0?'−':'')+Math.abs(x).toFixed(3),f2=x=>x.toFixed(2);
 const cell=(v,t)=>{const a=V[v].atlas;return clamp(Math.round((t-.5)/a.step),0,a.n-1)};

@@ -58,22 +58,3 @@ if (!still && 'IntersectionObserver' in window) {
   const seen = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } }), { rootMargin: '0px 0px -4% 0px' });
   late.forEach(e => { e.classList.add('late'); seen.observe(e); });
 }
-
-// Runway Radar: every number comes from the project's own engine (assets/data/runway.json).
-const runway = document.querySelector('.runway');
-if (runway) fetch('assets/data/runway.json').then(r => r.json()).then(data => {
-  const input = runway.querySelector('input'), get = s => runway.querySelector(s);
-  const X = m => 40 + m * 30, Y = c => 250 - c * 41;
-  const line = cash => { const p = []; for (let m = 0; m < cash.length; m++) { if (cash[m] < 0) { const a = cash[m - 1]; p.push(`${X(m - 1 + a / (a - cash[m]))} ${Y(0)}`); break; } p.push(`${X(m)} ${Y(cash[m])}`); } return p; };
-  const before = line(data[0].cash);
-  const show = () => {
-    const row = data.find(d => d.c === +input.value), after = line(row.cash), lost = data[0].r - row.r;
-    get('.after').setAttribute('d', 'M' + after.join('L'));
-    get('.lost').setAttribute('d', 'M' + after.concat([...before].reverse()).join('L') + 'Z');
-    get('[data-months]').textContent = row.r.toFixed(1);
-    get('[data-lost]').textContent = lost ? `${lost.toFixed(1)} fewer than before` : 'no change';
-    get('output').textContent = row.c + '%';
-  };
-  input.addEventListener('input', show);
-  show();
-}).catch(() => {});

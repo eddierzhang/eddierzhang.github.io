@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=6">
+  <link rel="stylesheet" href="assets/css/styles.css?v=7">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-THP57V1G5C"></script>
   <script>
@@ -41,12 +41,34 @@
     <img class="portrait" src="assets/images/home/portrait.jpg" alt="Eddie Zhang" width="400" height="500">
   </section>
   <main class="wrap" id="main">
+    <section id="spotlight">
+        <h2>Research spotlight</h2>
+        <div class="projects">
+          <article class="project">
+            <a class="shot" href="work/ai-copilot.html"><img src="assets/images/thumbs/purduelab1.jpg" alt="Eddie Zhang beside a medical manikin in the CARE Lab at Purdue" width="960" height="720"></a>
+            <h3><a href="work/ai-copilot.html">AI Copilot for Trauma Surgery</a></h3>
+            <p class="stack"><a href="https://engineering.purdue.edu/IE/Research/CARE" target="_blank" rel="noopener noreferrer">CARE Lab</a>, Purdue University</p>
+            <p>A vision-language model that watches first-person video of emergency procedures, recognizes the action being performed and predicts the next one. It pairs a video transformer with a language model that remembers earlier steps, and is designed to support care where equipment and expertise are limited.</p>
+            <p><b>69.11% Top-1 accuracy</b> on action recognition and <b>62.13%</b> on anticipation.</p>
+            <p class="links"><a href="work/ai-copilot.html">Read more<i aria-hidden="true">→</i></a><a href="https://www.nature.com/articles/s41597-025-06365-y" target="_blank" rel="noopener noreferrer">Paper<i aria-hidden="true">↗</i></a></p>
+          </article>
+          <article class="project">
+            <a class="shot" href="work/algal-blooms.html"><img src="assets/images/thumbs/sstp1.jpg" alt="Eddie Zhang presenting a poster on harmful algal bloom prediction" width="960" height="720"></a>
+            <h3><a href="work/algal-blooms.html">Predicting Harmful Algal Blooms in Lake Erie</a></h3>
+            <p class="stack"><a href="https://hydrointelligence.github.io/" target="_blank" rel="noopener noreferrer">UIHI Lab</a>, University of Iowa</p>
+            <p>A comparison of machine learning models that predict harmful algal blooms in Lake Erie from water-quality data collected between 2013 and 2020. Explainable AI then shows what drives the predictions, pointing to particulate nitrogen, particulate carbon and total phosphorus as the strongest factors.</p>
+            <p><b>R² of 0.8544</b> with deep forest, the strongest of the models compared.</p>
+            <p class="links"><a href="work/algal-blooms.html">Read more<i aria-hidden="true">→</i></a><a href="https://www.mdpi.com/2504-2289/9/5/138" target="_blank" rel="noopener noreferrer">Paper<i aria-hidden="true">↗</i></a></p>
+          </article>
+        </div>
+    </section>
+
     <section id="experience">
         <h2>Experience</h2>
         <ol class="entries">
           <li><img class="logo " src="assets/images/logos/caltech.png" alt="Caltech" width="378" height="91" loading="lazy"><div><h3>Anima AI + Science Lab, Caltech</h3><p class="title">Research intern</p><p>Develops Fourier neural operators that approximate bacterial transport and signaling, and uses them to optimize catheter designs.</p></div><p class="when">Apr 2026 – Present</p></li>
           <li><img class="logo tall" src="assets/images/logos/purdue.svg" alt="Purdue University" width="270" height="150" loading="lazy"><div><h3><a href="work/ai-copilot.html">Center for AI and Robotic Excellence in Medicine, Purdue University</a></h3><p class="title">Research intern, <a href="https://engineering.purdue.edu/IE/Research/CARE" target="_blank" rel="noopener noreferrer">CARE Lab</a></p><p>Developed a vision-language model that anticipates actions in egocentric emergency surgery videos, <b>improving accuracy by about 5%</b> over baselines. Generated medical image data with diffusion models, improving action recognition by a <b>further 10% or so</b>.</p></div><p class="when">Aug 2024 – Sept 2026</p></li>
-          <li><img class="logo " src="assets/images/logos/iowa.svg" alt="University of Iowa" width="252" height="79" loading="lazy"><div><h3><a href="work/algal-blooms.html">Hydroinformatics Lab, University of Iowa</a></h3><p class="title">Research intern, <a href="https://hydrointelligence.github.io/" target="_blank" rel="noopener noreferrer">UIHI Lab</a></p><p>Built machine learning models that predict harmful algal blooms in Lake Erie and classify the severity of agricultural injuries, and used explainable AI to identify what drives the predictions.</p></div><p class="when">June 2024 – Sept 2026</p></li>
+          <li><img class="logo square" src="assets/images/logos/iowa.png" alt="University of Iowa" width="200" height="200" loading="lazy"><div><h3><a href="work/algal-blooms.html">Hydroinformatics Lab, University of Iowa</a></h3><p class="title">Research intern, <a href="https://hydrointelligence.github.io/" target="_blank" rel="noopener noreferrer">UIHI Lab</a></p><p>Built machine learning models that predict harmful algal blooms in Lake Erie and classify the severity of agricultural injuries, and used explainable AI to identify what drives the predictions.</p></div><p class="when">June 2024 – Sept 2026</p></li>
           <li><svg class="logo glyph" viewBox="0 0 132 74" role="img" aria-label="SPIRo, the Enviro-AI robot"><g transform="translate(29 60)"><g class="rb"><path class="foot" d="M-19.0 0.0L-12.0 -9.0H12.0L19.0 0.0Z"/><rect class="magnet" x="-4.0" y="-12.0" width="8" height="3.4" rx="1"/><path class="foot" d="M55.0 0.0L62.0 -9.0H86.0L93.0 0.0Z"/><rect class="magnet" x="70.0" y="-12.0" width="8" height="3.4" rx="1"/><path class="muscle" d="M5.0 -27.1H69.0"/><path d="M0.0 -40.2l24.7 26.2m0 -26.2l-24.7 26.2M24.7 -40.2l24.7 26.2m0 -26.2l-24.7 26.2M49.3 -40.2l24.7 26.2m0 -26.2l-24.7 26.2"/><path d="M-6.0 -27.1H12.3M61.7 -27.1H80.0"/><rect class="box" x="-24.0" y="-32.1" width="19" height="10" rx="1.5"/><rect class="box" x="79.0" y="-35.1" width="17" height="16" rx="1.5"/><circle class="lens" cx="96.0" cy="-27.1" r="4.6"/><circle class="pin" cx="0.0" cy="-40.2" r="1.9"/><circle class="pin" cx="0.0" cy="-14.0" r="1.9"/><circle class="pin" cx="24.7" cy="-40.2" r="1.9"/><circle class="pin" cx="24.7" cy="-14.0" r="1.9"/><circle class="pin" cx="49.3" cy="-40.2" r="1.9"/><circle class="pin" cx="49.3" cy="-14.0" r="1.9"/><circle class="pin" cx="74.0" cy="-40.2" r="1.9"/><circle class="pin" cx="74.0" cy="-14.0" r="1.9"/></g></g></svg><div><h3><a href="work/enviro-ai.html">Enviro-AI</a></h3><p class="title">Co-founder</p><p>Led prototype development, technical refinement and business strategy to bring SPIRo to market. Pitched to <b>Equinor Ventures, the MIT Media Lab and the 1517 Fund</b>.</p></div><p class="when">2025</p></li>
           <li><img class="logo " src="assets/images/logos/first.svg" alt="FIRST" width="154" height="40" loading="lazy"><div><h3><a href="work/frc.html">FIRST Robotics Competition, Harker</a></h3><p class="title">Software subteam lead</p><p>Programmed swerve drive, motion planning and AprilTag-based robot localization. The team <b>qualified for the 2023 World Championship</b>.</p></div><p class="when">Sept 2022 – May 2024</p></li>
           <li><img class="logo " src="assets/images/logos/first.svg" alt="FIRST" width="154" height="40" loading="lazy"><div><h3><a href="work/ftc.html">FIRST Tech Challenge</a></h3><p class="title">Design and software lead</p><p>Built automated scoring, odometry and autonomous path planning for two competition robots.</p></div><p class="when">2020 – 2023</p></li>
@@ -134,7 +156,7 @@
         </article>
         <div class="topic">
           <div><h3><a href="work/ai-copilot.html">AI Copilot for Trauma Surgery</a></h3><p class="where"><a href="https://engineering.purdue.edu/IE/Research/CARE" target="_blank" rel="noopener noreferrer">CARE Lab</a>, Purdue University</p></div>
-          <div><p>A vision-language model that watches first-person video of emergency procedures, recognizes the action being performed and predicts the next one. It pairs a video transformer with a language model that remembers earlier steps, and is designed to support care where equipment and expertise are limited.</p><p><b>69.11% Top-1 accuracy</b> on action recognition and <b>62.13%</b> on anticipation.</p><p class="res"><a href="work/ai-copilot.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>Project</a></p></div>
+          <div><p><b>69.11% Top-1 accuracy</b> on action recognition and <b>62.13%</b> on anticipation.</p><p class="res"><a href="work/ai-copilot.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>Project</a></p></div>
         </div>
         <article class="pub">
           <figure>
@@ -229,7 +251,7 @@
         </article>
         <div class="topic">
           <div><h3><a href="work/algal-blooms.html">Explainable Machine Learning for Environment and Safety</a></h3><p class="where"><a href="https://hydrointelligence.github.io/" target="_blank" rel="noopener noreferrer">UIHI Lab</a>, University of Iowa</p></div>
-          <div><p>A comparison of machine learning models that predict harmful algal blooms in Lake Erie from water-quality data collected between 2013 and 2020. Explainable AI then shows what drives the predictions, pointing to particulate nitrogen, particulate carbon and total phosphorus as the strongest factors.</p><p><b>R² of 0.8544</b> with deep forest, the strongest of the models compared.</p><p class="res"><a href="work/algal-blooms.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>Project</a></p></div>
+          <div><p><b>R² of 0.8544</b> with deep forest, the strongest of the models compared.</p><p class="res"><a href="work/algal-blooms.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>Project</a></p></div>
         </div>
         <article class="pub">
           <figure>
@@ -320,14 +342,14 @@
             <p class="links"><a href="work/fullhouse.html">Read more<i aria-hidden="true">→</i></a><a href="https://fullhouse-demo.onrender.com" target="_blank" rel="noopener noreferrer">Live demo<i aria-hidden="true">↗</i></a><a href="https://github.com/eddierzhang/FullHouse-Built" target="_blank" rel="noopener noreferrer">Code<i aria-hidden="true">↗</i></a></p>
           </article>
           <article class="project">
-            <a class="art film" href="work/video-retrieval.html" tabindex="-1" aria-hidden="true"><span class="query">an airplane flying past a wooded hill</span><span class="match"><img src="assets/images/home/moments-match.webp" alt="" width="760" height="428" loading="lazy"><img class="f1" src="assets/images/home/moments-20.webp" alt="" loading="lazy"><img class="f2" src="assets/images/home/moments-28.webp" alt="" loading="lazy"></span><span class="strip"><img src="assets/images/home/moments-strip.webp" alt="" width="1760" height="90" loading="lazy"><em></em></span><span class="bars"><i style="height:41%"></i><i style="height:35%"></i><i style="height:27%"></i><i style="height:39%"></i><i style="height:89%"></i><i style="height:100%" class="hit"></i><i style="height:50%"></i><i style="height:31%"></i><i style="height:35%"></i><i style="height:31%"></i><i style="height:22%"></i></span><span class="when">0:36 to 0:44</span></a>
-            <h3><a href="work/video-retrieval.html">Moments</a></h3>
-            <p>A hierarchical video retrieval system. Ask for a moment in plain words and get back the seconds that match, entirely on your own machine.</p>
+            <a class="art film" href="work/video-retrieval.html" tabindex="-1" aria-hidden="true"><span class="query">an airplane flying past a wooded hill</span><span class="match"><img src="assets/images/home/video-retrieval-match.webp" alt="" width="760" height="428" loading="lazy"><img class="f1" src="assets/images/home/video-retrieval-20.webp" alt="" loading="lazy"><img class="f2" src="assets/images/home/video-retrieval-28.webp" alt="" loading="lazy"></span><span class="strip"><img src="assets/images/home/video-retrieval-strip.webp" alt="" width="1760" height="90" loading="lazy"><em></em></span><span class="bars"><i style="height:41%"></i><i style="height:35%"></i><i style="height:27%"></i><i style="height:39%"></i><i style="height:89%"></i><i style="height:100%" class="hit"></i><i style="height:50%"></i><i style="height:31%"></i><i style="height:35%"></i><i style="height:31%"></i><i style="height:22%"></i></span><span class="when">0:36 to 0:44</span></a>
+            <h3><a href="work/video-retrieval.html">Hierarchical Video Retrieval System</a></h3>
+            <p>Ask for a moment in plain words and get back the seconds that match, entirely on your own machine.</p>
             <p class="stack">SigLIP 2, Whisper, FAISS</p>
             <p class="links"><a href="work/video-retrieval.html">Read more<i aria-hidden="true">→</i></a><a href="https://github.com/eddierzhang/video_retrieval" target="_blank" rel="noopener noreferrer">Code<i aria-hidden="true">↗</i></a></p>
           </article>
           <article class="project">
-            <div class="art runway"><svg viewBox="0 0 530 331" preserveAspectRatio="none" aria-hidden="true"><path class="grid" d="M40 86H505M40 168H505"/><path class="axis" d="M40 250H505"/><path class="lost" d="M40 77.8L70 90.5L100 103.6L130 116.8L160 129.9L190 143.4L220 157.3L250 171.3L280 185.6L310 200.0L340 214.7L370 229.5L400 244.7L410.5 250L446.0 250L430 243.4L400 231.1L370 218.8L340 206.1L310 193.4L280 180.7L250 167.6L220 154.9L190 141.8L160 129.1L130 115.9L100 103.2L70 90.5L40 77.8Z"/><path class="before" d="M40 77.8L70 90.5L100 103.2L130 115.9L160 129.1L190 141.8L220 154.9L250 167.6L280 180.7L310 193.4L340 206.1L370 218.8L400 231.1L430 243.4L446.0 250"/><path class="after" d="M40 77.8L70 90.5L100 103.6L130 116.8L160 129.9L190 143.4L220 157.3L250 171.3L280 185.6L310 200.0L340 214.7L370 229.5L400 244.7L410.5 250"/></svg><p class="figure"><b data-months>12.3</b> months of runway<small data-lost>1.2 fewer than before</small></p><span class="y" style="top:26.0%">$4m</span><span class="y" style="top:50.8%">$2m</span><label><span>Competitor cuts its price</span><input type="range" min="0" max="50" step="5" value="30" aria-label="Competitor price cut, percent"><output>30%</output></label></div>
+            <a class="art runway" href="work/runway-radar.html" aria-label="Runway Radar sample brief: a competitor's 30% price cut costs 1.2 months of runway and its launch costs 0.6. Together they cut runway from 13.5 months to 12.0."><span class="moves"><span><em>Competitor cuts its price, $20 to $14</em><b>−1.2 months</b></span><span><em>Competitor launches your core feature</em><b>−0.6 months</b></span></span><svg viewBox="0 0 530 331" preserveAspectRatio="none" aria-hidden="true"><path class="grid" d="M40 128H505M40 210H505"/><path class="axis" d="M40 292H505"/><path class="lost" d="M40.0 119.8L70.0 132.5L100.0 145.5L130.0 158.8L160.0 172.5L190.0 186.4L220.0 200.7L250.0 215.3L280.0 230.1L310.0 245.2L340.0 260.6L370.0 276.2L399.9 292.0L445.9 292.0L430.0 285.6L400.0 273.3L370.0 260.8L340.0 248.2L310.0 235.4L280.0 222.6L250.0 209.8L220.0 196.8L190.0 183.9L160.0 171.0L130.0 158.1L100.0 145.3L70.0 132.5L40.0 119.8Z"/><path class="before" d="M40.0 119.8L70.0 132.5L100.0 145.3L130.0 158.1L160.0 171.0L190.0 183.9L220.0 196.8L250.0 209.8L280.0 222.6L310.0 235.4L340.0 248.2L370.0 260.8L400.0 273.3L430.0 285.6L445.9 292.0"/><path class="after" d="M40.0 119.8L70.0 132.5L100.0 145.5L130.0 158.8L160.0 172.5L190.0 186.4L220.0 200.7L250.0 215.3L280.0 230.1L310.0 245.2L340.0 260.6L370.0 276.2L399.9 292.0"/></svg><span class="figure"><b>12.0</b> months of runway<small>1.5 fewer with both moves</small></span><span class="y" style="top:38.7%">$4m</span><span class="y" style="top:63.4%">$2m</span><span class="x" style="left:7.5%">Cash today</span><span class="x now" style="right:24.5%">Runs out: 12.0</span><span class="x" style="left:83.0%">was 13.5</span></a>
             <h3><a href="work/runway-radar.html">Runway Radar</a></h3>
             <p>A weekly AI analyst that tells a startup what its competitors changed and what each change does to its runway.</p>
             <p class="stack">Next.js, Python, Vercel</p>
@@ -369,6 +391,6 @@
       <p><a href="mailto:eddie.r.zhang@gmail.com">eddie.r.zhang@gmail.com</a><a href="https://github.com/eddierzhang" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/eddie-zhang-72201b28b/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://scholar.google.com/citations?user=KhHIC74AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></p>
     </div>
   </footer>
-  <script src="assets/js/site.js?v=6" defer></script>
+  <script src="assets/js/site.js?v=7" defer></script>
 </body>
 </html>

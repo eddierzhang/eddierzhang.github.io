@@ -98,6 +98,7 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 .entries li { display: grid; grid-template-columns: var(--side) minmax(0, 1fr) auto; gap: 0 24px; padding: 20px 0 21px; border-top: 1px solid var(--line); }
 .logo { width: 92px; height: 34px; object-fit: contain; object-position: left center; margin-top: 3px; mix-blend-mode: multiply; }
 .logo.tall { height: 46px; width: 66px; }
+.logo.square { width: 72px; height: 72px; }
 .logo.glyph { width: 92px; height: 46px; }
 .entries h3 { font-size: 1.0625rem; }
 .entries .title { margin: 1px 0 6px; font-size: .9375rem; color: var(--muted); }
@@ -110,6 +111,8 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 .project h3 { font-size: 1.1875rem; margin-top: 16px; }
 .project p { margin: 4px 0 6px; font-size: .9688rem; line-height: 1.55; max-width: 60ch; }
 .project .stack { font-size: .875rem; color: var(--muted); margin-bottom: 10px; }
+.shot { display: block; aspect-ratio: 530 / 331; overflow: hidden; border-radius: 4px; }
+.shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .art { position: relative; display: block; aspect-ratio: 530 / 331; container-type: inline-size; overflow: hidden; background: var(--tint); border-radius: 4px; color: var(--ink); text-decoration: none; font-size: clamp(9px, 2.45cqw, 13px); line-height: 1.4; }
 .art:hover { color: var(--ink); }
 .art > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -142,7 +145,6 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 .film .bars .hit { background: var(--accent); }
 .film .when { left: 0; right: 0; bottom: 1%; text-align: center; }
 
-.runway svg { transition: none; }
 .art .grid { stroke: #d5dbd9 !important; } .art .axis { stroke: #8c9492 !important; }
 .art .before { stroke: #7d8583 !important; stroke-dasharray: 4 4; }
 .art .after { stroke: var(--accent) !important; stroke-width: 2.25 !important; }
@@ -151,9 +153,14 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 .art .figure b { display: inline-block; font-size: 2.9em; line-height: 1; letter-spacing: -.05em; font-variant-numeric: tabular-nums; margin-right: .1em; }
 .art .figure small { display: block; font-size: .92em; color: #a8431a; min-height: 1.4em; }
 .y { left: 1.6%; transform: translateY(-50%); color: var(--muted); font-size: .85em; }
-.runway label { position: absolute; left: 7.5%; right: 4.7%; bottom: 5%; display: grid; grid-template-columns: auto 1fr 2.6em; gap: 1.1em; align-items: center; font-size: 1.04em; }
-.runway output { font-family: var(--mono); text-align: right; }
-.runway input { width: 100%; min-width: 0; height: 24px; margin: 0; accent-color: var(--accent); cursor: ew-resize; }
+.x { position: absolute; top: 90%; color: var(--muted); font-size: .9em; white-space: nowrap; }
+.x.now { color: var(--accent); font-weight: 600; }
+.runway .moves { position: absolute; left: 3%; right: 3%; top: 4%; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; }
+.runway .moves > span { display: flex; justify-content: space-between; gap: 1em; padding: .4em .8em; }
+.runway .moves > span + span { border-top: 1px solid var(--line); }
+.runway .moves em { font-style: normal; }
+.runway .moves b { font-weight: 600; color: #a8431a; white-space: nowrap; }
+.runway .figure { top: 33%; }
 
 @media (hover: hover) {
   .project:hover .spiro .cad, .project:hover .spiro svg, .project:hover .spiro .tag { opacity: 0; }
@@ -175,7 +182,7 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 .topic, .pub { display: grid; grid-template-columns: minmax(0, var(--fig)) minmax(0, 1fr); gap: 0 32px; }
 .topic { padding: 22px 0 24px; border-top: 1px solid var(--ink); }
 .pub + .topic { margin-top: 52px; }
-.topic h3 { font-size: 1.1875rem; line-height: 1.35; text-wrap: balance; }
+.topic h3 { font-size: 1.4375rem; line-height: 1.25; letter-spacing: -.024em; text-wrap: balance; }
 .topic .where { margin: 4px 0 0; font-size: .9375rem; color: var(--muted); }
 .topic p { max-width: 70ch; margin-bottom: 8px; font-size: .9688rem; line-height: 1.58; }
 .topic.bare { grid-template-columns: 1fr; padding-bottom: 20px; }
@@ -210,10 +217,10 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 .writeup .paper-links .button:hover { color: #fff; background: var(--accent); }
 
 /* Awards */
-.row { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); gap: 0 24px; padding: 16px 0; border-top: 1px solid var(--line); }
-.row h3 { font-size: .9375rem; line-height: 1.5; }
+.row { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); gap: 0 24px; padding: 20px 0; border-top: 1px solid var(--line); }
+.row h3 { font-size: 1.0625rem; line-height: 1.45; }
 .row ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 40px; }
-.row li { break-inside: avoid; padding: 0 0 8px; font-size: .9063rem; line-height: 1.5; }
+.row li { break-inside: avoid; padding: 0 0 9px; font-size: 1rem; line-height: 1.5; }
 
 /* Footer */
 .foot { margin-top: 72px; border-top: 1px solid var(--line); font-size: .9063rem; }
@@ -311,7 +318,7 @@ details.more > summary { cursor: pointer; width: fit-content; margin: 12px 0; fo
   .projects { grid-template-columns: 1fr; }
   .entries li { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 16px; }
   .entries li > div { grid-column: 1 / -1; grid-row: 2; }
-  .logo { height: 28px; margin: 0; } .logo.tall, .logo.glyph { height: 36px; }
+  .logo { height: 28px; margin: 0; } .logo.tall, .logo.glyph { height: 36px; } .logo.square { width: 60px; height: 60px; }
   .row { grid-template-columns: 1fr; }
   .topic, .pub { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .pub { gap: 20px; padding: 28px 0 30px; }

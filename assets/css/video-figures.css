@@ -1,5 +1,5 @@
 /* The video retrieval figures (work/video-retrieval.html). Everything is scoped to .vr.
-   Drawn by assets/js/video-figures.js from assets/js/video-data.js; frames are in assets/images/moments/frames.
+   Drawn by assets/js/video-figures.js from assets/js/video-data.js; frames are in assets/images/video-retrieval/frames.
    Colour carries meaning: blue visual, orange scene, green speech meaning, yellow speech keyword, violet confounder. */
 .vr { color-scheme:light;--bg:#ffffff;--bg2:#f1f3f4;--ink:#171a21;--ink2:#5b6472;--ink3:#8a929a;--rule:#dfe3e6;--rule2:#c3c9ce;
 --vis:#257de0;--scn:#f47230;--sem:#00b894;--bm:#f2a600;--neg:#6a4ce2;--ok:#087a1c;--no:#b92b2c;--visw:#dcebfc;--wash:rgba(37,125,224,.1);
