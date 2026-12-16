@@ -59,55 +59,6 @@ if (!still && 'IntersectionObserver' in window) {
   late.forEach(e => { e.classList.add('late'); seen.observe(e); });
 }
 
-// SPIRo, drawn from where its two feet are. The pipe is y = 0. A longer step flattens the linkage, as on the real robot.
-/* robot:start */
-function robot(rear, front, liftRear, liftFront) {
-  const n = 3, bar = 36, w = (front - rear) / n, half = Math.sqrt(bar * bar - w * w) / 2, mid = -14 - half;
-  const r = v => v.toFixed(1);
-  const foot = (x, up) => `<path class="foot" d="M${r(x - 19)} ${r(-up)}L${r(x - 12)} ${r(-9 - up)}H${r(x + 12)}L${r(x + 19)} ${r(-up)}Z"/><rect class="magnet" x="${r(x - 4)}" y="${r(-12 - up)}" width="8" height="3.4" rx="1"/>`;
-  let bars = '', pins = '';
-  for (let i = 0; i < n; i++) bars += `M${r(rear + i * w)} ${r(mid - half)}l${r(w)} ${r(half * 2)}m0 ${r(-half * 2)}l${r(-w)} ${r(half * 2)}`;
-  for (let i = 0; i <= n; i++) for (const s of [-1, 1]) pins += `<circle class="pin" cx="${r(rear + i * w)}" cy="${r(mid + s * half)}" r="1.9"/>`;
-  return `<g class="rb">${foot(rear, liftRear)}${foot(front, liftFront)}<path class="muscle" d="M${r(rear + 5)} ${r(mid)}H${r(front - 5)}"/><path d="${bars}"/><path d="M${r(rear - 6)} ${r(mid)}H${r(rear + w / 2)}M${r(front - w / 2)} ${r(mid)}H${r(front + 6)}"/><rect class="box" x="${r(rear - 24)}" y="${r(mid - 5)}" width="19" height="10" rx="1.5"/><rect class="box" x="${r(front + 5)}" y="${r(mid - 8)}" width="17" height="16" rx="1.5"/><circle class="lens" cx="${r(front + 22)}" cy="${r(mid)}" r="4.6"/>${pins}</g>`;
-}
-/* robot:end */
-const crawler = document.querySelector('.crawler');
-if (crawler) {
-  const bot = crawler.querySelector('.bot'), tube = crawler.querySelector('.tube'), size = 1.3, short = 66, long = 99;
-  let rear = 40, front = rear + short, goal = 0, step = null, frame = 0;
-  const width = () => crawler.clientWidth / size;
-  const draw = (a = 0, b = 0) => {
-    bot.innerHTML = robot(rear, front, a, b);
-    const x = (rear - 24) * size, y = 78 - 32 * size;
-    tube.setAttribute('d', `M0 70C${x * .4} 74 ${x * .75} ${y + 8} ${x} ${y}`);
-  };
-  // One stride is two moves: one foot holds while the other lets go, then they swap.
-  const next = () => {
-    const off = goal - (rear + front) / 2;
-    if (Math.abs(off) < (long - short) / 2 + 1) return null;
-    return off > 0 ? { foot: 'front', to: rear + long, then: { foot: 'rear', to: rear + long - short } } : { foot: 'rear', to: front - long, then: { foot: 'front', to: front - long + short } };
-  };
-  const tick = now => {
-    if (!step) { step = next(); if (!step) { frame = 0; return draw(); } }
-    if (step.start === undefined) { step.start = now; step.from = step.foot === 'front' ? front : rear; }
-    const t = Math.min(1, (now - step.start) / 280), eased = t * t * (3 - 2 * t), up = Math.sin(Math.PI * t) * 5, at = step.from + (step.to - step.from) * eased;
-    if (step.foot === 'front') front = at; else rear = at;
-    draw(step.foot === 'rear' ? up : 0, step.foot === 'front' ? up : 0);
-    if (t === 1) step = step.then || null;
-    frame = requestAnimationFrame(tick);
-  };
-  const walk = x => { goal = Math.max(72, Math.min(width() - 72, x)); if (!frame) frame = requestAnimationFrame(tick); };
-  if (still) { rear = width() * .16; front = rear + 82; draw(); }
-  else {
-    draw();
-    setTimeout(() => walk(Math.min(width() * .3, 290)), 500);
-    const follow = e => walk((e.clientX - crawler.getBoundingClientRect().left) / size);
-    crawler.addEventListener('pointermove', follow);
-    crawler.addEventListener('pointerdown', follow);
-    addEventListener('resize', () => walk(goal));
-  }
-}
-
 // Runway Radar: every number comes from the project's own engine (assets/data/runway.json).
 const runway = document.querySelector('.runway');
 if (runway) fetch('assets/data/runway.json').then(r => r.json()).then(data => {

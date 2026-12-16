@@ -44,12 +44,10 @@ b { font-weight: 500; color: var(--ink); }
 .sections a:hover { color: var(--ink); }
 .sections a[aria-current] { color: var(--ink); }
 .sections a[aria-current]::after { transform: none; }
-.reach { display: flex; align-items: center; gap: 4px; }
-.reach a:not(.resume) { display: grid; place-items: center; width: 34px; height: 34px; color: var(--muted); }
+.reach { display: flex; align-items: center; gap: 4px; margin-right: -8px; }
+.reach a { display: grid; place-items: center; width: 34px; height: 34px; color: var(--muted); }
 .reach a:hover { color: var(--ink); }
 .reach svg { width: 18px; height: 18px; }
-.reach .resume { margin-left: 8px; padding: 5px 12px; border: 1px solid var(--ink); border-radius: 4px; font-size: .875rem; font-weight: 500; color: var(--ink); transition: background .18s, color .18s; }
-.reach .resume:hover { background: var(--ink); color: #fff; }
 
 /* ---------- Links and buttons ---------- */
 .button { display: inline-block; padding: 6px 13px; border: 1px solid #cbd0ce; border-radius: 4px; font-size: .875rem; font-weight: 500; color: var(--ink); background: var(--surface); text-decoration: none; transition: border-color .18s, color .18s, background .18s; }
@@ -76,17 +74,8 @@ a[target]:hover > i[aria-hidden] { transform: translate(2px, -2px); }
 .connect a { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; }
 .connect a:hover { color: var(--accent); }
 .connect svg { width: 17px; height: 17px; flex: none; }
-.connect .button { gap: 4px; padding: 9px 18px; background: var(--ink); border-color: var(--ink); color: #fff; font-size: .9375rem; }
-.connect .button:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 
-/* SPIRo on its pipe: the line under the introduction */
-.pipe { position: relative; margin-top: 4px; }
-.crawler { display: block; width: 100%; height: 104px; overflow: visible; }
-.crawler .wall { fill: var(--tint); }
-.crawler .edge { stroke: #b9c0be; stroke-width: 1; }
-.crawler .seam { fill: var(--bg); stroke: #b9c0be; }
-.crawler .tube { fill: none; stroke: #c3cac8; stroke-width: 1.25; }
-.pipe p { margin: 8px 0 0; font-size: .8125rem; color: var(--muted); text-align: right; }
+/* The small SPIRo drawing beside Enviro-AI */
 .rb { stroke: var(--ink); stroke-linecap: round; stroke-linejoin: round; fill: none; stroke-width: 2.2; }
 .rb .muscle { stroke: var(--accent); stroke-opacity: .3; stroke-width: 6; }
 .rb .foot { fill: var(--ink); stroke: none; }
@@ -97,9 +86,9 @@ a[target]:hover > i[aria-hidden] { transform: translate(2px, -2px); }
 
 /* ---------- Sections ---------- */
 main.wrap > section { padding-top: 68px; }
-.home .pipe + main > section:first-child { padding-top: 34px; }
+.home main > section:first-child { padding-top: 56px; }
 .home section { scroll-margin-top: -42px; }
-.home main > section:first-child { scroll-margin-top: -8px; }
+.home main > section:first-child { scroll-margin-top: -30px; }
 section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; }
 .motion .late { opacity: 0; transform: translateY(8px); }
 .motion .late.in { opacity: 1; transform: none; transition: opacity .4s var(--ease), transform .4s var(--ease); }
@@ -318,7 +307,6 @@ details.more > summary { cursor: pointer; width: fit-content; margin: 12px 0; fo
   .sections { justify-content: space-between; gap: 6px; }
   .sections a { font-size: clamp(.75rem, 3.55vw, .9375rem); }
   .connect { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 14px 36px; font-size: .9375rem !important; }
-  .connect .button { grid-column: 1 / -1; width: calc(100vw - 40px); justify-content: center; }
   main.wrap > section { padding-top: 52px; }
   .projects { grid-template-columns: 1fr; }
   .entries li { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 16px; }
@@ -338,7 +326,7 @@ details.more > summary { cursor: pointer; width: fit-content; margin: 12px 0; fo
 }
 @media (max-width: 350px) {
   .bar .wrap { gap: 0 8px; }
-  .reach { gap: 0; } .reach a:not(.resume) { width: 30px; } .reach .resume { margin-left: 4px; padding-inline: 9px; }
+  .reach { gap: 0; } .reach a { width: 30px; }
   .sections { gap: 4px; } .sections a { font-size: .7188rem; letter-spacing: -.02em; }
 }
 @media (prefers-reduced-motion: reduce) {
