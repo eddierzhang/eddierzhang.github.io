@@ -103,7 +103,7 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 .entries h3 { font-size: 1.0625rem; }
 .entries .title { margin: 1px 0 6px; font-size: .9375rem; color: var(--muted); }
 .entries div > p:last-child { margin-bottom: 0; }
-.entries div > p { max-width: 68ch; font-size: .9688rem; line-height: 1.58; }
+.entries div > p { max-width: 68ch; margin-bottom: 8px; font-size: .9688rem; line-height: 1.58; }
 .entries .when { margin: 0; font: 400 .8125rem/1.7 var(--mono); color: var(--muted); text-align: right; white-space: nowrap; }
 
 /* Projects: four illustrations with one frame, one ground and one label style */
@@ -111,8 +111,6 @@ section > h2 { font-size: 1.5rem; letter-spacing: -.028em; margin-bottom: 18px; 
 .project h3 { font-size: 1.1875rem; margin-top: 16px; }
 .project p { margin: 4px 0 6px; font-size: .9688rem; line-height: 1.55; max-width: 60ch; }
 .project .stack { font-size: .875rem; color: var(--muted); margin-bottom: 10px; }
-.shot { display: block; aspect-ratio: 530 / 331; overflow: hidden; border-radius: 4px; }
-.shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .art { position: relative; display: block; aspect-ratio: 530 / 331; container-type: inline-size; overflow: hidden; background: var(--tint); border-radius: 4px; color: var(--ink); text-decoration: none; font-size: clamp(9px, 2.45cqw, 13px); line-height: 1.4; }
 .art:hover { color: var(--ink); }
 .art > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
