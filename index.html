@@ -6,12 +6,13 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Eddie Zhang | Computer Vision and Robotics</title>
   <meta name="description" content="Eddie Zhang studies computer science at Caltech and works on computer vision and robotics for real-world environments.">
-  <meta name="theme-color" content="#14304f">
-  <link rel="icon" href="EddieLogo.png" type="image/png">
+  <meta name="theme-color" content="#fbfbfa">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="EddieLogo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-THP57V1G5C"></script>
   <script>
@@ -21,200 +22,357 @@
     gtag('config', 'G-THP57V1G5C');
   </script>
 </head>
-<body class="home">
+<body class="home" id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="intro">
-    <img class="portrait" src="assets/images/thumbs/profile-large.jpg" alt="Eddie Zhang" width="220" height="220">
+  <header class="bar">
+    <div class="wrap">
+      <a class="name" href="#top">Eddie Zhang</a>
+      <nav class="sections" aria-label="Sections"><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Publications</a><a href="#projects">Projects</a><a href="#awards">Awards</a></nav>
+      <div class="reach"><a href="https://github.com/eddierzhang" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://www.linkedin.com/in/eddie-zhang-72201b28b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="mailto:eddie.r.zhang@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2.5 6.5 9.5 7 9.5-7"/></svg></a><a class="resume" href="resume.pdf" target="_blank" rel="noopener">Resume</a></div>
+    </div>
+  </header>
+  <section class="intro wrap">
     <div>
       <h1>Eddie Zhang</h1>
       <p class="lead">I study computer science at Caltech. I work on computer vision and robotics that operate reliably in dynamic, real-world environments.</p>
-      <p class="lead">My research includes a <a href="work/spiro.html">soft robot that finds leaks in gas pipelines</a> and a <a href="work/ai-copilot.html">vision-language model that assists in trauma surgery</a>. I also co-founded <a href="work/enviro-ai.html">Enviro-AI</a> to bring the pipeline robot to market.</p>
-      <div class="connect">
-          <a href="mailto:eddie.r.zhang@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2.5 6.5 9.5 7 9.5-7"/></svg>Email</a>
-          <a href="https://scholar.google.com/citations?user=KhHIC74AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a>
-          <a href="https://www.linkedin.com/in/eddie-zhang-72201b28b/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
-          <a href="https://github.com/eddierzhang" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
-      </div>
+      <p>My research includes a <a href="work/spiro.html">soft robot that finds leaks in gas pipelines</a> and a <a href="work/ai-copilot.html">vision-language model that assists in trauma surgery</a>. I also co-founded <a href="work/enviro-ai.html">Enviro-AI</a> to bring the pipeline robot to market.</p>
+      <p class="connect"><a class="button" href="resume.pdf" target="_blank" rel="noopener">Resume<i aria-hidden="true">↗</i></a><a href="mailto:eddie.r.zhang@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2.5 6.5 9.5 7 9.5-7"/></svg><span>Email</span></a><a href="https://scholar.google.com/citations?user=KhHIC74AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg><span>Google Scholar</span></a><a href="https://www.linkedin.com/in/eddie-zhang-72201b28b/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a><a href="https://github.com/eddierzhang" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
     </div>
-  </header>
-  <div class="layout">
-    <div class="rail">
-      <nav class="sections" aria-label="Sections">
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#publications">Publications</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#awards">Awards</a>
-      </nav>
-    </div>
-
-    <main class="content" id="main">
-      <section id="research">
-        <h2>Research</h2>
-        <article class="study">
-          <img src="assets/images/thumbs/spiromain.jpg" alt="" loading="lazy">
-          <div>
-            <h3><a href="work/spiro.html">SPIRo: Soft Pipe Inspection Robot</a></h3>
-            <div class="where">With Evan Zhang</div>
-            <p>A 3D-printed, inchworm-inspired soft robot that crawls along gas pipelines using pneumatic artificial muscles and magnetic feet. It detects leaks with a machine learning model that combines methane and carbon monoxide readings with thermal images of the gas plume.</p>
-            <p class="result">95% accuracy on field data, with over 20,000 data points collected at METEC.</p>
-            <div class="links"><a href="work/spiro.html">Read more</a><a href="https://www.youtube.com/watch?v=Btl4Zmm5sTo" target="_blank" rel="noopener noreferrer">Video</a><a href="https://github.com/eddierzhang/ModifiedDFC" target="_blank" rel="noopener noreferrer">Code</a></div>
-          </div>
-        </article>
-        <article class="study">
-          <img src="assets/images/thumbs/purdueacivs1.jpg" alt="" loading="lazy">
-          <div>
-            <h3><a href="work/ai-copilot.html">AI Copilot for Trauma Surgery: Recognizing and Predicting Surgical Actions with Vision-Language Models</a></h3>
-            <div class="where"><a href="https://engineering.purdue.edu/IE/Research/CARE" target="_blank" rel="noopener">CARE Lab</a>, Purdue University</div>
-            <p>A vision-language model that watches first-person video of emergency procedures, recognizes the action being performed and predicts the next one. It pairs a video transformer with a language model that remembers earlier steps, and is designed to support care where equipment and expertise are limited.</p>
-            <p class="result">69.11% Top-1 accuracy on action recognition and 62.13% on anticipation.</p>
-            <div class="links"><a href="work/ai-copilot.html">Read more</a><a href="https://www.nature.com/articles/s41597-025-06365-y" target="_blank" rel="noopener noreferrer">Paper</a></div>
-          </div>
-        </article>
-        <article class="study">
-          <img src="assets/images/thumbs/sstp1.jpg" alt="" loading="lazy">
-          <div>
-            <h3><a href="work/algal-blooms.html">Predicting Harmful Algal Blooms in Lake Erie with Explainable Machine Learning</a></h3>
-            <div class="where"><a href="https://hydrointelligence.github.io/" target="_blank" rel="noopener">UIHI Lab</a>, IIHR Hydroscience and Engineering, University of Iowa</div>
-            <p>A comparison of machine learning models that predict harmful algal blooms in Lake Erie from water-quality data collected between 2013 and 2020. Explainable AI then shows what drives the predictions, pointing to particulate nitrogen, particulate carbon and total phosphorus as the strongest factors.</p>
-            <p class="result">R² of 0.8544 with deep forest, the strongest of the models compared.</p>
-            <div class="links"><a href="work/algal-blooms.html">Read more</a><a href="https://www.mdpi.com/2504-2289/9/5/138" target="_blank" rel="noopener noreferrer">Paper</a></div>
-          </div>
-        </article>
-      </section>
-
-      <section id="projects">
-        <h2>Projects</h2>
-        <div class="cards">
-          <article class="card">
-            <img class="diagram" src="assets/images/fullhouse/home-card.webp" alt="A restaurant with its roof off, read by an AI agent. Basil is down to 3 bunches, so the agent proposes an order of 20 for a manager to approve or reject. Other readouts show $4,618 of revenue forecast for the next 7 days and the best-selling dishes." loading="lazy">
-            <div class="body">
-              <h3><a href="work/fullhouse.html">FullHouse</a></h3>
-              <p>An operations platform for a restaurant, run by an AI agent that proposes and a manager who decides.</p>
-              <p class="stack">FastAPI, React, TypeScript</p>
-              <div class="links"><a href="work/fullhouse.html">Read more</a><a href="https://fullhouse-demo.onrender.com" target="_blank" rel="noopener noreferrer">Live demo</a><a href="https://github.com/eddierzhang/FullHouse-Built" target="_blank" rel="noopener noreferrer">Code</a></div>
-            </div>
-          </article>
-          <article class="card">
-            <img class="diagram" src="assets/images/moments/search-card.webp" alt="Searching a street video for a person riding a bicycle. The best of 19 eight-second windows is 0:36 to 0:44, shown as a frame of a cyclist passing parked vans." loading="lazy">
-            <div class="body">
-              <h3><a href="work/video-retrieval.html">Hierarchical Video Retrieval System</a></h3>
-              <p>Natural-language video retrieval that runs entirely on your own machine.</p>
-              <p class="stack">SigLIP 2, Whisper, FAISS</p>
-              <div class="links"><a href="work/video-retrieval.html">Read more</a><a href="https://github.com/eddierzhang/video_retrieval" target="_blank" rel="noopener noreferrer">Code</a></div>
-            </div>
-          </article>
-          <article class="card">
-            <div class="body">
-              <h3><a href="work/runway-radar.html">Runway Radar</a></h3>
-              <p>A weekly AI analyst that tells a startup what its competitors changed and what each change does to its runway.</p>
-              <p class="stack">Next.js, Python, Vercel</p>
-              <div class="links"><a href="work/runway-radar.html">Read more</a><a href="https://vercelhack-nine.vercel.app/welcome" target="_blank" rel="noopener noreferrer">Live demo</a><a href="https://github.com/eddierzhang/VercelHack" target="_blank" rel="noopener noreferrer">Code</a></div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="publications">
-        <h2>Publications</h2>
-        <div class="pub-group">
-          <div class="group-head"><h3>SPIRo: Soft Pipe Inspection Robot</h3><a class="group-link" href="work/spiro.html">About this project</a></div>
-          <ul class="pubs">
-          <li><a class="title" href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2025.1569621/full" target="_blank" rel="noopener noreferrer">Gas pipeline leakage detection based on multiple multimodal deep feature selections and optimized deep forest classifier</a><span class="venue">Frontiers in Environmental Science, 13, 1569621, 2025</span><b>Eddie Zhang</b>, Evan Zhang<div class="paper-links"><a class="button" href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2025.1569621/full" target="_blank" rel="noopener noreferrer" aria-label="Paper: Gas pipeline leakage detection based on multiple multimodal deep feature selections and optimized deep forest classifier">Paper</a></div></li>
-          <li><a class="title" href="https://ieeexplore.ieee.org/abstract/document/11020922" target="_blank" rel="noopener noreferrer">Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection</a><span class="venue">IEEE International Conference on Soft Robotics (RoboSoft), 2025</span>Evan Zhang, <b>Eddie Zhang</b><div class="paper-links"><a class="button" href="https://ieeexplore.ieee.org/abstract/document/11020922" target="_blank" rel="noopener noreferrer" aria-label="Paper: Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection">Paper</a><a class="button" href="https://docs.google.com/presentation/d/1-sF1N4rO-7iCKxS-nM50NiEAu8bXiT3p/edit?usp=sharing&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" aria-label="Slides: Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection">Slides</a><a class="button" href="https://youtu.be/hdthXFKD-o8" target="_blank" rel="noopener noreferrer" aria-label="Talk: Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection">Talk</a></div></li>
-          <li><a class="title" href="https://ieeexplore.ieee.org/abstract/document/10587655" target="_blank" rel="noopener noreferrer">SPIRo: An AI Based Origami Inspired Soft Robot with Multidimensional Locomotion and Multimodal Data Analysis for Infrastructure Assessments</a><span class="venue">Chinese Control and Decision Conference (CCDC), 3056–3061, 2024</span>Evan Zhang, <b>Eddie Zhang</b><div class="paper-links"><a class="button" href="https://ieeexplore.ieee.org/abstract/document/10587655" target="_blank" rel="noopener noreferrer" aria-label="Paper: SPIRo: An AI Based Origami Inspired Soft Robot with Multidimensional Locomotion and Multimodal Data Analysis for Infrastructure Assessments">Paper</a><a class="button" href="https://docs.google.com/presentation/d/1cLq0BMWZ9x4hjpzt3K-KKAxXx3ZzsX22-PQVRJxfpGc/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Slides: SPIRo: An AI Based Origami Inspired Soft Robot with Multidimensional Locomotion and Multimodal Data Analysis for Infrastructure Assessments">Slides</a></div></li>
-          <li><a class="title" href="https://ieeexplore.ieee.org/abstract/document/10585716" target="_blank" rel="noopener noreferrer">Development of A Multimodal Deep Feature Fusion with Ensemble Learning Architecture for Real-Time Gas Leak Detection</a><span class="venue">IEEE International Conference on Computing and Machine Intelligence (ICMI), 2024. Best Paper Award, 3rd place</span><b>Eddie Zhang</b>, Evan Zhang<div class="paper-links"><a class="button" href="https://ieeexplore.ieee.org/abstract/document/10585716" target="_blank" rel="noopener noreferrer" aria-label="Paper: Development of A Multimodal Deep Feature Fusion with Ensemble Learning Architecture for Real-Time Gas Leak Detection">Paper</a><a class="button" href="https://docs.google.com/presentation/d/1_KfaM6-ugVSldSBNru1gA3N591IqWTrmo03MowQ4adg/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Slides: Development of A Multimodal Deep Feature Fusion with Ensemble Learning Architecture for Real-Time Gas Leak Detection">Slides</a></div></li>
-          <li><span class="title">SPIRo: An AI Based Origami Inspired Pneumatic Soft Robot with Multidimensional Locomotion and Multimodal Deep Feature Selection and Fusion with an Improved Deep Forest Classifier Architecture for Real-Time Gas Pipeline Leak Detection</span><span class="venue">U.S. patent application 19/274,609, filed July 2025</span><b>Eddie Zhang</b>, Evan Zhang</li>
-          </ul>
-        </div>
-        <div class="pub-group">
-          <div class="group-head"><h3>AI Copilot for Trauma Surgery</h3><a class="group-link" href="work/ai-copilot.html">About this project</a></div>
-          <ul class="pubs">
-          <li><a class="title" href="https://doi.org/10.1093/milmed/usag065" target="_blank" rel="noopener noreferrer">An Artificial Intelligence Copilot for First Response Medicine</a><span class="venue">Military Medicine, 191(Supplement 1), 251–258, 2026</span>Yupeng Zhuo, Masudur Radman, <b>Eddie Zhang</b>, Aditya Pachpande, Xiangchen Yu, Andrew W. Kirkpatrick, et al.<div class="paper-links"><a class="button" href="https://doi.org/10.1093/milmed/usag065" target="_blank" rel="noopener noreferrer" aria-label="Paper: An Artificial Intelligence Copilot for First Response Medicine">Paper</a></div></li>
-          <li><a class="title" href="https://doi.org/10.1609/aaai.v40i47.41494" target="_blank" rel="noopener noreferrer">Trauma THOMPSON: A Dataset and Realistic Generative Framework for AI Copilots in Emergency Care</a><span class="venue">Proceedings of the AAAI Conference on Artificial Intelligence (IAAI), 40(47), 40495–40504, 2026</span>Yupeng Zhuo, <b>Eddie Zhang</b>, Xiangchen Yu, Aditya Pachpande, Andrew W. Kirkpatrick, Jessica McKee, Juan Wachs<div class="paper-links"><a class="button" href="https://doi.org/10.1609/aaai.v40i47.41494" target="_blank" rel="noopener noreferrer" aria-label="Paper: Trauma THOMPSON: A Dataset and Realistic Generative Framework for AI Copilots in Emergency Care">Paper</a></div></li>
-          <li><a class="title" href="https://www.nature.com/articles/s41597-025-06365-y" target="_blank" rel="noopener noreferrer">An Egocentric Life-Saving Interventional Procedure Dataset of Actions, Medical Questions, Maneuvers and Tools</a><span class="venue">Scientific Data (Nature Portfolio), 13(1), 51, 2025</span>Yupeng Zhuo, <b>Eddie Zhang</b>, Xiangchen Yu, Aditya Pachpande, Wenqu Fang, Xiyue Chen, et al.<div class="paper-links"><a class="button" href="https://www.nature.com/articles/s41597-025-06365-y" target="_blank" rel="noopener noreferrer" aria-label="Paper: An Egocentric Life-Saving Interventional Procedure Dataset of Actions, Medical Questions, Maneuvers and Tools">Paper</a></div></li>
-          <li><a class="title" href="https://doi.org/10.59275/j.melba.2025-5ce1" target="_blank" rel="noopener noreferrer">The Trauma THOMPSON Dataset for Real-World Emergency AI</a><span class="venue">Machine Learning for Biomedical Imaging (MELBA), 919–928, 2025</span>Yupeng Zhuo, <b>Eddie Zhang</b>, Xiangchen Yu, Aditya Pachpande, Andrew W. Kirkpatrick, Kyle Couperus, Jessica McKee, Juan Wachs<div class="paper-links"><a class="button" href="https://doi.org/10.59275/j.melba.2025-5ce1" target="_blank" rel="noopener noreferrer" aria-label="Paper: The Trauma THOMPSON Dataset for Real-World Emergency AI">Paper</a></div></li>
-          <li><a class="title" href="https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_1135/paper.pdf" target="_blank" rel="noopener noreferrer">The Trauma THOMPSON Dataset for Real-World Emergency AI</a><span class="venue">British Machine Vision Conference (BMVC), 2025. Oral presentation</span>Yupeng Zhuo, <b>Eddie Zhang</b>, et al.<div class="paper-links"><a class="button" href="https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_1135/paper.pdf" target="_blank" rel="noopener noreferrer" aria-label="Paper: The Trauma THOMPSON Dataset for Real-World Emergency AI">Paper</a></div></li>
-          <li><span class="title">Overview of the Trauma THOMPSON Challenge at MICCAI 2025</span><span class="venue">Trauma THOMPSON Challenge, 73–91, 2025</span>Yupeng Zhuo, <b>Eddie Zhang</b>, Xiangchen Yu, Aditya Pachpande, Andrew W. Kirkpatrick, Jessica McKee, et al.</li>
-          <li><a class="title" href="https://doi.org/10.1007/978-3-032-07343-3_16" target="_blank" rel="noopener noreferrer">Context-Aware Vision Language Model for Action Recognition</a><span class="venue">Advanced Concepts for Intelligent Vision Systems (ACIVS), 199–210, 2025</span><b>Eddie Zhang</b>, Yupeng Zhuo, Juan Wachs<div class="paper-links"><a class="button" href="https://doi.org/10.1007/978-3-032-07343-3_16" target="_blank" rel="noopener noreferrer" aria-label="Paper: Context-Aware Vision Language Model for Action Recognition">Paper</a></div></li>
-          </ul>
-        </div>
-        <div class="pub-group">
-          <div class="group-head"><h3>Explainable Machine Learning for Environment and Safety</h3><a class="group-link" href="work/algal-blooms.html">Algal blooms project</a></div>
-          <ul class="pubs">
-          <li><a class="title" href="https://doi.org/10.3390/asi9110241" target="_blank" rel="noopener noreferrer">Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI</a><span class="venue">Applied System Innovation, 9(11), 241, 2026</span><b>Eddie Zhang</b>, Omer Mermer, Ibrahim Demir<div class="paper-links"><a class="button" href="https://doi.org/10.3390/asi9110241" target="_blank" rel="noopener noreferrer" aria-label="Paper: Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI">Paper</a><a class="button" href="https://doi.org/10.64898/2026.04.13.26350778" target="_blank" rel="noopener noreferrer" aria-label="Preprint: Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI">Preprint</a></div></li>
-          <li><a class="title" href="https://doi.org/10.1080/1059924x.2026.2658048" target="_blank" rel="noopener noreferrer">Explainable Ensemble Machine Learning for Predicting Injury Severity in Agricultural Accidents</a><span class="venue">Journal of Agromedicine, 31(4), 515–529, 2026</span>Omer Mermer, <b>Eddie Zhang</b>, Ibrahim Demir<div class="paper-links"><a class="button" href="https://doi.org/10.1080/1059924x.2026.2658048" target="_blank" rel="noopener noreferrer" aria-label="Paper: Explainable Ensemble Machine Learning for Predicting Injury Severity in Agricultural Accidents">Paper</a><a class="button" href="https://doi.org/10.1101/2025.02.05.25321769" target="_blank" rel="noopener noreferrer" aria-label="Preprint: Explainable Ensemble Machine Learning for Predicting Injury Severity in Agricultural Accidents">Preprint</a></div></li>
-          <li><a class="title" href="https://www.mdpi.com/2504-2289/9/5/138" target="_blank" rel="noopener noreferrer">A Comparative Study of Ensemble Machine Learning and Explainable AI for Predicting Harmful Algal Blooms</a><span class="venue">Big Data and Cognitive Computing, 9(5), 138, 2025</span>Omer Mermer, <b>Eddie Zhang</b>, Ibrahim Demir<div class="paper-links"><a class="button" href="https://www.mdpi.com/2504-2289/9/5/138" target="_blank" rel="noopener noreferrer" aria-label="Paper: A Comparative Study of Ensemble Machine Learning and Explainable AI for Predicting Harmful Algal Blooms">Paper</a><a class="button" href="https://doi.org/10.31223/x5370r" target="_blank" rel="noopener noreferrer" aria-label="Preprint: A Comparative Study of Ensemble Machine Learning and Explainable AI for Predicting Harmful Algal Blooms">Preprint</a></div></li>
-          </ul>
-        </div>
-        <div class="pub-group">
-          <div class="group-head"><h3>Other Research</h3></div>
-          <ul class="pubs">
-          <li><span class="title">Evaluating the Socioeconomic Disparities of Household Energy Efficiency through LLM-based Knowledge Extraction and Remotely Sensed Images</span><span class="venue">AGU Fall Meeting, abstract ED41A-VR8948, 2025</span><b>Eddie Zhang</b>, T. Sun, C. M. Zanocco, J. A. Flora</li>
-          <li><a class="title" href="https://doi.org/10.3390/covid4100107" target="_blank" rel="noopener noreferrer">A Global Network Analysis of COVID-19 Vaccine Distribution to Predict Breakthrough Cases among the Vaccinated Population</a><span class="venue">COVID, 4(10), 1546–1560, 2024</span>Pragyaa Bodapati, <b>Eddie Zhang</b>, Sathya Padmanabhan, Anisha Das, Medha Bhattacharya, Sahar Jahanikia<div class="paper-links"><a class="button" href="https://doi.org/10.3390/covid4100107" target="_blank" rel="noopener noreferrer" aria-label="Paper: A Global Network Analysis of COVID-19 Vaccine Distribution to Predict Breakthrough Cases among the Vaccinated Population">Paper</a><a class="button" href="https://doi.org/10.21203/rs.3.rs-3501127/v1" target="_blank" rel="noopener noreferrer" aria-label="Preprint: A Global Network Analysis of COVID-19 Vaccine Distribution to Predict Breakthrough Cases among the Vaccinated Population">Preprint</a></div></li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="experience">
+    <img class="portrait" src="assets/images/home/portrait.jpg" alt="Eddie Zhang" width="400" height="500">
+  </section>
+  <div class="pipe wrap">
+    <svg class="crawler" height="104" aria-hidden="true"><defs><g id="robot" transform="translate(29 60)"><g class="rb"><path class="foot" d="M-19.0 0.0L-12.0 -9.0H12.0L19.0 0.0Z"/><rect class="magnet" x="-4.0" y="-12.0" width="8" height="3.4" rx="1"/><path class="foot" d="M55.0 0.0L62.0 -9.0H86.0L93.0 0.0Z"/><rect class="magnet" x="70.0" y="-12.0" width="8" height="3.4" rx="1"/><path class="muscle" d="M5.0 -27.1H69.0"/><path d="M0.0 -40.2l24.7 26.2m0 -26.2l-24.7 26.2M24.7 -40.2l24.7 26.2m0 -26.2l-24.7 26.2M49.3 -40.2l24.7 26.2m0 -26.2l-24.7 26.2"/><path d="M-6.0 -27.1H12.3M61.7 -27.1H80.0"/><rect class="box" x="-24.0" y="-32.1" width="19" height="10" rx="1.5"/><rect class="box" x="79.0" y="-35.1" width="17" height="16" rx="1.5"/><circle class="lens" cx="96.0" cy="-27.1" r="4.6"/><circle class="pin" cx="0.0" cy="-40.2" r="1.9"/><circle class="pin" cx="0.0" cy="-14.0" r="1.9"/><circle class="pin" cx="24.7" cy="-40.2" r="1.9"/><circle class="pin" cx="24.7" cy="-14.0" r="1.9"/><circle class="pin" cx="49.3" cy="-40.2" r="1.9"/><circle class="pin" cx="49.3" cy="-14.0" r="1.9"/><circle class="pin" cx="74.0" cy="-40.2" r="1.9"/><circle class="pin" cx="74.0" cy="-14.0" r="1.9"/></g></g></defs><rect class="wall" x="0" y="78" width="100%" height="18"/><line class="edge" x1="0" x2="100%" y1="78" y2="78"/><line class="edge" x1="0" x2="100%" y1="96" y2="96"/><rect class="seam" x="24%" y="75" width="7" height="24" rx="1"/><rect class="seam" x="61%" y="75" width="7" height="24" rx="1"/><rect class="seam" x="87%" y="75" width="7" height="24" rx="1"/><path class="tube"/><g class="bot" transform="translate(0 78) scale(1.3)"><g class="rb"><path class="foot" d="M101.0 0.0L108.0 -9.0H132.0L139.0 0.0Z"/><rect class="magnet" x="116.0" y="-12.0" width="8" height="3.4" rx="1"/><path class="foot" d="M167.0 0.0L174.0 -9.0H198.0L205.0 0.0Z"/><rect class="magnet" x="182.0" y="-12.0" width="8" height="3.4" rx="1"/><path class="muscle" d="M125.0 -28.2H181.0"/><path d="M120.0 -42.5l22.0 28.5m0 -28.5l-22.0 28.5M142.0 -42.5l22.0 28.5m0 -28.5l-22.0 28.5M164.0 -42.5l22.0 28.5m0 -28.5l-22.0 28.5"/><path d="M114.0 -28.2H131.0M175.0 -28.2H192.0"/><rect class="box" x="96.0" y="-33.2" width="19" height="10" rx="1.5"/><rect class="box" x="191.0" y="-36.2" width="17" height="16" rx="1.5"/><circle class="lens" cx="208.0" cy="-28.2" r="4.6"/><circle class="pin" cx="120.0" cy="-42.5" r="1.9"/><circle class="pin" cx="120.0" cy="-14.0" r="1.9"/><circle class="pin" cx="142.0" cy="-42.5" r="1.9"/><circle class="pin" cx="142.0" cy="-14.0" r="1.9"/><circle class="pin" cx="164.0" cy="-42.5" r="1.9"/><circle class="pin" cx="164.0" cy="-14.0" r="1.9"/><circle class="pin" cx="186.0" cy="-42.5" r="1.9"/><circle class="pin" cx="186.0" cy="-14.0" r="1.9"/></g></g></svg>
+    <p><a href="work/spiro.html">SPIRo</a>, the pipe robot I built with my brother</p>
+  </div>
+  <main class="wrap" id="main">
+    <section id="experience">
         <h2>Experience</h2>
-        <ol class="timeline">
-          <li><div class="when">Apr&nbsp;2026&nbsp;– Present</div><div><h3>Anima AI + Science Lab, Caltech</h3><p class="title">Research intern</p><p>Develops Fourier neural operators that approximate bacterial transport and signaling, and uses them to optimize catheter designs.</p></div></li>
-          <li><div class="when">Aug&nbsp;2024&nbsp;– Sept&nbsp;2026</div><div><h3><a href="work/ai-copilot.html">Center for AI and Robotic Excellence in Medicine, Purdue University</a></h3><p class="title">Research intern, <a href="https://engineering.purdue.edu/IE/Research/CARE" target="_blank" rel="noopener">CARE Lab</a></p><p>Developed a vision-language model that anticipates actions in egocentric emergency surgery videos, improving accuracy by about 5% over baselines. Generated medical image data with diffusion models, improving action recognition by a further 10% or so.</p></div></li>
-          <li><div class="when">June&nbsp;2024&nbsp;– Sept&nbsp;2026</div><div><h3><a href="work/algal-blooms.html">Hydroinformatics Lab, University of Iowa</a></h3><p class="title">Research intern, <a href="https://hydrointelligence.github.io/" target="_blank" rel="noopener">UIHI Lab</a></p><p>Built machine learning models that predict harmful algal blooms in Lake Erie and classify the severity of agricultural injuries, and used explainable AI to identify what drives the predictions.</p></div></li>
-          <li><div class="when">2025</div><div><h3><a href="work/enviro-ai.html">Enviro-AI</a></h3><p class="title">Co-founder</p><p>Led prototype development, technical refinement and business strategy to bring SPIRo to market. Pitched to Equinor Ventures, the MIT Media Lab and the 1517 Fund.</p></div></li>
-          <li><div class="when">Sept&nbsp;2022&nbsp;– May&nbsp;2024</div><div><h3><a href="work/frc.html">FIRST Robotics Competition, Harker</a></h3><p class="title">Software subteam lead</p><p>Programmed swerve drive, motion planning and AprilTag-based robot localization. The team qualified for the 2023 World Championship.</p></div></li>
-          <li><div class="when">2020–2023</div><div><h3><a href="work/ftc.html">FIRST Tech Challenge</a></h3><p class="title">Design and software lead</p><p>Built automated scoring, odometry and autonomous path planning for two competition robots.</p></div></li>
+        <ol class="entries">
+          <li><img class="logo " src="assets/images/logos/caltech.png" alt="Caltech" width="378" height="91" loading="lazy"><div><h3>Anima AI + Science Lab, Caltech</h3><p class="title">Research intern</p><p>Develops Fourier neural operators that approximate bacterial transport and signaling, and uses them to optimize catheter designs.</p></div><p class="when">Apr 2026 – Present</p></li>
+          <li><img class="logo tall" src="assets/images/logos/purdue.svg" alt="Purdue University" width="270" height="150" loading="lazy"><div><h3><a href="work/ai-copilot.html">Center for AI and Robotic Excellence in Medicine, Purdue University</a></h3><p class="title">Research intern, <a href="https://engineering.purdue.edu/IE/Research/CARE" target="_blank" rel="noopener noreferrer">CARE Lab</a></p><p>Developed a vision-language model that anticipates actions in egocentric emergency surgery videos, <b>improving accuracy by about 5%</b> over baselines. Generated medical image data with diffusion models, improving action recognition by a <b>further 10% or so</b>.</p></div><p class="when">Aug 2024 – Sept 2026</p></li>
+          <li><img class="logo " src="assets/images/logos/iowa.svg" alt="University of Iowa" width="252" height="79" loading="lazy"><div><h3><a href="work/algal-blooms.html">Hydroinformatics Lab, University of Iowa</a></h3><p class="title">Research intern, <a href="https://hydrointelligence.github.io/" target="_blank" rel="noopener noreferrer">UIHI Lab</a></p><p>Built machine learning models that predict harmful algal blooms in Lake Erie and classify the severity of agricultural injuries, and used explainable AI to identify what drives the predictions.</p></div><p class="when">June 2024 – Sept 2026</p></li>
+          <li><svg class="logo glyph" viewBox="0 0 132 74" role="img" aria-label="SPIRo, the Enviro-AI robot"><use href="#robot"/></svg><div><h3><a href="work/enviro-ai.html">Enviro-AI</a></h3><p class="title">Co-founder</p><p>Led prototype development, technical refinement and business strategy to bring SPIRo to market. Pitched to <b>Equinor Ventures, the MIT Media Lab and the 1517 Fund</b>.</p></div><p class="when">2025</p></li>
+          <li><img class="logo " src="assets/images/logos/first.svg" alt="FIRST" width="154" height="40" loading="lazy"><div><h3><a href="work/frc.html">FIRST Robotics Competition, Harker</a></h3><p class="title">Software subteam lead</p><p>Programmed swerve drive, motion planning and AprilTag-based robot localization. The team <b>qualified for the 2023 World Championship</b>.</p></div><p class="when">Sept 2022 – May 2024</p></li>
+          <li><img class="logo " src="assets/images/logos/first.svg" alt="FIRST" width="154" height="40" loading="lazy"><div><h3><a href="work/ftc.html">FIRST Tech Challenge</a></h3><p class="title">Design and software lead</p><p>Built automated scoring, odometry and autonomous path planning for two competition robots.</p></div><p class="when">2020 – 2023</p></li>
         </ol>
-      </section>
+    </section>
 
-      <section id="education">
+    <section id="education">
         <h2>Education</h2>
-        <ol class="timeline schools">
-          <li><div class="when">Expected June&nbsp;2030</div><img class="school-logo" src="assets/images/logos/caltech.png" alt="Caltech logo" width="378" height="91"><div><h3>California Institute of Technology</h3><p class="title">B.S. in Computer Science</p><p>Hacktech, Caltech Robotics Team, NCAA Division III men’s tennis.</p></div></li>
-          <li><div class="when">2022&nbsp;– 2026</div><img class="school-logo" src="assets/images/logos/harker.png" alt="Harker School logo" width="376" height="264"><div><h3>The Harker School</h3><p class="title">San Jose, California</p></div></li>
+        <ol class="entries">
+          <li><img class="logo " src="assets/images/logos/caltech.png" alt="Caltech" width="378" height="91" loading="lazy"><div><h3>California Institute of Technology</h3><p class="title">B.S. in Computer Science</p><p>Hacktech, Caltech Robotics Team, NCAA Division III men’s tennis.</p></div><p class="when">Expected June 2030</p></li>
+          <li><img class="logo tall" src="assets/images/logos/harker.png" alt="The Harker School" width="376" height="264" loading="lazy"><div><h3>The Harker School</h3><p class="title">San Jose, California</p></div><p class="when">2022 – 2026</p></li>
         </ol>
-      </section>
+    </section>
 
-      <section id="awards">
+    <section id="research">
+        <h2 id="publications">Publications</h2>
+        <div class="topic">
+          <div><h3><a href="work/spiro.html">SPIRo: Soft Pipe Inspection Robot</a></h3><p class="where">With Evan Zhang</p></div>
+          <div><p>A 3D-printed, inchworm-inspired soft robot that crawls along gas pipelines using pneumatic artificial muscles and magnetic feet. It detects leaks with a machine learning model that combines methane and carbon monoxide readings with thermal images of the gas plume.</p><p><b>95% accuracy</b> on field data, with over <b>20,000 data points</b> collected at METEC.</p><p class="res"><a href="work/spiro.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>Project</a><a href="https://www.youtube.com/watch?v=Btl4Zmm5sTo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 3.25h12.5v9.5H1.75zM6.6 5.9v4.2L10.2 8z"/></svg>Video</a><a href="https://github.com/eddierzhang/ModifiedDFC" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 4.5 1.8 8l3.4 3.5M10.8 4.5 14.2 8l-3.4 3.5"/></svg>Code</a></p></div>
+        </div>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/frontiers-full.webp"><img src="assets/images/papers/frontiers.webp" alt="Grad-CAM heatmaps of thermal images across the layers of AlexNet, ResNet-50 and VggNet, with the selected layers outlined in pink" width="630" height="700" loading="lazy"></a>
+            <figcaption>Grad-CAM heatmaps used to select layers. Figure 5 of the paper.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>Frontiers in Environmental Science</span><span class="badge first">First author</span><span class="year">2025</span></p>
+            <h4><a class="title" href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2025.1569621/full" target="_blank" rel="noopener noreferrer">Gas pipeline leakage detection based on multiple multimodal deep feature selections and optimized deep forest classifier</a></h4>
+            <p class="authors"><b>Eddie Zhang</b>, Evan Zhang</p>
+            <p class="gist">Chooses which layers of five convolutional networks to keep by inspecting their Grad-CAM heatmaps, then fuses them with gas readings in an improved deep forest classifier. It reached <b>98.9% accuracy</b> on simulated test data with a <b>115 MB model</b>, and runs on the robot in real time.</p>
+            <p class="res"><a href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2025.1569621/full" target="_blank" rel="noopener noreferrer" aria-label="Paper: Gas pipeline leakage detection based on multiple multimodal deep feature selections and optimized deep forest classifier"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://github.com/eddierzhang/ModifiedDFC" target="_blank" rel="noopener noreferrer" aria-label="Code: Gas pipeline leakage detection based on multiple multimodal deep feature selections and optimized deep forest classifier"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 4.5 1.8 8l3.4 3.5M10.8 4.5 14.2 8l-3.4 3.5"/></svg>Code</a><a href="assets/bib/frontiers.bib" download aria-label="BibTeX: Gas pipeline leakage detection based on multiple multimodal deep feature selections and optimized deep forest classifier"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/robosoft-full.webp"><img src="assets/images/papers/robosoft.webp" alt="Timing diagram for the feet and muscles over one gait cycle, above four drawings of the scissor linkage extending and contracting" width="829" height="700" loading="lazy"></a>
+            <figcaption>Actuation timing over one gait cycle. From the conference slides.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>IEEE RoboSoft</span><span class="year">2025</span></p>
+            <h4><a class="title" href="https://ieeexplore.ieee.org/abstract/document/11020922" target="_blank" rel="noopener noreferrer">Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection</a></h4>
+            <p class="authors">Evan Zhang, <b>Eddie Zhang</b></p>
+            <p class="gist">A soft robot that crawls along and climbs gas pipes using a flexible scissor linkage, McKibben air muscles and magnetic grippers. It moves at <b>15 mm/s horizontally and 9 mm/s vertically</b> while carrying its leak detection equipment.</p>
+            <p class="res"><a href="https://ieeexplore.ieee.org/abstract/document/11020922" target="_blank" rel="noopener noreferrer" aria-label="Paper: Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://docs.google.com/presentation/d/1-sF1N4rO-7iCKxS-nM50NiEAu8bXiT3p/edit?usp=sharing&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" aria-label="Slides: Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 2.75h12.5v8H1.75zM8 10.75v2.5M5.4 13.75h5.2"/></svg>Slides</a><a href="https://youtu.be/hdthXFKD-o8" target="_blank" rel="noopener noreferrer" aria-label="Talk: Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 3.25h12.5v9.5H1.75zM6.6 5.9v4.2L10.2 8z"/></svg>Talk</a><a href="assets/bib/robosoft.bib" download aria-label="BibTeX: Omnimobile and Load Capable Pneumatic Soft Robot for Gas Distribution Pipeline Inspection"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/ccdc-full.webp"><img src="assets/images/papers/ccdc.webp" alt="System diagram: sensors on the robot, pneumatic motion control, and a server that classifies leaks from gas and thermal data sent over WiFi" width="840" height="319" loading="lazy"></a>
+            <figcaption>Sensing, motion control and leak detection. From the conference slides.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>Chinese Control and Decision Conference</span><span class="year">2024</span></p>
+            <h4><a class="title" href="https://ieeexplore.ieee.org/abstract/document/10587655" target="_blank" rel="noopener noreferrer">SPIRo: An AI Based Origami Inspired Soft Robot with Multidimensional Locomotion and Multimodal Data Analysis for Infrastructure Assessments</a></h4>
+            <p class="authors">Evan Zhang, <b>Eddie Zhang</b></p>
+            <p class="gist">The first SPIRo paper: an origami-inspired robot that moves like a worm at <b>12 mm/s</b> and checks for leaks as it goes. Separate networks for thermal images and gas readings reached about <b>92% and 93% accuracy</b> in a simulated test environment.</p>
+            <p class="res"><a href="https://ieeexplore.ieee.org/abstract/document/10587655" target="_blank" rel="noopener noreferrer" aria-label="Paper: SPIRo: An AI Based Origami Inspired Soft Robot with Multidimensional Locomotion and Multimodal Data Analysis for Infrastructure Assessments"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://docs.google.com/presentation/d/1cLq0BMWZ9x4hjpzt3K-KKAxXx3ZzsX22-PQVRJxfpGc/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Slides: SPIRo: An AI Based Origami Inspired Soft Robot with Multidimensional Locomotion and Multimodal Data Analysis for Infrastructure Assessments"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 2.75h12.5v8H1.75zM8 10.75v2.5M5.4 13.75h5.2"/></svg>Slides</a><a href="assets/bib/ccdc.bib" download aria-label="BibTeX: SPIRo: An AI Based Origami Inspired Soft Robot with Multidimensional Locomotion and Multimodal Data Analysis for Infrastructure Assessments"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/icmi-full.webp"><img src="assets/images/papers/icmi.webp" alt="Model diagram: preprocessing feeds AlexNet, ResNet-50 and MobileNet, and a deep forest classifier decides whether there is a gas leak" width="840" height="473" loading="lazy"></a>
+            <figcaption>Three networks and raw gas data, fused by a deep forest. From the conference slides.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>IEEE ICMI</span><span class="badge award">Best Paper Award, 3rd place</span><span class="badge first">First author</span><span class="year">2024</span></p>
+            <h4><a class="title" href="https://ieeexplore.ieee.org/abstract/document/10585716" target="_blank" rel="noopener noreferrer">Development of A Multimodal Deep Feature Fusion with Ensemble Learning Architecture for Real-Time Gas Leak Detection</a></h4>
+            <p class="authors"><b>Eddie Zhang</b>, Evan Zhang</p>
+            <p class="gist">Combines features from AlexNet, ResNet-50 and MobileNet with gas sensor readings in a deep forest classifier. Accuracy on data collected by SPIRo rose to <b>88.1%</b>, from about 73.6% for the individual models.</p>
+            <p class="res"><a href="https://ieeexplore.ieee.org/abstract/document/10585716" target="_blank" rel="noopener noreferrer" aria-label="Paper: Development of A Multimodal Deep Feature Fusion with Ensemble Learning Architecture for Real-Time Gas Leak Detection"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://docs.google.com/presentation/d/1_KfaM6-ugVSldSBNru1gA3N591IqWTrmo03MowQ4adg/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Slides: Development of A Multimodal Deep Feature Fusion with Ensemble Learning Architecture for Real-Time Gas Leak Detection"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 2.75h12.5v8H1.75zM8 10.75v2.5M5.4 13.75h5.2"/></svg>Slides</a><a href="assets/bib/icmi.bib" download aria-label="BibTeX: Development of A Multimodal Deep Feature Fusion with Ensemble Learning Architecture for Real-Time Gas Leak Detection"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/patent-full.webp"><img src="assets/images/papers/patent.webp" alt="Labelled drawing of SPIRo showing the gas sensors, extensional actuator, scissor linkage, thermal camera and magnetic gripper, 173 by 63 by 80 millimetres" width="840" height="547" loading="lazy"></a>
+            <figcaption>The robot and its main parts. From the RoboSoft slides, not the application.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>U.S. Patent Application 19/274,609</span><span class="year">Filed July 2025</span></p>
+            <h4>SPIRo: An AI Based Origami Inspired Pneumatic Soft Robot with Multidimensional Locomotion and Multimodal Deep Feature Selection and Fusion with an Improved Deep Forest Classifier Architecture for Real-Time Gas Pipeline Leak Detection</h4>
+            <p class="authors"><b>Eddie Zhang</b>, Evan Zhang</p>
+            <p class="gist">A patent application covering the pneumatic robot together with its leak detection model, which selects and fuses deep features from several sensors with an improved deep forest classifier.</p>
+            
+          </div>
+        </article>
+        <div class="topic">
+          <div><h3><a href="work/ai-copilot.html">AI Copilot for Trauma Surgery</a></h3><p class="where"><a href="https://engineering.purdue.edu/IE/Research/CARE" target="_blank" rel="noopener noreferrer">CARE Lab</a>, Purdue University</p></div>
+          <div><p>A vision-language model that watches first-person video of emergency procedures, recognizes the action being performed and predicts the next one. It pairs a video transformer with a language model that remembers earlier steps, and is designed to support care where equipment and expertise are limited.</p><p><b>69.11% Top-1 accuracy</b> on action recognition and <b>62.13%</b> on anticipation.</p><p class="res"><a href="work/ai-copilot.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>Project</a></p></div>
+        </div>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/milmed-full.webp"><img src="assets/images/papers/milmed.webp" alt="Architecture of a headset copilot with modules for action recognition, action anticipation and visual question answering" width="840" height="627" loading="lazy"></a>
+            <figcaption>An earlier version of the headset copilot. From my project poster, not the paper.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>Military Medicine</span><span class="year">2026</span></p>
+            <h4><a class="title" href="https://doi.org/10.1093/milmed/usag065" target="_blank" rel="noopener noreferrer">An Artificial Intelligence Copilot for First Response Medicine</a></h4>
+            <p class="authors">Yupeng Zhuo, Masudur Radman, <b>Eddie Zhang</b>, Aditya Pachpande, Xiangchen Yu, Andrew W. Kirkpatrick, et al.</p>
+            <p class="gist">An augmented reality copilot that guides medics through procedures and runs fully offline. It reached <b>89.75% Top-5 accuracy</b> for recognizing actions and <b>87.02%</b> for anticipating them, and told experts from novices by their hand motion with <b>100% accuracy</b>.</p>
+            <p class="res"><a href="https://doi.org/10.1093/milmed/usag065" target="_blank" rel="noopener noreferrer" aria-label="Paper: An Artificial Intelligence Copilot for First Response Medicine"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="assets/bib/milmed.bib" download aria-label="BibTeX: An Artificial Intelligence Copilot for First Response Medicine"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/iaai-full.webp"><img src="assets/images/papers/iaai.webp" alt="A training manikin surrounded by example questions and answers, such as what limb is injured and is there any bleeding" width="840" height="457" loading="lazy"></a>
+            <figcaption>Question answering on the same dataset. From the Scientific Data paper.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>AAAI / IAAI</span><span class="year">2026</span></p>
+            <h4><a class="title" href="https://doi.org/10.1609/aaai.v40i47.41494" target="_blank" rel="noopener noreferrer">Trauma THOMPSON: A Dataset and Realistic Generative Framework for AI Copilots in Emergency Care</a></h4>
+            <p class="authors">Yupeng Zhuo, <b>Eddie Zhang</b>, Xiangchen Yu, Aditya Pachpande, Andrew W. Kirkpatrick, Jessica McKee, Juan Wachs</p>
+            <p class="gist">Models trained on simulations may not carry over to real patients. This paper benchmarks <b>3,717 first-person clips</b> of emergency procedures and introduces TraumaGen, which turns images of manikins into photorealistic patients and wounds while keeping the clinical context.</p>
+            <p class="res"><a href="https://doi.org/10.1609/aaai.v40i47.41494" target="_blank" rel="noopener noreferrer" aria-label="Paper: Trauma THOMPSON: A Dataset and Realistic Generative Framework for AI Copilots in Emergency Care"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="assets/bib/iaai.bib" download aria-label="BibTeX: Trauma THOMPSON: A Dataset and Realistic Generative Framework for AI Copilots in Emergency Care"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/scidata-full.webp"><img src="assets/images/papers/scidata.webp" alt="Timeline of one procedure, with short labelled actions climbing from left to right and video frames attached to them" width="840" height="476" loading="lazy"></a>
+            <figcaption>One procedure, annotated action by action. Figure 2 of the paper.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>Scientific Data</span><span class="year">2025</span></p>
+            <h4><a class="title" href="https://www.nature.com/articles/s41597-025-06365-y" target="_blank" rel="noopener noreferrer">An Egocentric Life-Saving Interventional Procedure Dataset of Actions, Medical Questions, Maneuvers and Tools</a></h4>
+            <p class="authors">Yupeng Zhuo, <b>Eddie Zhang</b>, Xiangchen Yu, Aditya Pachpande, Wenqu Fang, Xiyue Chen, et al.</p>
+            <p class="gist">An open dataset of <b>3,717 first-person clips</b> covering five life-saving procedures, both standard and improvised. Medical professionals labelled each action, with further annotations for questions, hand maneuvers and tools.</p>
+            <p class="res"><a href="https://www.nature.com/articles/s41597-025-06365-y" target="_blank" rel="noopener noreferrer" aria-label="Paper: An Egocentric Life-Saving Interventional Procedure Dataset of Actions, Medical Questions, Maneuvers and Tools"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://doi.org/10.7910/DVN/V5BTRU" target="_blank" rel="noopener noreferrer" aria-label="Dataset: An Egocentric Life-Saving Interventional Procedure Dataset of Actions, Medical Questions, Maneuvers and Tools"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.75 4c0-2.6 10.5-2.6 10.5 0v8c0 2.6-10.5 2.6-10.5 0zM2.75 4c0 2.5 10.5 2.5 10.5 0M2.75 8c0 2.5 10.5 2.5 10.5 0"/></svg>Dataset</a><a href="https://github.com/purdue-isat/TT" target="_blank" rel="noopener noreferrer" aria-label="Code: An Egocentric Life-Saving Interventional Procedure Dataset of Actions, Medical Questions, Maneuvers and Tools"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 4.5 1.8 8l3.4 3.5M10.8 4.5 14.2 8l-3.4 3.5"/></svg>Code</a><a href="assets/bib/scidata.bib" download aria-label="BibTeX: An Egocentric Life-Saving Interventional Procedure Dataset of Actions, Medical Questions, Maneuvers and Tools"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/melba-full.webp"><img src="assets/images/papers/melba.webp" alt="Rows of first-person video frames for cricothyroidotomy, intraosseous infusion, tourniquet, needle thoracostomy and tube thoracostomy" width="840" height="466" loading="lazy"></a>
+            <figcaption>The five procedures. Figure 2 of the paper.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>Machine Learning for Biomedical Imaging</span><span class="year">2025</span></p>
+            <h4><a class="title" href="https://doi.org/10.59275/j.melba.2025-5ce1" target="_blank" rel="noopener noreferrer">The Trauma THOMPSON Dataset for Real-World Emergency AI</a></h4>
+            <p class="authors">Yupeng Zhuo, <b>Eddie Zhang</b>, Xiangchen Yu, Aditya Pachpande, Andrew W. Kirkpatrick, Kyle Couperus, Jessica McKee, Juan Wachs</p>
+            <p class="gist">Presents <b>220 unscripted videos</b> of five emergency procedures, about 0.7 million frames and <b>162 distinct actions</b>, recorded from the caregiver’s point of view. Includes improvised procedures done with everyday objects.</p>
+            <p class="res"><a href="https://doi.org/10.59275/j.melba.2025-5ce1" target="_blank" rel="noopener noreferrer" aria-label="Paper: The Trauma THOMPSON Dataset for Real-World Emergency AI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://github.com/zhuoyp/TTD" target="_blank" rel="noopener noreferrer" aria-label="Code: The Trauma THOMPSON Dataset for Real-World Emergency AI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 4.5 1.8 8l3.4 3.5M10.8 4.5 14.2 8l-3.4 3.5"/></svg>Code</a><a href="assets/bib/melba.bib" download aria-label="BibTeX: The Trauma THOMPSON Dataset for Real-World Emergency AI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/bmvc-full.webp"><img src="assets/images/papers/bmvc.webp" alt="Pipeline diagram: dataset, training strategy, models for recognition, anticipation, question answering and object detection, and evaluation" width="840" height="422" loading="lazy"></a>
+            <figcaption>The benchmark pipeline. Figure 1 of the paper.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>British Machine Vision Conference</span><span class="badge oral">Oral presentation</span><span class="year">2025</span></p>
+            <h4><a class="title" href="https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_1135/paper.pdf" target="_blank" rel="noopener noreferrer">The Trauma THOMPSON Dataset for Real-World Emergency AI</a></h4>
+            <p class="authors">Yupeng Zhuo, <b>Eddie Zhang</b>, et al.</p>
+            <p class="gist">Tests whether video models trained on standard procedures can handle improvised ones. The best model fell from <b>65.59% to 14.49%</b> Top-1 accuracy on improvised procedures, and training on both kinds brought it back to <b>50.96%</b>.</p>
+            <p class="res"><a href="https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_1135/paper.pdf" target="_blank" rel="noopener noreferrer" aria-label="Paper: The Trauma THOMPSON Dataset for Real-World Emergency AI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_1135/poster.pdf" target="_blank" rel="noopener noreferrer" aria-label="Poster: The Trauma THOMPSON Dataset for Real-World Emergency AI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.75 1.75h10.5v12.5H2.75zM5 4.5h6M5 7.2h2.4v4.3H5zM9.4 7.2H11M9.4 9.4H11M9.4 11.5H11"/></svg>Poster</a><a href="https://doi.org/10.7910/DVN/V5BTRU" target="_blank" rel="noopener noreferrer" aria-label="Dataset: The Trauma THOMPSON Dataset for Real-World Emergency AI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.75 4c0-2.6 10.5-2.6 10.5 0v8c0 2.6-10.5 2.6-10.5 0zM2.75 4c0 2.5 10.5 2.5 10.5 0M2.75 8c0 2.5 10.5 2.5 10.5 0"/></svg>Dataset</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/miccai-full.webp"><img src="assets/images/papers/miccai.webp" alt="A first-person frame with boxes around the left hand, right hand and a tourniquet" width="840" height="484" loading="lazy"></a>
+            <figcaption>Hand and tool labels from the dataset. From the Scientific Data paper.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>MICCAI Trauma THOMPSON Challenge</span><span class="year">2025</span></p>
+            <h4><a class="title" href="https://doi.org/10.1007/978-3-032-35046-6_8" target="_blank" rel="noopener noreferrer">Overview of the Trauma THOMPSON Challenge at MICCAI 2025</a></h4>
+            <p class="authors">Yupeng Zhuo, <b>Eddie Zhang</b>, Xiangchen Yu, Aditya Pachpande, Andrew W. Kirkpatrick, Jessica McKee, et al.</p>
+            <p class="gist">An overview of the 2025 challenge, which asked teams to recognize and anticipate actions, track hands, detect tools and answer medical questions from first-person video of emergency care.</p>
+            <p class="res"><a href="https://doi.org/10.1007/978-3-032-35046-6_8" target="_blank" rel="noopener noreferrer" aria-label="Paper: Overview of the Trauma THOMPSON Challenge at MICCAI 2025"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="assets/bib/miccai.bib" download aria-label="BibTeX: Overview of the Trauma THOMPSON Challenge at MICCAI 2025"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/acivs-full.webp"><img src="assets/images/papers/acivs.webp" alt="Model diagram: video frames enter a vision module, its output is joined with past actions, and a language module produces the result" width="840" height="245" loading="lazy"></a>
+            <figcaption>Past actions feed the language module. From the conference poster.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>Advanced Concepts for Intelligent Vision Systems</span><span class="badge first">First author</span><span class="year">2025</span></p>
+            <h4><a class="title" href="https://doi.org/10.1007/978-3-032-07343-3_16" target="_blank" rel="noopener noreferrer">Context-Aware Vision Language Model for Action Recognition</a></h4>
+            <p class="authors"><b>Eddie Zhang</b>, Yupeng Zhuo, Juan Wachs</p>
+            <p class="gist">Gives a video model a memory: a language model reads the actions recognized so far to interpret the current one. Top-1 accuracy reached <b>69.11% for recognition</b> and <b>62.13% for anticipation</b>, against 65.59% and 60.12% for the vision model alone.</p>
+            <p class="res"><a href="https://doi.org/10.1007/978-3-032-07343-3_16" target="_blank" rel="noopener noreferrer" aria-label="Paper: Context-Aware Vision Language Model for Action Recognition"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="ACIVS_Poster_ID_69.pdf" target="_blank" rel="noopener noreferrer" aria-label="Poster: Context-Aware Vision Language Model for Action Recognition"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.75 1.75h10.5v12.5H2.75zM5 4.5h6M5 7.2h2.4v4.3H5zM9.4 7.2H11M9.4 9.4H11M9.4 11.5H11"/></svg>Poster</a><a href="assets/bib/acivs.bib" download aria-label="BibTeX: Context-Aware Vision Language Model for Action Recognition"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <div class="topic">
+          <div><h3><a href="work/algal-blooms.html">Explainable Machine Learning for Environment and Safety</a></h3><p class="where"><a href="https://hydrointelligence.github.io/" target="_blank" rel="noopener noreferrer">UIHI Lab</a>, University of Iowa</p></div>
+          <div><p>A comparison of machine learning models that predict harmful algal blooms in Lake Erie from water-quality data collected between 2013 and 2020. Explainable AI then shows what drives the predictions, pointing to particulate nitrogen, particulate carbon and total phosphorus as the strongest factors.</p><p><b>R² of 0.8544</b> with deep forest, the strongest of the models compared.</p><p class="res"><a href="work/algal-blooms.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>Project</a></p></div>
+        </div>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/asi-full.webp"><img src="assets/images/papers/asi.webp" alt="Bar charts of mean SHAP value by category for restraint use, first harmful event, vehicle body type and age" width="840" height="411" loading="lazy"></a>
+            <figcaption>How each category shifts predicted risk. Detail of Figure 3.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>Applied System Innovation</span><span class="badge first">First author</span><span class="year">2026</span></p>
+            <h4><a class="title" href="https://doi.org/10.3390/asi9110241" target="_blank" rel="noopener noreferrer">Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI</a></h4>
+            <p class="authors"><b>Eddie Zhang</b>, Omer Mermer, Ibrahim Demir</p>
+            <p class="gist">Asks which factors separate fatal from non-fatal injuries in fatal U.S. crashes. Eight ensemble models reached <b>83.4–83.9% accuracy</b>, and SHAP pointed to restraint use, type of harmful event, vehicle body type and age as the strongest factors.</p>
+            <p class="res"><a href="https://doi.org/10.3390/asi9110241" target="_blank" rel="noopener noreferrer" aria-label="Paper: Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://doi.org/10.64898/2026.04.13.26350778" target="_blank" rel="noopener noreferrer" aria-label="Preprint: Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3"/></svg>Preprint</a><a href="assets/bib/asi.bib" download aria-label="BibTeX: Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/agromed-full.webp"><img src="assets/images/papers/agromed.webp" alt="Beeswarm plot of SHAP values for the XGBoost model, led by age, injury agent, location of incident and gender" width="840" height="488" loading="lazy"></a>
+            <figcaption>What drives the XGBoost model. Detail of Figure 3 in the preprint.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>Journal of Agromedicine</span><span class="year">2026</span></p>
+            <h4><a class="title" href="https://doi.org/10.1080/1059924x.2026.2658048" target="_blank" rel="noopener noreferrer">Explainable Ensemble Machine Learning for Predicting Injury Severity in Agricultural Accidents</a></h4>
+            <p class="authors">Omer Mermer, <b>Eddie Zhang</b>, Ibrahim Demir</p>
+            <p class="gist">Predicts whether a farm injury is fatal from <b>2,421 incidents</b> reported between 2015 and 2024. Ensemble models did best, though non-fatal cases stayed hard to classify. Age, gender, location and time mattered most.</p>
+            <p class="res"><a href="https://doi.org/10.1080/1059924x.2026.2658048" target="_blank" rel="noopener noreferrer" aria-label="Paper: Explainable Ensemble Machine Learning for Predicting Injury Severity in Agricultural Accidents"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://doi.org/10.1101/2025.02.05.25321769" target="_blank" rel="noopener noreferrer" aria-label="Preprint: Explainable Ensemble Machine Learning for Predicting Injury Severity in Agricultural Accidents"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3"/></svg>Preprint</a><a href="assets/bib/agromed.bib" download aria-label="BibTeX: Explainable Ensemble Machine Learning for Predicting Injury Severity in Agricultural Accidents"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/bdcc-full.webp"><img src="assets/images/papers/bdcc.webp" alt="Scatter plots of predicted against observed chlorophyll-a for the deep forest and XGBoost models on training, test and all data" width="840" height="555" loading="lazy"></a>
+            <figcaption>Predicted against observed chlorophyll-a. Detail of Figure 4.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>Big Data and Cognitive Computing</span><span class="year">2025</span></p>
+            <h4><a class="title" href="https://www.mdpi.com/2504-2289/9/5/138" target="_blank" rel="noopener noreferrer">A Comparative Study of Ensemble Machine Learning and Explainable AI for Predicting Harmful Algal Blooms</a></h4>
+            <p class="authors">Omer Mermer, <b>Eddie Zhang</b>, Ibrahim Demir</p>
+            <p class="gist">Compares linear and ensemble models that predict chlorophyll-a, a marker of algal blooms, from Lake Erie water samples. Deep forest performed best with an <b>R² of 0.8544</b>, and particulate organic nitrogen was among the strongest predictors.</p>
+            <p class="res"><a href="https://www.mdpi.com/2504-2289/9/5/138" target="_blank" rel="noopener noreferrer" aria-label="Paper: A Comparative Study of Ensemble Machine Learning and Explainable AI for Predicting Harmful Algal Blooms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://doi.org/10.31223/x5370r" target="_blank" rel="noopener noreferrer" aria-label="Preprint: A Comparative Study of Ensemble Machine Learning and Explainable AI for Predicting Harmful Algal Blooms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3"/></svg>Preprint</a><a href="assets/bib/bdcc.bib" download aria-label="BibTeX: A Comparative Study of Ensemble Machine Learning and Explainable AI for Predicting Harmful Algal Blooms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+        <div class="topic bare">
+          <div><h3>Other Research</h3></div>
+          
+        </div>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/agu.svg"><img src="assets/images/papers/agu.svg" alt="Method outline: building permits are read by a language model, overhead images by GPT-4o, and a language model combines both into a home energy rating" width="720" height="480" loading="lazy"></a>
+            <figcaption>Method outline, drawn for this page from the abstract.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>AGU Fall Meeting, ED41A-VR8948</span><span class="badge first">First author</span><span class="year">2025</span></p>
+            <h4><a class="title" href="https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1964636" target="_blank" rel="noopener noreferrer">Evaluating the Socioeconomic Disparities of Household Energy Efficiency through LLM-based Knowledge Extraction and Remotely Sensed Images</a></h4>
+            <p class="authors"><b>Eddie Zhang</b>, T. Sun, C. M. Zanocco, J. A. Flora</p>
+            <p class="gist">Estimates how energy efficient a home is without visiting it. Language models read San Francisco building permits and overhead images, then calculate a Home Energy Rating System index. Tried so far on a <b>small sample of five homes</b> in Nob Hill.</p>
+            <p class="res"><a href="https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1964636" target="_blank" rel="noopener noreferrer" aria-label="Abstract: Evaluating the Socioeconomic Disparities of Household Energy Efficiency through LLM-based Knowledge Extraction and Remotely Sensed Images"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11M2.5 8h11M2.5 12h6.5"/></svg>Abstract</a></p>
+          </div>
+        </article>
+        <article class="pub">
+          <figure>
+            <a class="photo-link" href="assets/images/papers/covid-full.webp"><img src="assets/images/papers/covid.webp" alt="Network of countries with a dense connected cluster in the centre and unconnected countries around it" width="740" height="700" loading="lazy"></a>
+            <figcaption>Countries linked by Pfizer use. Detail of Figure 5.</figcaption>
+          </figure>
+          <div>
+            <p class="venue"><span>COVID</span><span class="year">2024</span></p>
+            <h4><a class="title" href="https://doi.org/10.3390/covid4100107" target="_blank" rel="noopener noreferrer">A Global Network Analysis of COVID-19 Vaccine Distribution to Predict Breakthrough Cases among the Vaccinated Population</a></h4>
+            <p class="authors">Pragyaa Bodapati, <b>Eddie Zhang</b>, Sathya Padmanabhan, Anisha Das, Medha Bhattacharya, Sahar Jahanikia</p>
+            <p class="gist">Models vaccine distribution as a network of countries to predict where breakthrough infections are likely. A neural network using vaccination rates and government stringency sorted countries into high and low risk with <b>94% accuracy</b>.</p>
+            <p class="res"><a href="https://doi.org/10.3390/covid4100107" target="_blank" rel="noopener noreferrer" aria-label="Paper: A Global Network Analysis of COVID-19 Vaccine Distribution to Predict Breakthrough Cases among the Vaccinated Population"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3M6.2 8h4M6.2 10.8h4"/></svg>Paper</a><a href="https://doi.org/10.21203/rs.3.rs-3501127/v1" target="_blank" rel="noopener noreferrer" aria-label="Preprint: A Global Network Analysis of COVID-19 Vaccine Distribution to Predict Breakthrough Cases among the Vaccinated Population"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.75h5.2L12.5 5v9.25H4zM9 2v3.2h3.3"/></svg>Preprint</a><a href="assets/bib/covid.bib" download aria-label="BibTeX: A Global Network Analysis of COVID-19 Vaccine Distribution to Predict Breakthrough Cases among the Vaccinated Population"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2H4.2v5L2.6 8l1.6 1v5h1.3M10.5 2h1.3v5l1.6 1-1.6 1v5h-1.3"/></svg>BibTeX</a></p>
+          </div>
+        </article>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <a class="art spiro" href="work/spiro.html" tabindex="-1" aria-hidden="true"><img class="cad" src="assets/images/home/spiro-cad.webp" alt="" width="1590" height="1140" loading="lazy"><svg viewBox="0 0 530 331" aria-hidden="true"><path d="M352 33H300M166 247H214M206 141L196 122H130"/><circle cx="352" cy="33" r="2.5"/><circle cx="166" cy="247" r="2.5"/><circle cx="206" cy="141" r="2.5"/></svg><span class="tag" style="right:44.5%;top:10%">gas sensors</span><span class="tag" style="left:41.5%;top:74.6%">thermal camera</span><span class="tag" style="right:76.5%;top:36.9%">air muscles</span><img class="photo" src="assets/images/thumbs/spiromain.jpg" alt="" width="798" height="498" loading="lazy"></a>
+            <h3><a href="work/spiro.html">SPIRo</a></h3>
+            <p>A 3D-printed soft robot that inches along gas pipelines and finds leaks by combining gas readings with thermal images. I built it with my brother, Evan.</p>
+            <p class="stack">3D-printed body, pneumatic muscles, deep forest classifier</p>
+            <p class="links"><a href="work/spiro.html">Read more<i aria-hidden="true">→</i></a><a href="https://www.youtube.com/watch?v=Btl4Zmm5sTo" target="_blank" rel="noopener noreferrer">Video<i aria-hidden="true">↗</i></a><a href="https://github.com/eddierzhang/ModifiedDFC" target="_blank" rel="noopener noreferrer">Code<i aria-hidden="true">↗</i></a></p>
+          </article>
+          <article class="project">
+            <a class="art house" href="work/fullhouse.html" tabindex="-1" aria-hidden="true"><img src="assets/images/home/fullhouse-scene.webp" alt="" width="1100" height="736" loading="lazy"><svg viewBox="0 0 530 331" aria-hidden="true"><path d="M273 85V27H316"/><circle cx="273" cy="85" r="3"/></svg><span class="notes"><span class="note">basil: 3 left, reorder at 8</span><span class="note ask">proposed: order 20 <b>Approve</b></span></span></a>
+            <h3><a href="work/fullhouse.html">FullHouse</a></h3>
+            <p>An operations platform for a restaurant, run by an AI agent that proposes and a manager who decides.</p>
+            <p class="stack">FastAPI, React, TypeScript</p>
+            <p class="links"><a href="work/fullhouse.html">Read more<i aria-hidden="true">→</i></a><a href="https://fullhouse-demo.onrender.com" target="_blank" rel="noopener noreferrer">Live demo<i aria-hidden="true">↗</i></a><a href="https://github.com/eddierzhang/FullHouse-Built" target="_blank" rel="noopener noreferrer">Code<i aria-hidden="true">↗</i></a></p>
+          </article>
+          <article class="project">
+            <a class="art film" href="work/video-retrieval.html" tabindex="-1" aria-hidden="true"><span class="query">an airplane flying past a wooded hill</span><span class="match"><img src="assets/images/home/moments-match.webp" alt="" width="760" height="428" loading="lazy"><img class="f1" src="assets/images/home/moments-20.webp" alt="" loading="lazy"><img class="f2" src="assets/images/home/moments-28.webp" alt="" loading="lazy"></span><span class="strip"><img src="assets/images/home/moments-strip.webp" alt="" width="1760" height="90" loading="lazy"><em></em></span><span class="bars"><i style="height:41%"></i><i style="height:35%"></i><i style="height:27%"></i><i style="height:39%"></i><i style="height:89%"></i><i style="height:100%" class="hit"></i><i style="height:50%"></i><i style="height:31%"></i><i style="height:35%"></i><i style="height:31%"></i><i style="height:22%"></i></span><span class="when">0:36 to 0:44</span></a>
+            <h3><a href="work/video-retrieval.html">Moments</a></h3>
+            <p>A hierarchical video retrieval system. Ask for a moment in plain words and get back the seconds that match, entirely on your own machine.</p>
+            <p class="stack">SigLIP 2, Whisper, FAISS</p>
+            <p class="links"><a href="work/video-retrieval.html">Read more<i aria-hidden="true">→</i></a><a href="https://github.com/eddierzhang/video_retrieval" target="_blank" rel="noopener noreferrer">Code<i aria-hidden="true">↗</i></a></p>
+          </article>
+          <article class="project">
+            <div class="art runway"><svg viewBox="0 0 530 331" preserveAspectRatio="none" aria-hidden="true"><path class="grid" d="M40 86H505M40 168H505"/><path class="axis" d="M40 250H505"/><path class="lost" d="M40 77.8L70 90.5L100 103.6L130 116.8L160 129.9L190 143.4L220 157.3L250 171.3L280 185.6L310 200.0L340 214.7L370 229.5L400 244.7L410.5 250L446.0 250L430 243.4L400 231.1L370 218.8L340 206.1L310 193.4L280 180.7L250 167.6L220 154.9L190 141.8L160 129.1L130 115.9L100 103.2L70 90.5L40 77.8Z"/><path class="before" d="M40 77.8L70 90.5L100 103.2L130 115.9L160 129.1L190 141.8L220 154.9L250 167.6L280 180.7L310 193.4L340 206.1L370 218.8L400 231.1L430 243.4L446.0 250"/><path class="after" d="M40 77.8L70 90.5L100 103.6L130 116.8L160 129.9L190 143.4L220 157.3L250 171.3L280 185.6L310 200.0L340 214.7L370 229.5L400 244.7L410.5 250"/></svg><p class="figure"><b data-months>12.3</b> months of runway<small data-lost>1.2 fewer than before</small></p><span class="y" style="top:26.0%">$4m</span><span class="y" style="top:50.8%">$2m</span><label><span>Competitor cuts its price</span><input type="range" min="0" max="50" step="5" value="30" aria-label="Competitor price cut, percent"><output>30%</output></label></div>
+            <h3><a href="work/runway-radar.html">Runway Radar</a></h3>
+            <p>A weekly AI analyst that tells a startup what its competitors changed and what each change does to its runway.</p>
+            <p class="stack">Next.js, Python, Vercel</p>
+            <p class="links"><a href="work/runway-radar.html">Read more<i aria-hidden="true">→</i></a><a href="https://vercelhack-nine.vercel.app/welcome" target="_blank" rel="noopener noreferrer">Live demo<i aria-hidden="true">↗</i></a><a href="https://github.com/eddierzhang/VercelHack" target="_blank" rel="noopener noreferrer">Code<i aria-hidden="true">↗</i></a></p>
+          </article>
+        </div>
+    </section>
+
+    <section id="awards">
         <h2>Awards</h2>
-        <div class="awards">
-          <div><h3>Research</h3><ul>
-            <li>Junior Science and Humanities Symposium, National Oral Presenter, 2024</li>
+        <div class="row"><h3>Research</h3><ul><li>Junior Science and Humanities Symposium, National Oral Presenter, 2024</li>
             <li>Best Paper Award, 3rd Place, IEEE 3rd International Conference on Machine Intelligence, 2024</li>
             <li>Synopsys Championship Second Place, Physical Science, 2025</li>
             <li>Sigma Xi Student Research Competition Grand Prize, 2025</li>
-            <li>Synopsys Championship 2nd Place, Electrical Engineering, 2024</li>
-            </ul></div>
-          <div><h3>Entrepreneurship</h3><ul>
-            <li>Pete Conrad Scholar, Energy and Environment Category, Conrad Challenge, 2025</li>
+            <li>Synopsys Championship 2nd Place, Electrical Engineering, 2024</li></ul></div>
+        <div class="row"><h3>Entrepreneurship</h3><ul><li>Pete Conrad Scholar, Energy and Environment Category, Conrad Challenge, 2025</li>
             <li>Diamond Challenge Finalist, 2025</li>
             <li>1517 Fund Medici Grant of $1k</li>
-            <li>Conrad Challenge Innovator Team (2025)</li>
-            </ul></div>
-          <div><h3>Olympiads and Competitions</h3><ul>
-            <li>4x AIME Qualifier (2021-2024), 2x w/ Distinction (2023)</li>
+            <li>Conrad Challenge Innovator Team (2025)</li></ul></div>
+        <div class="row"><h3>Olympiads and Competitions</h3><ul><li>4x AIME Qualifier (2021-2024), 2x w/ Distinction (2023)</li>
             <li>USACO Gold (2025)</li>
             <li>Qoder × Beta Fund Agent Factory Hackathon, 3rd Place, 2026</li>
             <li>FRC Worlds Qualifier 2023, Impact Award</li>
             <li>FTC NorCal Regional Finalist, Control Award 2nd Place, Inspire Award 2nd</li>
             <li>Technology Student Association, Tests of Engineering Aptitude, Math, and Science Nationals Qualifying Team, 2023 and 2025 </li>
             <li>Scholastic Art and Writing Honorable Mention, 2022 and 2024</li>
-            <li>AP Scholar w/ Distinction (2024, 2025)</li> 
-            </ul></div>
-          <div><h3>Service and athletics</h3><ul>
-            <li>President's Volunteer Service Award Gold, 2024</li>
+            <li>AP Scholar w/ Distinction (2024, 2025)</li></ul></div>
+        <div class="row"><h3>Service and athletics</h3><ul><li>President's Volunteer Service Award Gold, 2024</li>
             <li>President's Volunteer Service Award Bronze, 2023</li>
             <li>Section Runner Up, Varsity Tennis, 2025</li>
             <li>All-League 3rd Team, Top 20 Player, 2024</li>
             <li>Section Semi-finalist, League Runner Up, 2024 </li>
-            <li>Bay Area Tennis Classic, Runner Up, 2025</li>
-            </ul></div>
-        </div>
-      </section>
-    </main>
-  </div>
-  <script src="assets/js/site.js" defer></script>
+            <li>Bay Area Tennis Classic, Runner Up, 2025</li></ul></div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>Eddie Zhang</p>
+      <p><a href="mailto:eddie.r.zhang@gmail.com">eddie.r.zhang@gmail.com</a><a href="https://github.com/eddierzhang" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/eddie-zhang-72201b28b/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://scholar.google.com/citations?user=KhHIC74AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="resume.pdf" target="_blank" rel="noopener">Resume</a></p>
+    </div>
+  </footer>
+  <script src="assets/js/site.js?v=4" defer></script>
 </body>
 </html>
