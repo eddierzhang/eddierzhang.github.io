@@ -6,12 +6,19 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Predicting Harmful Algal Blooms in Lake Erie with Explainable Machine Learning | Eddie Zhang</title>
   <meta name="description" content="A comparison of machine learning models that predict harmful algal blooms in Lake Erie from water-quality data collected between 2013 and 2020. Explainable AI then shows what drives the predictions, pointing to particulate nitrogen, particulate carbon and total phosphorus as the strongest factors.">
-  <meta name="theme-color" content="#14304f">
-  <link rel="icon" href="../EddieLogo.png" type="image/png">
+  <meta name="theme-color" content="#f9faf8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Predicting Harmful Algal Blooms in Lake Erie with Explainable Machine Learning | Eddie Zhang">
+  <meta property="og:description" content="A comparison of machine learning models that predict harmful algal blooms in Lake Erie from water-quality data collected between 2013 and 2020. Explainable AI then shows what drives the predictions, pointing to particulate nitrogen, particulate carbon and total phosphorus as the strongest factors.">
+  <meta property="og:url" content="https://eddierzhang.github.io/work/algal-blooms.html">
+  <meta property="og:image" content="https://eddierzhang.github.io/assets/images/home/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="../EddieLogo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=2">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-THP57V1G5C"></script>
   <script>
@@ -25,7 +32,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <div class="layout">
     <header class="rail">
-      <img class="photo" src="../assets/images/thumbs/profile.jpg" alt="Eddie Zhang" width="120" height="120">
+      <a class="mono-logo" href="../index.html" aria-label="Eddie Zhang, home"><svg viewBox="0 0 500 274" fill="currentColor" aria-hidden="true"><path d="M0 274L386 274L434 225L280 223L500 1L98 0L80 50L378 52L206 225L75 223L97 163L222 162L240 113L57 113Z"/></svg></a>
       <div class="name"><a href="../index.html">Eddie Zhang</a></div>
       <p class="role">Computer science at Caltech. Computer vision and robotics for real-world environments.</p>
       <div class="icons">
@@ -35,12 +42,12 @@
         <a href="https://github.com/eddierzhang" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
       </div>
       <nav class="sections" aria-label="Sections">
-        <a href="../index.html#research" aria-current="true">Research</a>
-        <a href="../index.html#publications">Publications</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#education">Education</a>
-        <a href="../index.html#awards">Awards</a>
+        <a href="../index.html#research" aria-current="true"><i>01</i>Research</a>
+        <a href="../index.html#projects"><i>02</i>Projects</a>
+        <a href="../index.html#publications"><i>03</i>Publications</a>
+        <a href="../index.html#experience"><i>04</i>Experience</a>
+        <a href="../index.html#education"><i>05</i>Education</a>
+        <a href="../index.html#awards"><i>06</i>Awards</a>
       </nav>
     </header>
 <main class="content" id="main">
@@ -52,9 +59,22 @@
 <a class="button" href="../SSTPPoster.pdf" target="_blank" rel="noopener noreferrer">Poster (PDF)</a></div>
 </div>
 <dl class="facts">
-<div><dt>Lab</dt><dd>IIHR Hydroscience and Engineering, University of Iowa (SSTP)</dd></div>
+<div><dt>Lab</dt><dd><a href="https://hydrointelligence.github.io/" target="_blank" rel="noopener">UIHI Lab</a>, IIHR Hydroscience and Engineering, University of Iowa (SSTP)</dd></div>
 <div><dt>Published in</dt><dd>Big Data and Cognitive Computing, 2025</dd></div>
 </dl>
+<div class="feature">
+<figure>
+          <div class="lake">
+            <svg viewBox="385 150 400 350" role="img" aria-label="Map of western Lake Erie with the seven monitoring stations: WE04, WE06, WE08, WE09, WE12, WE13 and WE16"><path class="water" fill-rule="evenodd" d="M336 500L320 501L318 504L308 504L308 514L336 514ZM253 141L249 141L247 137L242 137L241 141L233 141L232 138L217 139L217 145L236 149L237 146L253 145ZM134 136L94 137L94 145L113 142L134 142ZM80 73L80 77L99 80L99 90L93 91L93 95L108 95L108 88L112 87L112 80L107 80L106 75L102 75L99 70L85 70ZM641 6L642 31L636 51L635 62L627 69L619 69L616 64L616 50L608 52L610 73L603 74L603 91L609 99L609 110L594 110L592 146L590 148L584 148L583 150L577 150L575 158L571 158L569 162L563 162L564 193L562 195L552 195L547 192L536 192L527 198L521 207L513 207L512 214L503 219L503 227L497 228L497 233L493 234L493 238L498 240L498 248L491 249L485 253L474 272L468 273L468 286L460 287L453 293L453 297L448 302L446 320L439 323L432 323L432 335L427 336L424 339L424 351L428 358L428 366L420 367L420 377L418 380L418 384L424 385L424 408L438 408L439 396L449 396L450 399L456 402L478 402L479 406L518 406L519 399L527 399L531 402L531 410L533 413L549 415L570 430L570 442L572 445L580 447L582 466L598 466L601 452L609 452L630 460L632 462L632 471L642 470L645 464L663 465L676 472L681 477L681 485L677 487L677 491L692 491L698 498L698 506L686 507L687 512L699 513L701 511L709 511L725 524L725 533L738 533L741 535L740 544L717 547L716 552L781 551L781 547L785 544L802 543L825 535L825 531L817 530L817 522L819 515L823 510L823 506L820 505L820 493L827 488L835 488L840 495L840 505L836 515L829 525L829 532L870 529L872 525L877 525L883 522L903 523L909 525L911 528L911 539L908 542L887 543L886 551L881 556L852 555L849 556L844 563L836 563L831 559L822 560L815 566L805 569L768 569L767 565L757 565L752 573L746 577L745 585L718 583L713 587L707 587L704 589L701 596L693 596L690 593L681 593L682 601L703 601L704 609L708 609L710 605L718 605L723 617L728 617L729 614L740 614L742 611L751 611L755 615L755 619L764 625L779 625L795 613L806 611L809 608L820 607L828 600L832 600L835 597L842 597L843 585L852 584L859 591L865 592L872 601L878 604L896 602L897 600L907 598L908 596L922 596L923 599L932 599L933 607L940 608L940 616L924 617L924 627L928 627L929 630L934 630L935 625L941 625L941 622L945 621L946 613L954 613L958 616L958 619L965 619L965 358L948 358L942 365L934 365L929 360L926 346L929 304L946 301L953 294L965 294L965 118L959 116L936 115L924 119L904 120L899 124L892 124L872 135L857 133L857 142L849 147L803 153L788 160L768 159L729 131L724 131L713 124L704 122L701 110L692 104L682 93L678 93L677 111L665 110L657 105L653 100L653 79L656 72L654 21L660 12L660 7Z"/><g class="st"><path d="M491 281V276H496M502 276H507V281M507 287V292H502M496 292H491V287"/><circle cx="499" cy="284" r="2.6"/><text x="499" y="270" text-anchor="middle">WE08</text></g><g class="st"><path d="M585 279V274H590M596 274H601V279M601 285V290H596M590 290H585V285"/><circle cx="593" cy="282" r="2.6"/><text x="593" y="268" text-anchor="middle">WE04</text></g><g class="st"><path d="M446 379V374H451M457 374H462V379M462 385V390H457M451 390H446V385"/><circle cx="454" cy="382" r="2.6"/><text x="454" y="368" text-anchor="middle">WE09</text></g><g class="st"><path d="M491 394V389H496M502 389H507V394M507 400V405H502M496 405H491V400"/><circle cx="499" cy="397" r="2.6"/><text x="499" y="420" text-anchor="middle">WE06</text></g><g class="st"><path d="M570 397V392H575M581 392H586V397M586 403V408H581M575 408H570V403"/><circle cx="578" cy="400" r="2.6"/><text x="578" y="423" text-anchor="middle">WE12</text></g><g class="st"><path d="M634 368V363H639M645 363H650V368M650 374V379H645M639 379H634V374"/><circle cx="642" cy="371" r="2.6"/><text x="642" y="357" text-anchor="middle">WE13</text></g><g class="st"><path d="M637 419V414H642M648 414H653V419M653 425V430H648M642 430H637V425"/><circle cx="645" cy="422" r="2.6"/><text x="645" y="445" text-anchor="middle">WE16</text></g><text class="dim" x="392" y="446">Toledo</text><circle cx="400" cy="426" r="2.5" fill="#5a6b79"/><text class="dim" x="600" y="232" font-style="italic">Lake Erie</text></svg>
+            <div>
+              <h4>How much of the variation in chlorophyll-a each model explains (R²)</h4>
+              <p class="key"><span><i></i>single model</span><span><i class="e"></i>ensemble</span></p>
+              <ol class="r2"><li class="ens best" style="--i:0"><span>Deep forest</span><span class="bar" style="--v:0.8544"></span><span class="v">0.8544</span></li><li class="ens" style="--i:1"><span>XGBoost</span><span class="bar" style="--v:0.8517"></span><span class="v">0.8517</span></li><li class="ens" style="--i:2"><span>Random forest</span><span class="bar" style="--v:0.8481"></span><span class="v">0.8481</span></li><li class="" style="--i:3"><span>SVM</span><span class="bar" style="--v:0.816"></span><span class="v">0.8160</span></li><li class="ens" style="--i:4"><span>AdaBoost</span><span class="bar" style="--v:0.7872"></span><span class="v">0.7872</span></li><li class="ens" style="--i:5"><span>LightGBM</span><span class="bar" style="--v:0.783"></span><span class="v">0.7830</span></li><li class="" style="--i:6"><span>Neural net (MLP)</span><span class="bar" style="--v:0.766"></span><span class="v">0.7660</span></li><li class="ens" style="--i:7"><span>Gradient boosting</span><span class="bar" style="--v:0.7239"></span><span class="v">0.7239</span></li><li class="" style="--i:8"><span>Decision tree</span><span class="bar" style="--v:0.719"></span><span class="v">0.7190</span></li><li class="" style="--i:9"><span>k-NN</span><span class="bar" style="--v:0.6044"></span><span class="v">0.6044</span></li><li class="" style="--i:10"><span>Lasso</span><span class="bar" style="--v:0.4227"></span><span class="v">0.4227</span></li><li class="" style="--i:11"><span>Ridge</span><span class="bar" style="--v:0.4193"></span><span class="v">0.4193</span></li></ol>
+            </div>
+          </div>
+          <figcaption class="cap"><b>Fig. 1</b>The seven stations the data came from, and 12 of the models we compared. The rest combined these by voting or stacking. Shoreline traced from the study map. Values from the <a href="../SSTPPoster.pdf" target="_blank" rel="noopener noreferrer">project poster</a>.</figcaption>
+        </figure>
+</div>
 <div class="gallery lead-figures">
 <figure><a class="photo-link" href="../SSTPPoster.jpg"><img class="whole" src="../assets/images/thumbs/sstpposter.jpg" alt="SSTP Poster" loading="lazy"></a><figcaption>SSTP Poster (<a href="../SSTPPoster.pdf" target="_blank" rel="noopener noreferrer">View Enlarged PDF</a>)</figcaption></figure>
 <figure><a class="photo-link" href="../SSTP1.jpg"><img src="../assets/images/thumbs/sstp1.jpg" alt="Poster presentation" loading="lazy"></a><figcaption>Poster presentation</figcaption></figure>
@@ -93,6 +113,7 @@
 </nav>
 </main>
   </div>
-  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/site.js?v=2" defer></script>
+  <script src="../assets/js/figures.js?v=2" defer></script>
 </body>
 </html>
